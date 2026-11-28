@@ -3,17 +3,21 @@
 import { useState, useEffect, useRef } from "react";
 import { ChatMessage, Routine, ProactiveResponse, ConsolidatedRoutineItem } from "@/types/mobility";
 import { simulatedNow } from "@/types/mobility";
-import ChatHeader from "@/components/ChatHeader";
-import MessagesArea from "@/components/MessagesArea";
-import QuickChips from "@/components/QuickChips";
+import AgendaSection from "@/components/AgendaSection";
+import ControlPanel from "@/components/ControlPanel";
 import MessageInput from "@/components/MessageInput";
-import AgendaModal from "@/components/AgendaModal";
-import RoutineDrawer from "@/components/RoutineDrawer";
+import MessagesArea, { type UiAlert, type UiMessage } from "@/components/MessagesArea";
+import PhoneFrame from "@/components/PhoneFrame";
+import QuickChips from "@/components/QuickChips";
+import RoutineSection from "@/components/RoutineSection";
+import WhatsAppHeader from "@/components/WhatsAppHeader";
+import { formatTimeRio } from "@/lib/client-utils";
+import { useGoogleCalendar } from "@/lib/use-google-calendar";
 
 const SIMULATED_START = "2026-01-03T13:15:00Z"; // 10:15 Rio time
 
 export default function Home() {
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [messages, setMessages] = useState<UiMessage[]>([]);
   const [routine, setRoutine] = useState<Routine>([]);
   const [notifiedKeys, setNotifiedKeys] = useState<string[]>([]);
   const [simStart, setSimStart] = useState(SIMULATED_START);
@@ -21,13 +25,12 @@ export default function Home() {
   const [speed] = useState(1);
   const [mounted, setMounted] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [showAgendaModal, setShowAgendaModal] = useState(false);
-  const [showRoutineDrawer, setShowRoutineDrawer] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [currentTime, setCurrentTime] = useState(SIMULATED_START);
-  const [proactiveAlert, setProactiveAlert] = useState<(ProactiveResponse & { id: string }) | null>(null);
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const [proactiveAlert, setProactiveAlert] = useState<UiAlert | null>(null);
+  const ordem = useRef(0); // posição de cada bolha na conversa
+  const googleCalendar = useGoogleCalendar(setRoutine);
 
   useEffect(() => {
     if (realStart === 0) {
@@ -55,12 +58,9 @@ export default function Home() {
     return () => clearInterval(interval);
   }, [isPlaying, simStart, realStart, speed]);
 
-  useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages, proactiveAlert]);
-
   const handleAddMinutes = async (minutes: number) => {
-    const newSimStart = new Date(new Date(simStart).getTime() + minutes * 60 * 1000)
+    // parte da hora exibida: depois de um Play/Pause ela está à frente de simStart
+    const newSimStart = new Date(new Date(currentTime).getTime() + minutes * 60 * 1000)
       .toISOString()
       .replace(/\.\d{3}Z$/, "Z");
     // eslint-disable-next-line react-hooks/purity
@@ -90,6 +90,8 @@ export default function Home() {
         setProactiveAlert({
           ...data,
           id: Date.now().toString(),
+          at: time,
+          seq: ++ordem.current,
         });
         if (data.eventKey) {
           setNotifiedKeys((prev) => [...prev, data.eventKey!]);
@@ -103,7 +105,7 @@ export default function Home() {
   const handleSendMessage = async (content: string) => {
     if (!content.trim()) return;
 
-    const userMessage: ChatMessage = { role: "user", content };
+    const userMessage: UiMessage = { role: "user", content, at: currentTime, seq: ++ordem.current };
     setMessages((prev) => [...prev, userMessage]);
     setLoading(true);
     setError(null);
@@ -113,7 +115,8 @@ export default function Home() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          messages: [...messages, userMessage],
+          // a API aceita as últimas 30, só com os campos do contrato
+          messages: [...messages, userMessage].slice(-30).map(({ role, content }): ChatMessage => ({ role, content })),
           simulatedTime: currentTime,
           routine,
           channel: "web",
@@ -126,7 +129,10 @@ export default function Home() {
       }
 
       const data = await res.json();
-      setMessages((prev) => [...prev, { role: "assistant", content: data.reply }]);
+      setMessages((prev) => [
+        ...prev,
+        { role: "assistant", content: data.reply, at: currentTime, seq: ++ordem.current },
+      ]);
       setRoutine(data.updatedRoutine);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unknown error");
@@ -163,49 +169,56 @@ export default function Home() {
     setProactiveAlert(null);
   };
 
+  const handlePlayPause = () => {
+    // ao retomar, o relógio continua da hora exibida, sem somar o tempo em pausa
+    if (!isPlaying) {
+      setSimStart(currentTime);
+      setRealStart(Date.now());
+    }
+    setIsPlaying(!isPlaying);
+  };
+
+  const time = formatTimeRio(currentTime);
+
   return (
-    <div className="flex flex-col h-screen bg-gradient-to-br from-slate-100 to-slate-50">
-      <ChatHeader
-        currentTime={currentTime}
-        isPlaying={isPlaying}
-        onPlayPause={() => setIsPlaying(!isPlaying)}
-        onAddMinutes={handleAddMinutes}
-        onAgendaClick={() => setShowAgendaModal(true)}
-        onRoutineClick={() => setShowRoutineDrawer(true)}
-        routineCount={routine.length}
-      />
-
-      <MessagesArea
-        messages={messages}
-        proactiveAlert={proactiveAlert}
-        loading={loading}
-        onAcceptAlert={handleAcceptProactiveAlert}
-        onRejectAlert={handleRejectProactiveAlert}
-        messagesEndRef={messagesEndRef}
-      />
-
-      <QuickChips onChipClick={handleSendMessage} disabled={loading} />
-
-      {error && (
-        <div className="bg-red-50 border border-red-200 text-red-800 px-4 py-2 mx-4 rounded">
-          {error}
+    <main className="min-h-screen bg-slate-100 text-slate-900 lg:h-screen lg:overflow-hidden">
+      <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] gap-6 p-4 lg:h-full lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-10 lg:p-6">
+        <div className="lg:min-h-0 lg:overflow-y-auto lg:pr-2">
+          <ControlPanel
+            time={time}
+            isPlaying={isPlaying}
+            onPlayPause={handlePlayPause}
+            onAddMinutes={handleAddMinutes}
+            agenda={
+              <AgendaSection
+                onItemsReceived={handleAgendaItems}
+                googleConnected={googleCalendar.connected}
+                googleConfigured={googleCalendar.configured}
+                onGoogleDisconnect={googleCalendar.disconnect}
+                notice={googleCalendar.notice}
+                onDismissNotice={googleCalendar.dismissNotice}
+              />
+            }
+            rotina={<RoutineSection routine={routine} onRemoveItem={handleRemoveRoutineItem} />}
+            testes={<QuickChips onChipClick={handleSendMessage} disabled={loading} />}
+          />
         </div>
-      )}
 
-      <MessageInput onSend={handleSendMessage} disabled={loading} />
-
-      <AgendaModal
-        isOpen={showAgendaModal}
-        onClose={() => setShowAgendaModal(false)}
-        onItemsReceived={handleAgendaItems}
-      />
-
-      <RoutineDrawer
-        isOpen={showRoutineDrawer}
-        onClose={() => setShowRoutineDrawer(false)}
-        routine={routine}
-        onRemoveItem={handleRemoveRoutineItem}
-      />
-    </div>
+        <div className="flex min-w-0 justify-center lg:items-center">
+          <PhoneFrame time={time}>
+            <WhatsAppHeader typing={loading} />
+            <MessagesArea
+              messages={messages}
+              proactiveAlert={proactiveAlert}
+              loading={loading}
+              error={error}
+              onAcceptAlert={handleAcceptProactiveAlert}
+              onRejectAlert={handleRejectProactiveAlert}
+            />
+            <MessageInput onSend={handleSendMessage} disabled={loading} />
+          </PhoneFrame>
+        </div>
+      </div>
+    </main>
   );
 }

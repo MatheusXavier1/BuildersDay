@@ -1,4 +1,4 @@
-# RioBus IA · Monitor de Mobilidade
+# Bora Lá · Monitor de Mobilidade
 
 Assistente de mobilidade para o Rio: diz onde está o ônibus, avisa quando sair e cruza sua rotina com os dados reais de GPS.
 

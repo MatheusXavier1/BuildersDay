@@ -14,19 +14,17 @@ const QUICK_MESSAGES = [
 
 export default function QuickChips({ onChipClick, disabled }: QuickChipsProps) {
   return (
-    <div className="bg-white border-t border-gray-200 px-4 py-3 flex gap-2 overflow-x-auto scrollbar-hide">
-      <div className="max-w-2xl mx-auto flex gap-2 w-full">
-        {QUICK_MESSAGES.map((msg, idx) => (
-          <button
-            key={idx}
-            onClick={() => onChipClick(msg)}
-            disabled={disabled}
-            className="whitespace-nowrap px-3 py-2 bg-gradient-to-r from-blue-100 to-blue-50 hover:from-blue-200 hover:to-blue-100 disabled:opacity-50 disabled:cursor-not-allowed text-xs text-blue-900 font-medium rounded-full transition border border-blue-200"
-          >
-            {msg}
-          </button>
-        ))}
-      </div>
+    <div className="flex flex-wrap gap-2">
+      {QUICK_MESSAGES.map((msg) => (
+        <button
+          key={msg}
+          onClick={() => onChipClick(msg)}
+          disabled={disabled}
+          className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-left text-xs font-medium text-emerald-900 transition hover:bg-emerald-100 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          {msg}
+        </button>
+      ))}
     </div>
   );
 }

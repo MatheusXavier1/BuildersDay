@@ -1,142 +1,210 @@
 "use client";
 
-import { ChatMessage, ProactiveResponse } from "@/types/mobility";
-import { useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+
+import { formatTimeRio } from "@/lib/client-utils";
+import type { ChatMessage, ProactiveResponse } from "@/types/mobility";
+
+/** Campos só de tela: `at` = hora simulada em que apareceu; `seq` = ordem na conversa. */
+export type UiMessage = ChatMessage & { at: string; seq: number };
+export type UiAlert = ProactiveResponse & { id: string; at: string; seq: number };
 
 interface MessagesAreaProps {
-  messages: ChatMessage[];
-  proactiveAlert: (ProactiveResponse & { id: string }) | null;
+  messages: UiMessage[];
+  proactiveAlert: UiAlert | null;
   loading: boolean;
+  error: string | null;
   onAcceptAlert: () => void;
   onRejectAlert: () => void;
-  messagesEndRef: React.RefObject<HTMLDivElement | null>;
 }
+
+/** Torna clicáveis os links https da resposta (ex.: o evento criado na Google Agenda). */
+function comLinks(texto: string) {
+  return texto.split(/(https:\/\/[^\s]+)/g).map((parte, i) =>
+    i % 2 ? (
+      <a key={i} href={parte} target="_blank" rel="noopener noreferrer" className="break-all text-[#027EB5] underline">
+        {parte.includes("google.com/calendar") ? "Abrir na Google Agenda" : parte}
+      </a>
+    ) : (
+      parte
+    ),
+  );
+}
+
+function Bolha({ minha, children }: { minha: boolean; children: ReactNode }) {
+  return (
+    <div className={`flex ${minha ? "justify-end pr-2" : "justify-start pl-2"}`}>
+      <div
+        className={`relative max-w-[85%] rounded-lg px-2.5 py-1.5 text-[14.5px] leading-snug text-[#111B21] shadow-sm ${
+          minha ? "rounded-tr-none bg-[#DCF8C6]" : "rounded-tl-none bg-white"
+        }`}
+      >
+        {/* pontinha da bolha */}
+        <span
+          aria-hidden
+          className={`absolute top-0 h-3 w-2 ${
+            minha
+              ? "-right-2 bg-[#DCF8C6] [clip-path:polygon(0_0,100%_0,0_100%)]"
+              : "-left-2 bg-white [clip-path:polygon(0_0,100%_0,100%_100%)]"
+          }`}
+        />
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function Hora({ at, lida }: { at: string; lida?: boolean }) {
+  return (
+    <span className="float-right ml-2 mt-1.5 flex translate-y-0.5 items-center gap-1 text-[11px] leading-none text-[#667781]">
+      {formatTimeRio(at)}
+      {lida && (
+        <span className="tracking-[-0.2em] text-[#53BDEB]" aria-label="Lida">
+          ✓✓
+        </span>
+      )}
+    </span>
+  );
+}
+
+function Aviso({
+  alerta,
+  onAccept,
+  onReject,
+}: {
+  alerta: UiAlert;
+  onAccept: () => void;
+  onReject: () => void;
+}) {
+  const [aberto, setAberto] = useState<string | null>(null);
+  const evidencia = alerta.evidence;
+  const semIa = alerta.triageModel === "nenhum";
+  return (
+    <Bolha minha={false}>
+      <p className="mb-1 inline-block rounded bg-[#FFF3C4] px-1.5 py-0.5 text-[11px] font-semibold text-[#7A5B00]">
+        ⚡ Aviso Proativo
+      </p>
+      <p className="whitespace-pre-wrap break-words">{alerta.alertMessage}</p>
+
+      {evidencia && (
+        <button
+          onClick={() => setAberto(aberto === alerta.id ? null : alerta.id)}
+          aria-expanded={aberto === alerta.id}
+          className="mt-1 text-xs font-medium text-[#027EB5] hover:underline"
+        >
+          {aberto === alerta.id ? "▼ Ocultar evidência" : "▶ Ver evidência IA"}
+        </button>
+      )}
+      {evidencia && aberto === alerta.id && (
+        <div className="mt-1 space-y-1 rounded-md border-l-4 border-[#25D366] bg-[#F0F2F5] p-2 text-xs">
+          <p><b>Nível 2 (regras):</b> {alerta.detectorModel}</p>
+          <p className="break-words">
+            <b>Nível 3 (triagem):</b> {semIa ? "texto automático, sem IA" : alerta.triageModel}
+          </p>
+          <p>
+            <b>Confiança:</b> {Math.round(alerta.confidence * 100)}%{semIa && " (valor fixo)"}
+          </p>
+          {evidencia.programado && (
+            <p>
+              <b>Fonte:</b> horário programado, linha {evidencia.programado.linha}, a cada{" "}
+              {evidencia.programado.headway_min} min
+            </p>
+          )}
+          {evidencia.etas.length > 0 && (
+            <p>
+              <b>Previsões usadas:</b> {evidencia.etas.length} ônibus
+            </p>
+          )}
+          {evidencia.events.length > 0 && (
+            <div>
+              <p><b>Eventos candidatos:</b> {evidencia.events.length}</p>
+              <ul className="mt-0.5 list-disc pl-4 text-[#54656F]">
+                {evidencia.events.slice(0, 3).map((e) => (
+                  <li key={e.id_evento}>{e.descricao}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      )}
+
+      <Hora at={alerta.at} />
+      <div className="clear-both mt-1 flex gap-2 border-t border-black/10 pt-1.5">
+        <button onClick={onAccept} aria-label="Útil" title="Útil"
+          className="rounded-full bg-[#F0F2F5] px-3 py-0.5 text-base hover:bg-[#D9FDD3]">
+          👍
+        </button>
+        <button onClick={onReject} aria-label="Ignorar" title="Ignorar"
+          className="rounded-full bg-[#F0F2F5] px-3 py-0.5 text-base hover:bg-[#FFE2E2]">
+          👎
+        </button>
+      </div>
+    </Bolha>
+  );
+}
+
+const pilula = "mx-auto w-fit max-w-[90%] rounded-lg px-3 py-1 text-center text-xs shadow-sm";
 
 export default function MessagesArea({
   messages,
   proactiveAlert,
   loading,
+  error,
   onAcceptAlert,
   onRejectAlert,
-  messagesEndRef,
 }: MessagesAreaProps) {
-  const [expandedEvidence, setExpandedEvidence] = useState<string | null>(null);
+  const area = useRef<HTMLDivElement>(null);
+
+  // rola só a área de mensagens: scrollIntoView moveria a página inteira
+  useEffect(() => {
+    area.current?.scrollTo({ top: area.current.scrollHeight, behavior: "smooth" });
+  }, [messages, proactiveAlert, loading, error]);
+
+  const itens = [
+    ...messages.map((mensagem) => ({ seq: mensagem.seq, mensagem, alerta: null })),
+    ...(proactiveAlert ? [{ seq: proactiveAlert.seq, mensagem: null, alerta: proactiveAlert }] : []),
+  ].sort((a, b) => a.seq - b.seq);
 
   return (
-    <div className="flex-1 overflow-y-auto bg-gradient-to-b from-blue-50 to-slate-50 p-4 space-y-3">
-      <div className="max-w-2xl mx-auto space-y-3">
-        {messages.length === 0 && !proactiveAlert && (
-          <div className="text-center text-slate-400 py-8">
-            <p className="text-sm">Comece uma conversa ou aguarde alertas proativos...</p>
-          </div>
+    <div className="wa-bg min-h-0 flex-1">
+      <div ref={area} role="log" aria-label="Mensagens" className="h-full space-y-1.5 overflow-y-auto overscroll-contain px-2 py-3">
+        <p className={`${pilula} bg-[#FFF3C4] text-[#54656F]`}>
+          Replay de GPS gravado da SMTR · o horário mostrado é simulado
+        </p>
+        {itens.length === 0 && (
+          <p className={`${pilula} bg-white text-[#54656F]`}>
+            Pergunte sobre um ônibus ou use os testes rápidos do painel.
+          </p>
         )}
 
-        {messages.map((msg, idx) => (
-          <div key={idx} className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"}`}>
-            <div
-              className={`max-w-xs lg:max-w-sm px-4 py-2.5 rounded-2xl text-sm ${
-                msg.role === "user"
-                  ? "bg-green-200 text-gray-900"
-                  : "bg-white text-gray-900 border border-gray-200"
-              }`}
-            >
-              <p className="whitespace-pre-wrap break-words">{msg.content}</p>
-            </div>
-          </div>
-        ))}
-
-        {proactiveAlert && (
-          <div className="flex justify-start">
-            <div className="max-w-xs lg:max-w-sm bg-white border-l-4 border-orange-500 rounded-lg overflow-hidden shadow-md">
-              <div className="bg-orange-50 px-4 py-2">
-                <div className="flex items-center gap-2">
-                  <span className="inline-block px-2 py-1 bg-orange-500 text-white text-xs font-bold rounded">
-                    ⚠️ Aviso Proativo
-                  </span>
-                </div>
-              </div>
-
-              <div className="px-4 py-3 space-y-2">
-                <p className="text-sm font-medium text-gray-900">{proactiveAlert.alertMessage}</p>
-
-                {proactiveAlert.evidence && (
-                  <button
-                    onClick={() =>
-                      setExpandedEvidence(
-                        expandedEvidence === proactiveAlert.id ? null : proactiveAlert.id
-                      )
-                    }
-                    className="text-xs text-blue-600 hover:underline font-medium"
-                  >
-                    {expandedEvidence === proactiveAlert.id ? "▼ Ocultar" : "▶ Ver evidência IA"}
-                  </button>
-                )}
-
-                {expandedEvidence === proactiveAlert.id && proactiveAlert.evidence && (
-                  <div className="mt-2 bg-blue-50 p-3 rounded text-xs space-y-1.5 border border-blue-300">
-                    <div>
-                      <strong className="text-blue-900">Nível 2 (Determinístico):</strong>{" "}
-                      <span className="text-gray-700">{proactiveAlert.detectorModel}</span>
-                    </div>
-                    <div>
-                      <strong className="text-blue-900">Nível 3 (Triagem):</strong>{" "}
-                      <span className="text-gray-700">
-                        {proactiveAlert.triageModel === "nenhum" ? "automático" : proactiveAlert.triageModel}
-                      </span>
-                    </div>
-                    <div>
-                      <strong className="text-blue-900">Confiança:</strong>{" "}
-                      <span className="text-gray-700">
-                        {(proactiveAlert.confidence * 100).toFixed(0)}%
-                      </span>
-                    </div>
-                    {proactiveAlert.evidence.events.length > 0 && (
-                      <div>
-                        <strong className="text-blue-900">Eventos:</strong>{" "}
-                        <span className="text-gray-700">{proactiveAlert.evidence.events.length} detectados</span>
-                      </div>
-                    )}
-                    {proactiveAlert.evidence.etas.length > 0 && (
-                      <div>
-                        <strong className="text-blue-900">ETAs:</strong>{" "}
-                        <span className="text-gray-700">{proactiveAlert.evidence.etas.length} ônibus</span>
-                      </div>
-                    )}
-                  </div>
-                )}
-
-                <div className="flex gap-2 mt-3">
-                  <button
-                    onClick={onAcceptAlert}
-                    className="flex-1 px-3 py-2 bg-green-500 hover:bg-green-600 text-white text-xs font-medium rounded transition"
-                  >
-                    👍 Útil
-                  </button>
-                  <button
-                    onClick={onRejectAlert}
-                    className="flex-1 px-3 py-2 bg-gray-300 hover:bg-gray-400 text-gray-900 text-xs font-medium rounded transition"
-                  >
-                    👎 Ignorar
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
+        {itens.map(({ seq, mensagem, alerta }) =>
+          alerta ? (
+            <Aviso key={`aviso-${alerta.id}`} alerta={alerta} onAccept={onAcceptAlert} onReject={onRejectAlert} />
+          ) : (
+            mensagem && (
+              <Bolha key={seq} minha={mensagem.role === "user"}>
+                <span className="whitespace-pre-wrap break-words">{comLinks(mensagem.content)}</span>
+                <Hora at={mensagem.at} lida={mensagem.role === "user"} />
+              </Bolha>
+            )
+          ),
         )}
 
         {loading && (
-          <div className="flex justify-start">
-            <div className="bg-white border border-gray-200 rounded-2xl px-4 py-3">
-              <div className="flex gap-1">
-                <div className="w-2 h-2 rounded-full bg-gray-400 animate-bounce"></div>
-                <div className="w-2 h-2 rounded-full bg-gray-400 animate-bounce delay-100"></div>
-                <div className="w-2 h-2 rounded-full bg-gray-400 animate-bounce delay-200"></div>
-              </div>
-            </div>
-          </div>
+          <Bolha minha={false}>
+            <span className="flex gap-1 py-1.5" aria-label="Bora Lá está digitando">
+              {[0, 150, 300].map((atraso) => (
+                <span key={atraso} className="h-2 w-2 animate-bounce rounded-full bg-[#8696A0]"
+                  style={{ animationDelay: `${atraso}ms` }} />
+              ))}
+            </span>
+          </Bolha>
         )}
-
-        <div ref={messagesEndRef} />
+        {error && (
+          <p role="alert" className={`${pilula} bg-[#FFE2E2] text-[#8A1C1C]`}>
+            Não foi possível enviar: {error}
+          </p>
+        )}
       </div>
     </div>
   );
