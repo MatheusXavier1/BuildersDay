@@ -63,8 +63,11 @@ export default function Home() {
     const newSimStart = new Date(new Date(simStart).getTime() + minutes * 60 * 1000)
       .toISOString()
       .replace(/\.\d{3}Z$/, "Z");
+    // eslint-disable-next-line react-hooks/purity
+    const newRealStart = Date.now(); // Reset to prevent real time drift in event handler
     setSimStart(newSimStart);
-    const newTime = simulatedNow({ simStart: newSimStart, realStart, speed });
+    setRealStart(newRealStart);
+    const newTime = simulatedNow({ simStart: newSimStart, realStart: newRealStart, speed });
     await checkProactive(newTime);
   };
 

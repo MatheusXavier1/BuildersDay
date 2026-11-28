@@ -35,7 +35,8 @@ CENARIOS = [
 
 
 def hora(t: float) -> str:
-    return iso(t)[11:19] + "Z"
+    """Hora do Rio (UTC−3): é a mesma do relógio que a pessoa vê no produto."""
+    return iso(t - 3 * 3600)[11:19]
 
 
 def minutos(s: float) -> str:
@@ -98,7 +99,7 @@ class Detector:
         self.eventos.append({
             "detectado_em": iso(t), "tipo": tipo, "servico": servico,
             "id_veiculo": vid or None, "stop_id": stop or None,
-            "descricao": descricao, "evidencia": evidencia,
+            "descricao": descricao, "evidencia": f"{evidencia} Horários do Rio.",
             "confianca": round(float(min(0.95, max(0.05, confianca))), 2),
             "modelo_detector": f"regra-{tipo}-v1",
         })

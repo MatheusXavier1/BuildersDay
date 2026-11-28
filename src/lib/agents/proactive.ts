@@ -22,7 +22,7 @@ const INSTRUCOES = [
   "A pessoa pediu para ser avisada da hora de sair. O sistema só chama você quando faltam de 0 a 15 minutos para isso e ela ainda não foi avisada: esse é o momento do aviso.",
   "Por padrão, notifique (shouldNotify true). Só deixe de notificar se os fatos mostrarem que o aviso seria enganoso ou inútil, por exemplo um horário incoerente.",
   "Eventos são candidatos, não confirmados. Eles não são motivo para silenciar o aviso: se afetarem este embarque, mencione-os como possibilidade; evento de confiança baixa ou de outro trecho pode ser omitido.",
-  "Se notificar, escreva alertMessage em pt-BR, texto simples, até 280 caracteres, dizendo em quantos minutos sair, a linha, o horário previsto no ponto e o evento relevante, se houver.",
+  "Se notificar, escreva alertMessage em pt-BR, texto simples, até 280 caracteres, dizendo até que horas sair (sair_de_casa_as) e em quantos minutos, a linha, o horário previsto no ponto e o evento relevante, se houver.",
   "Não atribua causas que não estejam nos fatos. Escreva com acentuação correta do português.",
   "confidence (0 a 1) é a sua confiança na decisão. Se não notificar, alertMessage é null.",
 ].join("\n");
@@ -60,7 +60,7 @@ function alertaSemModelo({ item, evidence }: Candidato): string {
   const [e] = evidence.etas;
   const sair = Math.floor(evidence.minutesUntilLeave);
   return cortar(
-    `${sair <= 0 ? "Saia agora" : `Saia em ${sair} min`} para ${item.title}: linha ${e.servico} ` +
+    `${sair <= 0 ? "Saia agora" : `Saia em ${sair} min, até ${noRio(evidence.leaveBy).hhmm},`} para ${item.title}: linha ${e.servico} ` +
       `prevista às ${noRio(e.chegada_prevista).hhmm} no ponto ${e.stop_name}.`,
   );
 }
