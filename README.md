@@ -5,7 +5,6 @@ Assistente de mobilidade para o Rio: diz onde está o ônibus, avisa quando sair
 ## Links
 
 - **Produto web (Vercel):** `https://buildersday-ten.vercel.app/`
-- **Bot do Telegram (Railway):** `[COLE_O_HANDLE_DO_BOT]` — `[COLE_A_URL_DO_RAILWAY_SE_HOUVER]`
 
 ## Teste em 1 minuto
 
