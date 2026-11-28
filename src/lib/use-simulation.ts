@@ -12,8 +12,8 @@ import type { UiAlert } from "@/components/MessagesArea";
 import type { EventType, NextAlertResponse, ProactiveResponse, Routine, TimelineResponse } from "@/types/mobility";
 
 export const HORA_INICIAL = "2026-01-03T13:15:00Z"; // 10:15 no Rio
-/** Janela usada até /api/timeline responder: 10:00–11:10 no Rio. */
-const JANELA_PADRAO = { inicio: "2026-01-03T13:00:00Z", fim: "2026-01-03T14:10:00Z" };
+/** Janela usada até /api/timeline responder: 00:00–23:59 no Rio (24h completas). */
+const JANELA_PADRAO = { inicio: "2026-01-03T03:00:00Z", fim: "2026-01-04T03:00:00Z" };
 
 /** Intervalo real, em ms, para cada minuto simulado. */
 export const VELOCIDADES = { 1: 4000, 2: 2000, 5: 800 } as const;

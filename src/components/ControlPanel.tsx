@@ -23,8 +23,8 @@ export default function ControlPanel({ tempo, agenda, rotina, testes }: ControlP
   return (
     <aside aria-label="Painel de controle" className="space-y-3">
       <header className="flex items-center gap-3">
-        <div aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl overflow-hidden">
-          <Image src="/boralá-logo.png" alt="Bora Lá logo" width={40} height={40} className="w-full h-full object-cover" priority />
+        <div aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full overflow-hidden">
+          <Image src="/boralá-icon.png" alt="Bora Lá icon" width={40} height={40} className="w-full h-full object-cover" priority />
         </div>
         <div className="min-w-0 flex-1">
           <h1 className="text-xl font-extrabold leading-tight tracking-tight text-slate-900">Bora Lá</h1>
