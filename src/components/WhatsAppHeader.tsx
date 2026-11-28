@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const icone = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "currentColor" } as const;
 
 /** Cabeçalho da conversa. Voltar, câmera, telefone e menu são apenas decorativos. */
@@ -8,8 +10,8 @@ export default function WhatsAppHeader({ typing }: { typing: boolean }) {
         <path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20v-2Z" />
       </svg>
       <div className="relative shrink-0">
-        <div aria-hidden className="flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366] text-xl">
-          🚌
+        <div aria-hidden className="flex h-10 w-10 items-center justify-center rounded-full overflow-hidden">
+          <Image src="/boralá-icon.png" alt="Bora Lá icon" width={40} height={40} className="w-full h-full object-cover" priority />
         </div>
         <svg className="absolute -bottom-0.5 -right-0.5" width="16" height="16" viewBox="0 0 24 24" role="img" aria-label="Verificado">
           <circle cx="12" cy="12" r="11" fill="#1DA1F2" stroke="#075E54" strokeWidth="2" />
