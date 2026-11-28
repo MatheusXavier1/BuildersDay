@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ChatMessage, Routine, ConsolidatedRoutineItem } from "@/types/mobility";
 import AgendaSection from "@/components/AgendaSection";
 import ControlPanel from "@/components/ControlPanel";
@@ -25,6 +25,22 @@ export default function Home() {
   const sim = useSimulation(routine, proximaOrdem);
   const currentTime = sim.time;
   const googleCalendar = useGoogleCalendar(setRoutine);
+  const [welcomeAdded, setWelcomeAdded] = useState(false);
+
+  // Adicionar mensagem de boas-vindas na primeira vez
+  useEffect(() => {
+    if (!welcomeAdded && messages.length === 0) {
+      const welcomeMessage: UiMessage = {
+        role: "assistant",
+        content:
+          "👋 Oi! Bem-vindo ao Bora Lá, seu copiloto de mobilidade no Rio.\n\nPara começar, gostaria de saber mais sobre sua rotina:\n\n1️⃣ **Onde você mora?** (Endereço ou bairro)\n2️⃣ **Que horário você sai de casa normalmente?**\n3️⃣ **Para onde você vai com mais frequência?** (Trabalho, escola, faculdade, etc.)\n4️⃣ **Você usa outras áreas com transporte público?** (Lazer, compras, compromissos)\n\nCompartilhe esses detalhes para eu personalizar melhor os alertas de saída! 🚌",
+        at: currentTime,
+        seq: ++ordem.current,
+      };
+      setMessages([welcomeMessage]);
+      setWelcomeAdded(true);
+    }
+  }, [welcomeAdded, messages.length, currentTime, ordem]);
 
   const handleSendMessage = async (content: string) => {
     if (!content.trim()) return;
