@@ -38,14 +38,15 @@ function fatos({ item, evidence }: Candidato, simulatedTime: string): string {
   const [escolhido, ...seguintes] = evidence.etas;
   const eta = (e: typeof escolhido) => ({
     linha: e.servico, destino: e.destino, chega_as: noRio(e.chegada_prevista).hhmm,
-    em_minutos: Math.round(minutosEntre(simulatedTime, e.chegada_prevista)),
+    em_minutos: Math.floor(minutosEntre(simulatedTime, e.chegada_prevista)),
   });
   return JSON.stringify({
     agora: noRio(simulatedTime).hhmm,
     compromisso: { titulo: item.title, hora: item.targetTime },
     ponto: nomeDoPonto(evidence.stop_id) ?? item.originLabel,
     sair_de_casa_as: noRio(evidence.leaveBy).hhmm,
-    minutos_ate_sair: evidence.minutesUntilLeave,
+    // arredonda para baixo, como a hora HH:MM, para o texto não se contradizer
+    minutos_ate_sair: Math.floor(evidence.minutesUntilLeave),
     folga_casa_ao_ponto_min: item.bufferMinutes,
     onibus_escolhido: eta(escolhido),
     onibus_seguintes: seguintes.map(eta),

@@ -283,6 +283,22 @@ export const CalendarParseResponse = z.object({
 });
 export type CalendarParseResponse = z.infer<typeof CalendarParseResponse>;
 
+/** GET /api/timeline?linhas= — janela do replay e marcos de Nível 2 para a linha do tempo. */
+export const TimelineResponse = z.object({
+  inicio: IsoUtc,
+  fim: IsoUtc,
+  eventos: z.array(z.object({ t: IsoUtc, tipo: EventType, servico: z.string(), descricao: z.string() })),
+});
+export type TimelineResponse = z.infer<typeof TimelineResponse>;
+
+/** POST /api/proactive/next — body ProactiveRequest. Sem LLM. */
+export const NextAlertResponse = z.object({
+  simulatedTime: IsoUtc.nullable(), // para onde pular; null = nada à frente
+  title: z.string().nullable(),
+  motivo: z.enum(["alerta", "compromisso"]).nullable(), // compromisso = 15 min antes, sem aviso calculado
+});
+export type NextAlertResponse = z.infer<typeof NextAlertResponse>;
+
 // ---------------------------------------------------------------------------
 // Google Agenda (OAuth sem banco: token só em cookie httpOnly de sessão)
 // ---------------------------------------------------------------------------

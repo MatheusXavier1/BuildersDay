@@ -31,3 +31,49 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none' stroke='%238a7f6e' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' opacity='.16'%3E%3Crect x='10' y='12' width='28' height='18' rx='4'/%3E%3Cpath d='M10 22h28M17 12v10M25 12v10'/%3E%3Ccircle cx='17' cy='32' r='2.5'/%3E%3Ccircle cx='31' cy='32' r='2.5'/%3E%3Cpath d='M84 10c-6 0-10 4-10 10 0 7 10 17 10 17s10-10 10-17c0-6-4-10-10-10Z'/%3E%3Ccircle cx='84' cy='20' r='3.5'/%3E%3Ccircle cx='55' cy='62' r='12'/%3E%3Cpath d='M55 55v8l6 3'/%3E%3Cpath d='M88 70h22v14H98l-6 6v-6h-4Z'/%3E%3Cpath d='M12 82c8-8 16 8 24 0M30 76l7 6-7 6'/%3E%3Cpath d='m66 96 3 7 7 .5-5.500 5 2 7-6.500-4-6.500 4 2-7-5.500-5 7-.5Z'/%3E%3C/svg%3E");
   background-size: 120px 120px;
 }
+
+/* linha do tempo do relógio simulado */
+.linha-do-tempo {
+  appearance: none;
+  height: 16px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: none;
+}
+.linha-do-tempo::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #128c7e var(--progresso), #e2e8f0 var(--progresso));
+}
+.linha-do-tempo::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -5px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #075e54;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+}
+.linha-do-tempo::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+.linha-do-tempo::-moz-range-progress {
+  height: 6px;
+  border-radius: 999px;
+  background: #128c7e;
+}
+.linha-do-tempo::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #075e54;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+}
+.linha-do-tempo:focus-visible {
+  outline: 2px solid #128c7e;
+  outline-offset: 2px;
+}

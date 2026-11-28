@@ -14,7 +14,7 @@ interface AgendaSectionProps {
 }
 
 const secundario =
-  "flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 transition hover:bg-slate-100 disabled:opacity-50";
+  "flex-1 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-800 transition hover:bg-slate-100 disabled:opacity-50";
 
 export default function AgendaSection({
   onItemsReceived,
@@ -69,12 +69,12 @@ export default function AgendaSection({
             // navegação completa: o servidor redireciona para o consentimento do Google
             <a
               href="/api/auth/google"
-              className="block rounded-lg bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
+              className="block rounded-lg bg-blue-600 px-4 py-1.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
             >
               Conectar Google Agenda
             </a>
           ) : (
-            <button disabled className="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white opacity-50">
+            <button disabled className="w-full rounded-lg bg-blue-600 px-4 py-1.5 text-sm font-semibold text-white opacity-50">
               Conectar Google Agenda
             </button>
           )}
