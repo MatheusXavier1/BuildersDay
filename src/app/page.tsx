@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ChatMessage, Routine, ConsolidatedRoutineItem } from "@/types/mobility";
+import { ChatMessage, Routine, ConsolidatedRoutineItem, PERFIL_VAZIO, type UserProfile } from "@/types/mobility";
 import AgendaSection from "@/components/AgendaSection";
 import ControlPanel from "@/components/ControlPanel";
 import MessageInput from "@/components/MessageInput";
@@ -18,6 +18,7 @@ import { useSimulation } from "@/lib/use-simulation";
 export default function Home() {
   const [messages, setMessages] = useState<UiMessage[]>([]);
   const [routine, setRoutine] = useState<Routine>([]);
+  const [profile, setProfile] = useState<UserProfile>(PERFIL_VAZIO); // casa e lugares; só em memória
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const ordem = useRef(0); // posição de cada bolha na conversa
@@ -33,7 +34,7 @@ export default function Home() {
       const welcomeMessage: UiMessage = {
         role: "assistant",
         content:
-          "👋 Oi! Bem-vindo ao Bora Lá, seu copiloto de mobilidade no Rio.\n\nPara começar, gostaria de saber mais sobre sua rotina:\n\n1️⃣ **Onde você mora?** (Endereço ou bairro)\n2️⃣ **Que horário você sai de casa normalmente?**\n3️⃣ **Para onde você vai com mais frequência?** (Trabalho, escola, faculdade, etc.)\n4️⃣ **Você usa outras áreas com transporte público?** (Lazer, compras, compromissos)\n\nCompartilhe esses detalhes para eu personalizar melhor os alertas de saída! 🚌",
+          "👋 Oi! Bem-vindo ao Bora Lá, seu copiloto de mobilidade no Rio.\n\nPara começar, gostaria de saber mais sobre sua rotina:\n\n1️⃣ Onde você mora? (Endereço ou bairro)\n2️⃣ Que horário você sai de casa normalmente?\n3️⃣ Para onde você vai com mais frequência? (Trabalho, escola, faculdade, etc.)\n4️⃣ Você usa outras áreas com transporte público? (Lazer, compras, compromissos)\n\nCompartilhe esses detalhes para eu personalizar melhor os alertas de saída! 🚌",
         at: currentTime,
         seq: ++ordem.current,
       };
@@ -59,6 +60,7 @@ export default function Home() {
           messages: [...messages, userMessage].slice(-30).map(({ role, content }): ChatMessage => ({ role, content })),
           simulatedTime: currentTime,
           routine,
+          profile,
           channel: "web",
         }),
       });
@@ -74,6 +76,7 @@ export default function Home() {
         { role: "assistant", content: data.reply, at: currentTime, seq: ++ordem.current },
       ]);
       setRoutine(data.updatedRoutine);
+      setProfile(data.updatedProfile);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unknown error");
       setMessages((prev) => prev.slice(0, -1));

@@ -32,7 +32,10 @@ export default function RoutineSection({ routine, onRemoveItem }: { routine: Rou
             .map((item) => (
               <li key={item.id} className="rounded-lg border border-slate-200 bg-white p-2.5">
                 <div className="flex items-start gap-2">
-                  <span className="font-mono text-sm font-bold text-slate-900">{item.targetTime}</span>
+                  <span className="font-mono text-sm font-bold text-slate-900">
+                    {item.timeType === "sair" && <span className="mr-1 text-xs font-medium text-slate-500">sair</span>}
+                    {item.targetTime}
+                  </span>
                   <span className="min-w-0 flex-1 break-words text-sm font-semibold text-slate-900">{item.title}</span>
                   <button
                     onClick={() => onRemoveItem(item.id)}

@@ -11,6 +11,8 @@ import { doRio, minutosEntre, noRio, toIso } from "./time";
 export const ANTECEDENCIA_MIN = 20;
 /** Só avisa quando falta de 0 a JANELA_AVISO_MIN minutos para sair de casa. */
 export const JANELA_AVISO_MIN = 15;
+/** Passado este tempo da hora de sair, a volta de hoje não gera mais aviso. */
+const TOLERANCIA_SAIDA_MIN = 30;
 
 /**
  * O item vale na data (do Rio) do relógio simulado?
@@ -34,8 +36,9 @@ export function chaveDoEvento(item: ConsolidatedRoutineItem, simulatedTime: stri
 }
 
 /**
- * Cálculo determinístico: escolhe o ônibus que chega mais perto de (compromisso − 20 min)
- * sem passar disso, e calcula leaveBy = chegada − bufferMinutes.
+ * Cálculo determinístico. Para "chegar": o ônibus que chega ao ponto mais perto de
+ * (compromisso − 20 min) sem passar disso. Para "sair" (voltas): o primeiro ônibus que chega
+ * ao ponto a partir de (hora de sair + folga). Nos dois, leaveBy = chegada − bufferMinutes.
  * Devolve null se o item não vale hoje, não tem ponto ou não há ônibus previsto a tempo.
  */
 export function calcularEvidencia(
@@ -44,18 +47,25 @@ export function calcularEvidencia(
 ): ProactiveEvidence | null {
   if (!item.originStopId || !valeNaData(item, simulatedTime)) return null;
   const compromisso = doRio(noRio(simulatedTime).ymd, item.targetTime);
-  const limite = toIso(compromisso - ANTECEDENCIA_MIN * 60000);
+  const vaiSair = item.timeType === "sair";
+  if (vaiSair && Date.parse(simulatedTime) > compromisso + TOLERANCIA_SAIDA_MIN * 60000) return null;
+  const limite = toIso(
+    vaiSair ? compromisso + item.bufferMinutes * 60000 : compromisso - ANTECEDENCIA_MIN * 60000,
+  );
 
   const preferidas = normalizarLinhas(item.preferredLines);
   const chegadas = chegadasNoPonto(simulatedTime, item.originStopId, preferidas);
-  const escolhido = chegadas.findLastIndex((eta) => eta.chegada_prevista <= limite);
+  const escolhido = vaiSair
+    ? chegadas.findIndex((eta) => eta.chegada_prevista >= limite)
+    : chegadas.findLastIndex((eta) => eta.chegada_prevista <= limite);
   const programado =
     escolhido < 0 ? semGps(preferidas, item.originStopId, simulatedTime) : undefined;
   if (escolhido < 0 && !programado) return null;
 
   // com GPS: chegada do ônibus escolhido; sem GPS: pior espera possível (um intervalo inteiro)
+  // quando a hora é a de sair, ela mesma é o momento de ir para o ponto
   const chegarAoPonto = programado
-    ? Date.parse(limite) - programado.headway_min * 60000
+    ? Date.parse(limite) - (vaiSair ? 0 : programado.headway_min * 60000)
     : Date.parse(chegadas[escolhido].chegada_prevista);
   const leaveBy = toIso(chegarAoPonto - item.bufferMinutes * 60000);
   const linhas = preferidas.length ? preferidas : (ponto(item.originStopId)?.servicos ?? []);

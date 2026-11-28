@@ -15,6 +15,7 @@ import {
   type ChatMessage,
   type ChatRequest,
   type ProactiveRequest,
+  type UserProfile,
 } from "../src/types/mobility.ts";
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN ?? "";
@@ -34,13 +35,17 @@ const MAX_ICS_BYTES = 500_000;
 interface Sessao {
   messages: ChatMessage[];
   routine: Routine;
+  profile: UserProfile;
   simulatedTime: string;
   notifiedKeys: string[];
 }
 
 const sessoes = new Map<number, Sessao>();
 
-const novaSessao = (): Sessao => ({ messages: [], routine: [], simulatedTime: INICIO_SIMULADO, notifiedKeys: [] });
+const novaSessao = (): Sessao => ({
+  messages: [], routine: [], profile: { homeAddress: null, places: [] },
+  simulatedTime: INICIO_SIMULADO, notifiedKeys: [],
+});
 
 function sessaoDe(chatId: number): Sessao {
   let s = sessoes.get(chatId);
@@ -107,15 +112,22 @@ async function importarAgenda(ctx: Context & { chat: { id: number } }, corpo: Ca
 
 const bot = new Bot(TOKEN, { client: { apiRoot: TELEGRAM_API } });
 
+const BOAS_VINDAS =
+  "Oi! Eu sou o Bora Lá, seu copiloto de ônibus no Rio. Para te avisar a hora de sair, quero conhecer " +
+  "sua rotina: onde você mora, aonde costuma ir de transporte público e os horários de ida e de volta.\n\n" +
+  "Conte só o que quiser (o endereço não precisa de número). Suas mensagens são processadas pelo Google Gemini, " +
+  "e a rotina fica só na memória desta conversa com o bot.\n\nPara começar: em que rua e bairro você mora?";
+
 bot.command("start", async (ctx) => {
-  sessoes.set(ctx.chat.id, novaSessao());
+  const s = novaSessao();
+  // entra no histórico para o agente saber o que foi perguntado
+  lembrar(s, { role: "assistant", content: BOAS_VINDAS });
+  sessoes.set(ctx.chat.id, s);
+  await ctx.reply(BOAS_VINDAS);
   await ctx.reply(
-    "Fala! Sou seu assistente de ônibus. Conheço as 494 linhas do planejamento da SMTR e uso GPS real gravado " +
-      "(replay das 10h00 às 11h10). Sem sinal de GPS, respondo com o horário programado e aviso. " +
-      `e aviso a hora de sair de casa.\n\nRelógio simulado: ${horaNoRio(INICIO_SIMULADO)}.\n\n` +
+    `Isto é uma demonstração com GPS gravado (10h00 às 11h10). Relógio simulado: ${horaNoRio(INICIO_SIMULADO)}.\n\n` +
       "/agenda conecta a agenda de exemplo\n/avancar anda 5 min e checa se é hora de sair\n" +
-      "/rotina mostra sua rotina\n/reset começa de novo\n\n" +
-      "Pode mandar um .ics do Google Agenda ou perguntar: onde está o 371?",
+      "/rotina mostra sua rotina\n/reset começa de novo",
   );
 });
 
@@ -189,11 +201,12 @@ bot.on("message:text", async (ctx) => {
   const pergunta: ChatMessage = { role: "user", content: texto };
   const pedido: ChatRequest = {
     messages: [...s.messages, pergunta].slice(-30),
-    simulatedTime: s.simulatedTime, routine: s.routine, channel: "telegram",
+    simulatedTime: s.simulatedTime, routine: s.routine, profile: s.profile, channel: "telegram",
   };
   await ctx.replyWithChatAction("typing");
   const resposta = ChatResponse.parse(await api("/api/chat", pedido));
   s.routine = resposta.updatedRoutine;
+  s.profile = resposta.updatedProfile;
   lembrar(s, pergunta, { role: "assistant", content: resposta.reply });
   for (const parte of dividir(resposta.reply)) await ctx.reply(parte);
 });

@@ -42,7 +42,10 @@ function fatos({ item, evidence }: Candidato, simulatedTime: string): string {
   });
   return JSON.stringify({
     agora: noRio(simulatedTime).hhmm,
-    compromisso: { titulo: item.title, hora: item.targetTime },
+    compromisso:
+      item.timeType === "sair"
+        ? { titulo: item.title, hora_em_que_a_pessoa_pretende_sair: item.targetTime }
+        : { titulo: item.title, hora_de_chegar: item.targetTime },
     ponto: nomeDoPonto(evidence.stop_id) ?? item.originLabel,
     sair_de_casa_as: noRio(evidence.leaveBy).hhmm,
     // arredonda para baixo, como a hora HH:MM, para o texto não se contradizer

@@ -163,6 +163,9 @@ export const ConsolidatedRoutineItem = z
     destinationLabel: z.string().nullable(),
     preferredLines: z.array(z.string()), // ["371"]; [] = qualquer linha do ponto
     bufferMinutes: z.number().int().min(0).max(120).default(10), // casa -> ponto + folga
+    // "chegar" (padrão): targetTime é a hora de estar no compromisso.
+    // "sair": targetTime é a hora em que a pessoa sai de casa, do trabalho etc. (voltas).
+    timeType: z.enum(["chegar", "sair"]).optional(),
   })
   .refine((r) => r.date !== null || r.daysOfWeek.length > 0, {
     message: "informe date (avulso) ou daysOfWeek (fixo)",
@@ -182,11 +185,20 @@ export const ChatMessage = z.object({
 });
 export type ChatMessage = z.infer<typeof ChatMessage>;
 
+/** O que a pessoa contou nas boas-vindas. Como a rotina, vive só no cliente. */
+export const UserProfile = z.object({
+  homeAddress: z.string().max(200).nullable(),
+  places: z.array(z.object({ name: z.string().max(80), address: z.string().max(200).nullable() })).max(12),
+});
+export type UserProfile = z.infer<typeof UserProfile>;
+export const PERFIL_VAZIO: UserProfile = { homeAddress: null, places: [] };
+
 export const ChatRequest = z.object({
   messages: z.array(ChatMessage).min(1).max(30), // cliente manda as últimas 30
   simulatedTime: IsoUtc,
   routine: Routine,
   channel: Channel,
+  profile: UserProfile.optional(),
 });
 export type ChatRequest = z.infer<typeof ChatRequest>;
 
@@ -197,6 +209,7 @@ export const ChatToolName = z.enum([
   "consultarOnibusLinha", // posição e previsão (Nível 1) da linha no simulatedTime
   "recomendarRota", // qual linha/sentido leva ao destino, com base nos pontos do replay
   "consultarEventosLinha", // DetectedEvent[] (Nível 2) já detectados até simulatedTime
+  "salvarPerfil", // endereço de casa e locais frequentes
   "cadastrarRotinaFixa", // cria/atualiza item fixed_chat
   "criarEventoGoogleAgenda", // compromisso de uma data: Google Agenda se conectado, senão adhoc_chat
   "removerRotina", // por id
@@ -212,6 +225,7 @@ export type ToolTrace = z.infer<typeof ToolTrace>;
 export const ChatResponse = z.object({
   reply: z.string(), // texto simples (Telegram não renderiza Markdown complexo)
   updatedRoutine: Routine, // rotina completa após as ferramentas; cliente substitui a sua
+  updatedProfile: UserProfile, // perfil completo; o cliente guarda e reenvia em `profile`
   toolTraces: z.array(ToolTrace), // mostrado na UI ("como cheguei nisso") e no README
 });
 export type ChatResponse = z.infer<typeof ChatResponse>;
