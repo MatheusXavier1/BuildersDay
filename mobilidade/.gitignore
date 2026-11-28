@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+previsoes*.csv
+gps_agora.jsonl.gz

@@ -1,0 +1,514 @@
+id_veiculo,servico,shape_id,direction_id,destino,stop_sequence,stop_id,stop_name,chegada_observada
+C47490,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T13:00:21Z
+C47490,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:02:19Z
+C47490,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:02:55Z
+C47490,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:04:05Z
+C47490,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:04:45Z
+C47490,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:05:19Z
+C47490,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:05:50Z
+C47490,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:07:48Z
+C47490,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T13:09:28Z
+C47490,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T13:10:28Z
+C47490,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T13:11:44Z
+C47490,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T13:15:54Z
+C47490,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T13:17:03Z
+C47490,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T13:17:56Z
+C47490,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:19:25Z
+C47490,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T13:20:34Z
+C47490,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T13:21:06Z
+C47490,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T13:21:37Z
+C47490,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T13:22:28Z
+C47490,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T13:23:19Z
+C47490,863,gdmu,0,Circular,72,4115O00072C0,Aroeira,2026-11-21T13:24:04Z
+C47490,863,gdmu,0,Circular,1,au3n,Jardim Clarice,2026-11-21T13:28:56Z
+C47490,863,gdmu,0,Circular,2,t6h9,Lagoa Santa,2026-11-21T13:29:45Z
+C47490,863,gdmu,0,Circular,3,4116O00015C0,Lagoa Grande,2026-11-21T13:30:24Z
+C47490,863,gdmu,0,Circular,4,4116O00016C0,ParkJacarepaguá,2026-11-21T13:30:55Z
+C47490,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:33:00Z
+C47490,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:33:39Z
+C47490,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:34:01Z
+C47490,863,gdmu,0,Circular,8,4116O00070C0,Otávio Malta,2026-11-21T13:35:27Z
+C47490,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:35:50Z
+C47490,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:37:44Z
+C47490,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:41:03Z
+C47490,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:42:38Z
+C47490,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:43:36Z
+C47490,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:43:55Z
+C47490,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:45:37Z
+C47490,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:46:15Z
+C47490,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:47:15Z
+C47490,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:49:25Z
+C47490,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:49:51Z
+C47490,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:50:09Z
+C47490,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:50:33Z
+C47490,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:50:45Z
+C47490,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:52:06Z
+C47490,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:53:02Z
+C47490,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:54:32Z
+C47490,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T13:55:34Z
+C47490,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T13:55:50Z
+C47490,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T13:56:14Z
+C47490,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T13:56:38Z
+C47490,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T13:57:24Z
+C47490,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T13:58:53Z
+C47490,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T13:59:20Z
+C47490,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T13:59:49Z
+C47490,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T14:01:04Z
+C47490,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T14:01:34Z
+C47490,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T14:01:48Z
+C47490,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T14:03:30Z
+C47490,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T14:04:32Z
+C47490,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T14:05:09Z
+C47490,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T14:06:11Z
+C47490,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T14:07:42Z
+C47490,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:08:53Z
+C47490,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T14:09:25Z
+C47490,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:10:01Z
+C47490,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:10:20Z
+C47490,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T14:10:32Z
+C47490,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:10:57Z
+C47490,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T14:11:40Z
+C47490,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T14:12:17Z
+C47490,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T14:12:54Z
+C47490,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T14:13:47Z
+C47490,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T14:14:17Z
+C47490,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T14:15:17Z
+C47490,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T14:18:11Z
+C47490,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T14:18:57Z
+C47490,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T14:20:30Z
+C47490,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T14:21:14Z
+C47490,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T14:21:54Z
+C47490,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T14:22:38Z
+C47490,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:23:37Z
+C47490,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T14:24:34Z
+C47490,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T14:25:28Z
+C47490,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T14:26:43Z
+C47490,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T14:29:50Z
+C47491,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T13:00:30Z
+C47491,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T13:00:52Z
+C47491,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T13:01:32Z
+C47491,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T13:01:53Z
+C47491,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T13:02:39Z
+C47491,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:04:28Z
+C47491,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:04:53Z
+C47491,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:05:59Z
+C47491,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:06:29Z
+C47491,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:06:54Z
+C47491,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:07:19Z
+C47491,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:09:00Z
+C47491,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T13:10:14Z
+C47491,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T13:11:10Z
+C47491,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T13:12:26Z
+C47491,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T13:15:39Z
+C47491,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T13:16:30Z
+C47491,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T13:17:15Z
+C47491,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:19:10Z
+C47491,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T13:20:24Z
+C47491,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T13:20:48Z
+C47491,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T13:21:10Z
+C47491,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T13:21:52Z
+C47491,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T13:22:49Z
+C47491,863,gdmu,0,Circular,1,au3n,Jardim Clarice,2026-11-21T13:27:23Z
+C47491,863,gdmu,0,Circular,2,t6h9,Lagoa Santa,2026-11-21T13:28:07Z
+C47491,863,gdmu,0,Circular,3,4116O00015C0,Lagoa Grande,2026-11-21T13:28:55Z
+C47491,863,gdmu,0,Circular,4,4116O00016C0,ParkJacarepaguá,2026-11-21T13:30:01Z
+C47491,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:32:55Z
+C47491,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:33:22Z
+C47491,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:33:39Z
+C47491,863,gdmu,0,Circular,8,4116O00070C0,Otávio Malta,2026-11-21T13:34:18Z
+C47491,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:35:36Z
+C47491,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:36:56Z
+C47491,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:39:40Z
+C47491,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:42:03Z
+C47491,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:42:43Z
+C47491,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:43:05Z
+C47491,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:45:20Z
+C47491,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:45:53Z
+C47491,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:46:59Z
+C47491,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:49:37Z
+C47491,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:50:21Z
+C47491,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:50:39Z
+C47491,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:51:21Z
+C47491,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:51:43Z
+C47491,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:53:09Z
+C47491,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:54:35Z
+C47491,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:56:22Z
+C47491,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T13:58:15Z
+C47491,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T13:58:50Z
+C47491,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T14:00:08Z
+C47491,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T14:01:21Z
+C47491,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T14:01:57Z
+C47491,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T14:02:43Z
+C47491,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T14:03:50Z
+C47491,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T14:04:11Z
+C47491,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T14:04:26Z
+C47491,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T14:05:55Z
+C47491,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T14:06:14Z
+C47491,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T14:09:02Z
+C47491,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T14:10:10Z
+C47491,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T14:10:33Z
+C47491,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T14:11:31Z
+C47491,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T14:13:34Z
+C47491,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:14:23Z
+C47491,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T14:15:00Z
+C47491,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:15:46Z
+C47491,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:16:10Z
+C47491,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T14:16:28Z
+C47491,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:17:30Z
+C47491,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T14:18:15Z
+C47491,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T14:18:48Z
+C47491,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T14:19:15Z
+C47491,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T14:20:55Z
+C47491,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T14:21:29Z
+C47491,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T14:22:28Z
+C47491,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T14:25:45Z
+C47491,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T14:26:28Z
+C47491,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T14:27:52Z
+C47491,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T14:28:33Z
+C47491,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T14:29:04Z
+C47491,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T14:29:28Z
+C47492,863,gdmu,0,Circular,1,au3n,Jardim Clarice,2026-11-21T13:05:55Z
+C47492,863,gdmu,0,Circular,2,t6h9,Lagoa Santa,2026-11-21T13:06:43Z
+C47492,863,gdmu,0,Circular,3,4116O00015C0,Lagoa Grande,2026-11-21T13:07:28Z
+C47492,863,gdmu,0,Circular,4,4116O00016C0,ParkJacarepaguá,2026-11-21T13:08:17Z
+C47492,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:09:55Z
+C47492,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:10:53Z
+C47492,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:11:22Z
+C47492,863,gdmu,0,Circular,8,4116O00070C0,Otávio Malta,2026-11-21T13:12:19Z
+C47492,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:13:12Z
+C47492,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:15:12Z
+C47492,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:18:08Z
+C47492,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:20:50Z
+C47492,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:21:44Z
+C47492,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:22:06Z
+C47492,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:24:17Z
+C47492,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:24:49Z
+C47492,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:25:58Z
+C47492,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:28:46Z
+C47492,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:29:29Z
+C47492,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:30:11Z
+C47492,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:30:50Z
+C47492,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:31:11Z
+C47492,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:32:45Z
+C47492,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:34:07Z
+C47492,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:36:02Z
+C47492,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T13:38:09Z
+C47492,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T13:38:43Z
+C47492,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T13:40:11Z
+C47492,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T13:41:05Z
+C47492,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T13:42:22Z
+C47492,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T13:44:03Z
+C47492,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T13:44:39Z
+C47492,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T13:45:01Z
+C47492,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T13:45:59Z
+C47492,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T13:47:57Z
+C47492,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T13:48:39Z
+C47492,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T13:51:23Z
+C47492,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T13:52:34Z
+C47492,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T13:53:23Z
+C47492,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T13:55:14Z
+C47492,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T13:57:13Z
+C47492,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T13:58:11Z
+C47492,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T13:58:56Z
+C47492,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T13:59:48Z
+C47492,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:00:09Z
+C47492,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T14:00:20Z
+C47492,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:00:46Z
+C47492,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T14:01:29Z
+C47492,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T14:02:00Z
+C47492,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T14:02:31Z
+C47492,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T14:03:34Z
+C47492,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T14:04:19Z
+C47492,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T14:05:25Z
+C47492,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T14:07:47Z
+C47492,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T14:08:35Z
+C47492,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T14:09:45Z
+C47492,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T14:10:36Z
+C47492,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T14:11:18Z
+C47492,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T14:12:01Z
+C47492,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:13:03Z
+C47492,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T14:15:10Z
+C47492,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T14:16:13Z
+C47492,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T14:17:29Z
+C47492,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T14:21:49Z
+C47492,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T14:22:53Z
+C47492,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T14:23:46Z
+C47492,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:24:32Z
+C47492,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T14:28:39Z
+C47492,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T14:29:34Z
+C47581,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:00:26Z
+C47581,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:01:30Z
+C47581,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:01:49Z
+C47581,863,gdmu,0,Circular,8,4116O00070C0,Otávio Malta,2026-11-21T13:02:57Z
+C47581,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:03:28Z
+C47581,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:05:37Z
+C47581,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:07:15Z
+C47581,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:09:23Z
+C47581,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:10:18Z
+C47581,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:10:39Z
+C47581,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:13:11Z
+C47581,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:14:37Z
+C47581,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:16:02Z
+C47581,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:18:35Z
+C47581,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:19:18Z
+C47581,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:19:35Z
+C47581,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:20:06Z
+C47581,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:20:28Z
+C47581,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:22:01Z
+C47581,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:23:53Z
+C47581,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:25:35Z
+C47581,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T13:26:46Z
+C47581,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T13:27:13Z
+C47581,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T13:27:45Z
+C47581,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T13:28:40Z
+C47581,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T13:29:57Z
+C47581,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T13:31:34Z
+C47581,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T13:32:04Z
+C47581,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T13:32:23Z
+C47581,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T13:32:46Z
+C47581,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T13:34:18Z
+C47581,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T13:34:44Z
+C47581,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T13:37:46Z
+C47581,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T13:38:58Z
+C47581,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T13:39:30Z
+C47581,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T13:41:22Z
+C47581,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T13:43:30Z
+C47581,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T13:44:40Z
+C47581,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T13:45:18Z
+C47581,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T13:46:17Z
+C47581,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T13:46:53Z
+C47581,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T13:47:08Z
+C47581,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T13:48:30Z
+C47581,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T13:49:40Z
+C47581,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T13:50:21Z
+C47581,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T13:50:48Z
+C47581,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T13:51:57Z
+C47581,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T13:52:19Z
+C47581,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T13:53:22Z
+C47581,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:55:48Z
+C47581,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:56:20Z
+C47581,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:57:34Z
+C47581,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:58:13Z
+C47581,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:58:49Z
+C47581,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:59:27Z
+C47581,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:00:01Z
+C47581,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T14:00:57Z
+C47581,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T14:01:37Z
+C47581,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T14:02:58Z
+C47581,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T14:10:07Z
+C47581,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T14:11:38Z
+C47581,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T14:12:53Z
+C47581,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:13:47Z
+C47581,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T14:15:15Z
+C47581,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T14:17:33Z
+C47581,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T14:18:04Z
+C47581,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T14:19:38Z
+C47581,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T14:20:54Z
+C47636,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:00:36Z
+C47636,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:01:16Z
+C47636,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:02:21Z
+C47636,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:03:37Z
+C47636,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:04:53Z
+C47636,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T13:07:21Z
+C47636,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T13:08:11Z
+C47636,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T13:09:50Z
+C47636,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T13:13:00Z
+C47636,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T13:14:02Z
+C47636,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T13:14:57Z
+C47636,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:15:37Z
+C47636,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T13:17:13Z
+C47636,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T13:18:30Z
+C47636,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T13:19:10Z
+C47636,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T13:20:22Z
+C47636,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T13:21:50Z
+C47636,863,gdmu,0,Circular,72,4115O00072C0,Aroeira,2026-11-21T13:22:37Z
+C47636,863,gdmu,0,Circular,1,au3n,Jardim Clarice,2026-11-21T13:23:28Z
+C47636,863,gdmu,0,Circular,2,t6h9,Lagoa Santa,2026-11-21T13:24:19Z
+C47636,863,gdmu,0,Circular,3,4116O00015C0,Lagoa Grande,2026-11-21T13:25:05Z
+C47636,863,gdmu,0,Circular,4,4116O00016C0,ParkJacarepaguá,2026-11-21T13:25:55Z
+C47636,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:28:51Z
+C47636,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:29:18Z
+C47636,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:29:43Z
+C47636,863,gdmu,0,Circular,8,4116O00070C0,Otávio Malta,2026-11-21T13:31:04Z
+C47636,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:31:45Z
+C47636,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:33:18Z
+C47636,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:35:14Z
+C47636,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:38:12Z
+C47636,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:39:21Z
+C47636,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:40:13Z
+C47636,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:43:15Z
+C47636,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:43:55Z
+C47636,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:45:39Z
+C47636,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:48:50Z
+C47636,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:49:46Z
+C47636,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:50:11Z
+C47636,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:51:09Z
+C47636,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:51:48Z
+C47636,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:53:43Z
+C47636,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:55:41Z
+C47636,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:58:01Z
+C47636,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T14:00:39Z
+C47636,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T14:01:36Z
+C47636,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T14:02:45Z
+C47636,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T14:03:44Z
+C47636,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T14:04:16Z
+C47636,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T14:04:55Z
+C47636,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T14:05:29Z
+C47636,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T14:06:25Z
+C47636,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T14:06:48Z
+C47636,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T14:08:38Z
+C47636,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T14:09:02Z
+C47636,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T14:12:03Z
+C47636,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T14:13:49Z
+C47636,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T14:15:05Z
+C47636,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T14:16:44Z
+C47636,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T14:18:59Z
+C47636,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:20:00Z
+C47636,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T14:20:35Z
+C47636,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:21:18Z
+C47636,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:21:44Z
+C47636,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T14:22:00Z
+C47636,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:23:33Z
+C47636,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T14:24:30Z
+C47636,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T14:25:17Z
+C47636,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T14:25:35Z
+C47636,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T14:26:13Z
+C47636,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T14:26:39Z
+C47636,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T14:27:41Z
+C47711,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:00:13Z
+C47711,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:01:04Z
+C47711,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:01:29Z
+C47711,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:04:12Z
+C47711,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:05:04Z
+C47711,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:06:29Z
+C47711,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:08:33Z
+C47711,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:09:09Z
+C47711,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:09:33Z
+C47711,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T13:10:11Z
+C47711,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T13:10:26Z
+C47711,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:11:51Z
+C47711,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T13:13:36Z
+C47711,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T13:15:31Z
+C47711,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T13:16:33Z
+C47711,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T13:17:28Z
+C47711,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T13:18:20Z
+C47711,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T13:19:33Z
+C47711,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T13:20:34Z
+C47711,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T13:21:47Z
+C47711,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T13:22:31Z
+C47711,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T13:23:35Z
+C47711,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T13:23:51Z
+C47711,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T13:24:35Z
+C47711,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T13:25:34Z
+C47711,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T13:27:30Z
+C47711,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T13:29:09Z
+C47711,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T13:29:48Z
+C47711,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T13:31:22Z
+C47711,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T13:33:08Z
+C47711,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T13:34:06Z
+C47711,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T13:34:49Z
+C47711,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T13:35:21Z
+C47711,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T13:35:45Z
+C47711,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T13:36:08Z
+C47711,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T13:37:10Z
+C47711,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T13:38:01Z
+C47711,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T13:38:39Z
+C47711,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T13:39:10Z
+C47711,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T13:40:23Z
+C47711,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T13:40:41Z
+C47711,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T13:41:21Z
+C47711,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:43:24Z
+C47711,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:44:02Z
+C47711,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:45:05Z
+C47711,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:45:36Z
+C47711,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:46:11Z
+C47711,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:46:56Z
+C47711,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:48:12Z
+C47711,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T13:49:24Z
+C47711,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T13:50:35Z
+C47711,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T13:51:57Z
+C47711,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T13:54:54Z
+C47711,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T13:55:44Z
+C47711,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T13:56:36Z
+C47711,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:57:10Z
+C47711,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T13:59:07Z
+C47711,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T13:59:29Z
+C47711,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T13:59:51Z
+C47711,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T14:00:48Z
+C47711,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T14:01:38Z
+C47895,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T13:00:14Z
+C47895,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T13:00:59Z
+C47895,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T13:01:58Z
+C47895,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T13:02:18Z
+C47895,863,gdmu,0,Circular,50,4127O00104C0,Rangel Guilherme,2026-11-21T13:02:56Z
+C47895,863,gdmu,0,Circular,51,4127O00098C9,Machado e Silva,2026-11-21T13:03:12Z
+C47895,863,gdmu,0,Circular,52,4127O00083C0,Estrela Dalva,2026-11-21T13:03:55Z
+C47895,863,gdmu,0,Circular,53,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:06:08Z
+C47895,863,gdmu,0,Circular,54,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:06:41Z
+C47895,863,gdmu,0,Circular,55,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:07:45Z
+C47895,863,gdmu,0,Circular,56,4127O00108C0,"Itanhangá, 2222",2026-11-21T13:08:20Z
+C47895,863,gdmu,0,Circular,57,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:08:48Z
+C47895,863,gdmu,0,Circular,58,4127O00109C0,"Itanhangá, 2524",2026-11-21T13:09:13Z
+C47895,863,gdmu,0,Circular,59,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:09:56Z
+C47895,863,gdmu,0,Circular,60,4127O00110C0,Ana Marta,2026-11-21T13:11:43Z
+C47895,863,gdmu,0,Circular,61,4127O00111C0,Condomínio Jardim Europa,2026-11-21T13:12:38Z
+C47895,863,gdmu,0,Circular,62,4127O00046C0,Regata,2026-11-21T13:13:46Z
+C47895,863,gdmu,0,Circular,63,vcfu,Engenheiro Sousa Filho,2026-11-21T13:17:45Z
+C47895,863,gdmu,0,Circular,64,9ffm,Creche Municipal Otávio Henrique de Oliveira,2026-11-21T13:18:48Z
+C47895,863,gdmu,0,Circular,65,4127O00114C0,Jacarepaguá,2026-11-21T13:19:37Z
+C47895,863,gdmu,0,Circular,66,z2u6,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:20:50Z
+C47895,863,gdmu,0,Circular,67,qy18,Rio das Pedras Shopping,2026-11-21T13:23:30Z
+C47895,863,gdmu,0,Circular,68,elyv,Subida do Pinheiro,2026-11-21T13:24:05Z
+C47895,863,gdmu,0,Circular,69,4115O00027C0,Praça do Pinheiro,2026-11-21T13:24:28Z
+C47895,863,gdmu,0,Circular,70,90jq,"Jacarepaguá, 3750",2026-11-21T13:25:27Z
+C47895,863,gdmu,0,Circular,71,00bw,Engenheiro Souza Filho,2026-11-21T13:26:35Z
+C47895,863,gdmu,0,Circular,72,4115O00072C0,Aroeira,2026-11-21T13:27:22Z
+C47895,863,gdmu,0,Circular,1,au3n,Jardim Clarice,2026-11-21T13:34:06Z
+C47895,863,gdmu,0,Circular,2,t6h9,Lagoa Santa,2026-11-21T13:34:46Z
+C47895,863,gdmu,0,Circular,3,4116O00015C0,Lagoa Grande,2026-11-21T13:35:32Z
+C47895,863,gdmu,0,Circular,4,4116O00016C0,ParkJacarepaguá,2026-11-21T13:36:16Z
+C47895,863,gdmu,0,Circular,5,4116O00062C0,Soldado Péricles Leal Bezerra,2026-11-21T13:37:37Z
+C47895,863,gdmu,0,Circular,6,4116O00063C0,Escola Municipal Marechal Canrobert Pereira Costa,2026-11-21T13:38:39Z
+C47895,863,gdmu,0,Circular,7,4116O00042C0,Soldado Álvaro de Sousa Pereira,2026-11-21T13:38:58Z
+C47895,863,gdmu,0,Circular,9,4116O00067C0,Canal do Anil,2026-11-21T13:41:18Z
+C47895,863,gdmu,0,Circular,10,4116O00040C0,Represa dos Ciganos,2026-11-21T13:44:09Z
+C47895,863,gdmu,0,Circular,11,4116O00068C0,Caminhos da Barra,2026-11-21T13:48:18Z
+C47895,863,gdmu,0,Circular,12,4117O00004C0,Anaparana,2026-11-21T13:51:43Z
+C47895,863,gdmu,0,Circular,13,w7sg,Sergio Pinheiro,2026-11-21T13:52:17Z
+C47895,863,gdmu,0,Circular,14,4117O00006C0,Gabinal,2026-11-21T13:52:41Z
+C47895,863,gdmu,0,Circular,15,fc04,Arroio Fundo,2026-11-21T13:54:22Z
+C47895,863,gdmu,0,Circular,16,4115O00133C0,Escola SESC / SENAC,2026-11-21T13:55:20Z
+C47895,863,gdmu,0,Circular,17,4115O00049C0,Vila Pan-Americana,2026-11-21T13:56:36Z
+C47895,863,gdmu,0,Circular,18,4128O00063C0,Shopping Aerotown,2026-11-21T13:58:46Z
+C47895,863,gdmu,0,Circular,19,4128O00064C0,Aeroporto de Jacarepaguá,2026-11-21T13:59:33Z
+C47895,863,gdmu,0,Circular,20,4128O00208C0,Estação Aeroporto de Jacarepaguá,2026-11-21T13:59:51Z
+C47895,863,gdmu,0,Circular,21,4128O00065C0,Subprefeitura da Barra,2026-11-21T14:00:33Z
+C47895,863,gdmu,0,Circular,22,4128O00066C0,Mercado do Produtor,2026-11-21T14:01:02Z
+C47895,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T14:02:26Z
+C47895,863,gdmu,0,Circular,23,c3qq,Terminal Alvorada :: Plataforma D42,2026-11-21T14:04:55Z
+C47895,863,gdmu,0,Circular,24,4128O00018C0,BarraShopping,2026-11-21T14:07:01Z
+C47895,863,gdmu,0,Circular,25,4128O00020C0,Estação Parque das Rosas,2026-11-21T14:08:35Z
+C47895,863,gdmu,0,Circular,26,4128O00021C0,Parque das Rosas,2026-11-21T14:09:14Z
+C47895,863,gdmu,0,Circular,27,4128O00023C0,Jornalista Ricardo Marinho,2026-11-21T14:10:44Z
+C47895,863,gdmu,0,Circular,28,4128O00024C0,Barra Garden,2026-11-21T14:11:11Z
+C47895,863,gdmu,0,Circular,29,4128O00025C0,Dalcidio Jurandir,2026-11-21T14:11:43Z
+C47895,863,gdmu,0,Circular,30,4128O00183C0,Afrânio Costa,2026-11-21T14:12:25Z
+C47895,863,gdmu,0,Circular,31,4128O00027C0,ION Intelligent Center,2026-11-21T14:13:00Z
+C47895,863,gdmu,0,Circular,32,4128O00028C0,Estação Paulo Malta Resende,2026-11-21T14:13:37Z
+C47895,863,gdmu,0,Circular,33,4128O00029C0,Coronel Paulo Malta Rezende,2026-11-21T14:14:05Z
+C47895,863,gdmu,0,Circular,34,4128O00184C0,Evandro Lins e Silva,2026-11-21T14:15:46Z
+C47895,863,gdmu,0,Circular,35,4128O00030C0,Comitê Olímpico do Brasil,2026-11-21T14:16:18Z
+C47895,863,gdmu,0,Circular,36,4128O00138C0,Metrô Jardim Oceânico :: Ônibus Convencionais,2026-11-21T14:18:46Z
+C47895,863,gdmu,0,Circular,37,4128O00139C0,Paulo Mazzucchelli,2026-11-21T14:19:52Z
+C47895,863,gdmu,0,Circular,38,4128O00033C0,Passarela da Barra,2026-11-21T14:20:25Z
+C47895,863,gdmu,0,Circular,39,4128O00034C0,Gilberto Amado,2026-11-21T14:21:36Z
+C47895,863,gdmu,0,Circular,40,4128O00174C0,Passarela da Barra,2026-11-21T14:23:08Z
+C47895,863,gdmu,0,Circular,41,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:24:08Z
+C47895,863,gdmu,0,Circular,42,4127O00076C0,Poeta Khalil Gibran,2026-11-21T14:24:52Z
+C47895,863,gdmu,0,Circular,43,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:25:37Z
+C47895,863,gdmu,0,Circular,44,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:26:00Z
+C47895,863,gdmu,0,Circular,45,4127O00061C0,Fonseca Costa,2026-11-21T14:26:13Z
+C47895,863,gdmu,0,Circular,46,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:26:49Z
+C47895,863,gdmu,0,Circular,47,4127O00037C0,Marituba,2026-11-21T14:27:53Z
+C47895,863,gdmu,0,Circular,48,4127O00102C0,Jaguaretama,2026-11-21T14:28:48Z
+C47895,863,gdmu,0,Circular,49,4127O00038C0,Chácara,2026-11-21T14:29:18Z

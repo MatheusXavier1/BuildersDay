@@ -1,0 +1,968 @@
+id_veiculo,servico,shape_id,direction_id,destino,stop_sequence,stop_id,stop_name,chegada_observada
+C30044,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:05:23Z
+C30044,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:07:59Z
+C30044,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:08:56Z
+C30044,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:10:22Z
+C30044,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:12:05Z
+C30044,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:13:01Z
+C30044,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:14:06Z
+C30044,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:15:28Z
+C30044,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:17:01Z
+C30044,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:18:10Z
+C30044,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:19:29Z
+C30044,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:20:34Z
+C30044,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:21:35Z
+C30044,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:22:11Z
+C30044,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:22:39Z
+C30044,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:23:07Z
+C30044,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:24:05Z
+C30044,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:25:11Z
+C30044,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:25:50Z
+C30044,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:28:01Z
+C30044,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:32:07Z
+C30044,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:33:07Z
+C30044,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:33:35Z
+C30044,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:33:50Z
+C30044,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:34:28Z
+C30044,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:35:41Z
+C30044,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:36:06Z
+C30044,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:36:28Z
+C30044,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:36:53Z
+C30044,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:37:19Z
+C30044,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:39:35Z
+C30044,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:40:36Z
+C30044,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:41:11Z
+C30044,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:47:39Z
+C30044,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:48:36Z
+C30044,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:49:27Z
+C30044,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:50:50Z
+C30044,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:51:40Z
+C30044,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:52:38Z
+C30044,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:53:48Z
+C30044,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:54:33Z
+C30044,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:55:08Z
+C30044,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:56:00Z
+C30044,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:58:05Z
+C30044,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T14:00:12Z
+C30044,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T14:00:43Z
+C30044,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T14:01:59Z
+C30044,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T14:03:27Z
+C30044,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T14:04:46Z
+C30044,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T14:05:35Z
+C30044,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T14:07:17Z
+C30044,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T14:07:32Z
+C30044,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T14:09:38Z
+C30044,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T14:10:54Z
+C30044,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T14:13:08Z
+C30044,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T14:14:28Z
+C30044,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T14:16:13Z
+C30044,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T14:17:17Z
+C30044,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T14:18:40Z
+C30044,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T14:19:49Z
+C30044,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T14:22:26Z
+C30044,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T14:23:40Z
+C30044,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T14:25:17Z
+C30044,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T14:26:18Z
+C30044,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T14:27:22Z
+C30044,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T14:28:08Z
+C30044,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T14:29:25Z
+C30045,557,6jfq,1,Rio das Pedras,13,2026O00096C0,Praça 24 de Outubro,2026-11-21T13:05:11Z
+C30045,557,6jfq,1,Rio das Pedras,15,2030O00008C0,Sheraton,2026-11-21T13:07:25Z
+C30045,557,6jfq,1,Rio das Pedras,16,2030O00012C0,Vidigal,2026-11-21T13:08:24Z
+C30045,557,6jfq,1,Rio das Pedras,18,2031O00027C0,Ladeira das Yucas,2026-11-21T13:12:21Z
+C30045,557,6jfq,1,Rio das Pedras,20,2031O00028C0,Metrô São Conrado / Rocinha,2026-11-21T13:14:24Z
+C30045,557,6jfq,1,Rio das Pedras,21,2031O00018C0,Metrô São Conrado / Rocinha,2026-11-21T13:15:19Z
+C30045,557,6jfq,1,Rio das Pedras,27,4126O00003C0,Pedra da Gávea,2026-11-21T13:24:43Z
+C30045,557,6jfq,1,Rio das Pedras,29,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:28:03Z
+C30045,557,6jfq,1,Rio das Pedras,30,4128O00204C0,Sorimã,2026-11-21T13:30:09Z
+C30045,557,6jfq,1,Rio das Pedras,38,4127O00037C0,Marituba,2026-11-21T13:36:48Z
+C30045,557,6jfq,1,Rio das Pedras,39,4127O00102C0,Jaguaretama,2026-11-21T13:37:13Z
+C30045,557,6jfq,1,Rio das Pedras,41,4127O00104C0,Rangel Guilherme,2026-11-21T13:38:31Z
+C30045,557,6jfq,1,Rio das Pedras,42,4127O00098C9,Machado e Silva,2026-11-21T13:38:58Z
+C30045,557,6jfq,1,Rio das Pedras,45,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:42:53Z
+C30045,557,6jfq,1,Rio das Pedras,46,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:44:12Z
+C30045,557,6jfq,1,Rio das Pedras,48,4127O00090C0,"Itanhangá, 2240",2026-11-21T13:45:25Z
+C30045,557,6jfq,1,Rio das Pedras,50,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:47:02Z
+C30045,557,6jfq,1,Rio das Pedras,56,4115O00247C0,Amparo,2026-11-21T13:55:53Z
+C30045,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T14:11:52Z
+C30045,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T14:13:51Z
+C30045,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T14:15:23Z
+C30045,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T14:16:45Z
+C30045,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:18:57Z
+C30045,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T14:19:49Z
+C30045,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T14:20:49Z
+C30045,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T14:22:10Z
+C30045,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T14:23:58Z
+C30045,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T14:25:01Z
+C30045,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T14:26:29Z
+C30045,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T14:27:13Z
+C30045,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:27:59Z
+C30045,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T14:29:00Z
+C30045,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T14:29:54Z
+C30046,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T12:58:10Z
+C30046,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T12:59:13Z
+C30046,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:00:40Z
+C30046,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:01:22Z
+C30046,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:02:29Z
+C30046,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:03:20Z
+C30046,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:04:15Z
+C30046,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:05:02Z
+C30046,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:06:30Z
+C30046,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:08:17Z
+C30046,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:10:26Z
+C30046,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:11:17Z
+C30046,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:12:02Z
+C30046,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:13:35Z
+C30046,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:15:06Z
+C30046,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:16:10Z
+C30046,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:18:39Z
+C30046,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:19:05Z
+C30046,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:21:37Z
+C30046,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:22:51Z
+C30046,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:26:16Z
+C30046,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:28:26Z
+C30046,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:30:35Z
+C30046,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:32:17Z
+C30046,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:33:20Z
+C30046,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:34:29Z
+C30046,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:36:45Z
+C30046,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:37:48Z
+C30046,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:39:53Z
+C30046,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:42:02Z
+C30046,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:42:18Z
+C30046,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:42:30Z
+C30046,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:42:34Z
+C30046,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:42:37Z
+C30046,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:42:45Z
+C30046,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:43:47Z
+C30046,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:44:54Z
+C30046,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:46:33Z
+C30046,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:47:56Z
+C30046,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:48:42Z
+C30046,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:50:29Z
+C30046,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:50:57Z
+C30046,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:51:57Z
+C30046,557,6jfq,1,Rio das Pedras,2,2024O00043S0,"BRS 1,3,I: Raimundo Corrêa",2026-11-21T14:10:56Z
+C30046,557,6jfq,1,Rio das Pedras,3,2024O00030S0,"BRS 1,3,I: Barão de Ipanema",2026-11-21T14:11:58Z
+C30048,557,6jfq,1,Rio das Pedras,20,2031O00028C0,Metrô São Conrado / Rocinha,2026-11-21T13:03:38Z
+C30048,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T14:01:41Z
+C30048,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T14:03:51Z
+C30048,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T14:06:31Z
+C30048,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T14:07:49Z
+C30048,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:09:30Z
+C30048,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T14:10:07Z
+C30048,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T14:11:00Z
+C30048,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T14:12:14Z
+C30048,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T14:13:26Z
+C30048,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T14:14:10Z
+C30048,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T14:15:32Z
+C30048,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T14:16:21Z
+C30048,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:16:55Z
+C30048,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T14:18:08Z
+C30048,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T14:18:40Z
+C30048,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T14:19:08Z
+C30048,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T14:19:52Z
+C30048,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T14:21:25Z
+C30048,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T14:22:04Z
+C30048,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T14:25:16Z
+C30048,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T14:28:40Z
+C30049,557,6jfq,1,Rio das Pedras,5,2024O00045S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:04:17Z
+C30049,557,6jfq,1,Rio das Pedras,13,2026O00096C0,Praça 24 de Outubro,2026-11-21T13:21:06Z
+C30049,557,6jfq,1,Rio das Pedras,16,2030O00012C0,Vidigal,2026-11-21T13:24:18Z
+C30049,557,6jfq,1,Rio das Pedras,32,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T13:46:21Z
+C30049,557,6jfq,1,Rio das Pedras,33,4127O00076C0,Poeta Khalil Gibran,2026-11-21T13:46:48Z
+C30049,557,6jfq,1,Rio das Pedras,34,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T13:47:20Z
+C30049,557,6jfq,1,Rio das Pedras,44,4127O00084C0,Itanhangá Centro Médico,2026-11-21T13:54:40Z
+C30049,557,6jfq,1,Rio das Pedras,45,4127O00087C0,Pedra do Itanhangá,2026-11-21T13:55:08Z
+C30049,557,6jfq,1,Rio das Pedras,46,4127O00106C0,"Itanhangá, 2992",2026-11-21T13:56:28Z
+C30049,557,6jfq,1,Rio das Pedras,52,4127O00111C0,Condomínio Jardim Europa,2026-11-21T14:01:11Z
+C30049,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T14:22:39Z
+C30049,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T14:23:52Z
+C30049,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T14:24:50Z
+C30049,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T14:26:20Z
+C30049,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:27:52Z
+C30049,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T14:28:53Z
+C30050,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:01:09Z
+C30050,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:01:41Z
+C30050,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:03:42Z
+C30050,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:04:47Z
+C30050,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:06:40Z
+C30050,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:07:50Z
+C30050,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:09:31Z
+C30050,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:11:27Z
+C30050,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:11:55Z
+C30050,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:13:11Z
+C30050,557,6jfq,1,Rio das Pedras,3,2024O00030S0,"BRS 1,3,I: Barão de Ipanema",2026-11-21T13:28:49Z
+C30050,557,6jfq,1,Rio das Pedras,5,2024O00045S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:32:12Z
+C30050,557,6jfq,1,Rio das Pedras,22,2031O00013C0,Golf Clube,2026-11-21T14:00:16Z
+C30050,557,6jfq,1,Rio das Pedras,27,4126O00003C0,Pedra da Gávea,2026-11-21T14:06:12Z
+C30050,557,6jfq,1,Rio das Pedras,30,4128O00204C0,Sorimã,2026-11-21T14:11:29Z
+C30050,557,6jfq,1,Rio das Pedras,34,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:15:32Z
+C30050,557,6jfq,1,Rio das Pedras,46,4127O00106C0,"Itanhangá, 2992",2026-11-21T14:27:48Z
+C30054,557,6jfq,1,Rio das Pedras,31,4128O00130C0,Professor Ferreira da Rosa,2026-11-21T13:01:48Z
+C30060,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:29:03Z
+C30060,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:30:54Z
+C30060,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:31:57Z
+C30060,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:33:40Z
+C30060,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:35:25Z
+C30060,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:35:58Z
+C30060,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:37:19Z
+C30060,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:38:46Z
+C30060,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:40:32Z
+C30060,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:41:28Z
+C30060,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:43:47Z
+C30060,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:45:06Z
+C30060,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:46:49Z
+C30060,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:48:30Z
+C30060,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:49:18Z
+C30060,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:49:50Z
+C30060,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:50:58Z
+C30060,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:52:11Z
+C30060,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:52:52Z
+C30060,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:54:48Z
+C30060,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:55:59Z
+C30060,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:57:29Z
+C30060,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:58:00Z
+C30060,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:58:32Z
+C30060,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:59:02Z
+C30060,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:59:21Z
+C30060,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:59:46Z
+C30060,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T14:00:11Z
+C30060,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T14:00:41Z
+C30060,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T14:01:14Z
+C30060,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T14:03:36Z
+C30060,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T14:04:30Z
+C30060,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T14:05:19Z
+C30060,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T14:09:25Z
+C30060,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T14:11:43Z
+C30060,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T14:12:33Z
+C30060,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T14:13:19Z
+C30060,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T14:14:28Z
+C30060,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T14:15:00Z
+C30060,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T14:15:56Z
+C30060,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T14:16:28Z
+C30060,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T14:17:58Z
+C30060,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T14:18:38Z
+C30060,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T14:19:52Z
+C30060,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T14:22:12Z
+C30060,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T14:24:15Z
+C30060,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T14:25:00Z
+C30060,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T14:26:13Z
+C30060,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T14:27:37Z
+C30060,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T14:28:44Z
+C30062,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:14:52Z
+C30062,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:16:22Z
+C30062,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:17:26Z
+C30062,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:19:50Z
+C30062,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:21:51Z
+C30062,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:22:43Z
+C30062,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:23:42Z
+C30062,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:25:03Z
+C30062,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:26:31Z
+C30062,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:27:36Z
+C30062,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:28:57Z
+C30062,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:29:47Z
+C30062,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:30:45Z
+C30062,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:31:53Z
+C30062,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:32:28Z
+C30062,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:32:56Z
+C30062,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:33:37Z
+C30062,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:34:58Z
+C30062,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:35:39Z
+C30062,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:38:21Z
+C30062,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:41:32Z
+C30062,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:43:03Z
+C30062,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:43:32Z
+C30062,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:43:48Z
+C30062,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:44:33Z
+C30062,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:45:35Z
+C30062,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:46:00Z
+C30062,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:46:23Z
+C30062,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:46:48Z
+C30062,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:47:19Z
+C30062,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:49:59Z
+C30062,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:50:47Z
+C30062,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:51:33Z
+C30062,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:54:43Z
+C30062,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:56:33Z
+C30062,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:57:29Z
+C30062,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:58:25Z
+C30062,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:59:58Z
+C30062,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T14:00:30Z
+C30062,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T14:01:41Z
+C30062,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T14:02:33Z
+C30062,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T14:03:20Z
+C30062,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T14:03:45Z
+C30062,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T14:04:55Z
+C30062,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T14:08:44Z
+C30062,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T14:10:19Z
+C30062,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T14:11:07Z
+C30062,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T14:11:55Z
+C30062,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T14:13:14Z
+C30062,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T14:14:21Z
+C30062,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T14:15:11Z
+C30062,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T14:17:02Z
+C30062,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T14:17:16Z
+C30062,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T14:19:34Z
+C30062,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T14:22:14Z
+C30062,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T14:26:23Z
+C30062,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T14:28:24Z
+C30065,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:00:13Z
+C30065,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:01:01Z
+C30065,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:03:04Z
+C30065,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:04:25Z
+C30065,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:05:32Z
+C30065,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:07:47Z
+C30065,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:08:51Z
+C30065,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:09:42Z
+C30065,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:10:26Z
+C30065,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:12:08Z
+C30065,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:12:35Z
+C30065,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:14:43Z
+C30065,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:15:10Z
+C30065,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:16:35Z
+C30065,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:17:44Z
+C30065,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:18:28Z
+C30065,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:20:00Z
+C30065,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:20:23Z
+C30065,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:21:16Z
+C30065,557,6jfq,1,Rio das Pedras,32,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:23:18Z
+C30065,557,6jfq,1,Rio das Pedras,33,4127O00076C0,Poeta Khalil Gibran,2026-11-21T14:24:18Z
+C30065,557,6jfq,1,Rio das Pedras,34,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T14:25:03Z
+C30065,557,6jfq,1,Rio das Pedras,35,4127O00034C0,Praça Senador Melo Viera,2026-11-21T14:25:26Z
+C30065,557,6jfq,1,Rio das Pedras,36,4127O00061C0,Fonseca Costa,2026-11-21T14:25:40Z
+C30065,557,6jfq,1,Rio das Pedras,37,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:26:47Z
+C30065,557,6jfq,1,Rio das Pedras,38,4127O00037C0,Marituba,2026-11-21T14:27:42Z
+C30065,557,6jfq,1,Rio das Pedras,39,4127O00102C0,Jaguaretama,2026-11-21T14:28:37Z
+C30065,557,6jfq,1,Rio das Pedras,40,4127O00038C0,Chácara,2026-11-21T14:29:27Z
+C30066,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:00:54Z
+C30066,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:02:51Z
+C30066,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:04:14Z
+C30066,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:06:11Z
+C30066,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:07:12Z
+C30066,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:08:54Z
+C30066,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:10:02Z
+C30066,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:11:01Z
+C30066,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:12:09Z
+C30066,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:13:46Z
+C30066,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:15:25Z
+C30066,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:16:27Z
+C30066,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:18:23Z
+C30066,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:18:51Z
+C30066,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:19:13Z
+C30066,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:20:41Z
+C30066,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:22:43Z
+C30066,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:24:30Z
+C30066,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:24:54Z
+C30066,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:25:48Z
+C30066,557,6jfq,1,Rio das Pedras,27,4126O00003C0,Pedra da Gávea,2026-11-21T14:29:39Z
+C30067,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:41:11Z
+C30067,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:42:52Z
+C30067,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:44:41Z
+C30067,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:45:40Z
+C30067,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:47:46Z
+C30067,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:48:37Z
+C30067,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:50:09Z
+C30067,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:51:36Z
+C30067,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:53:08Z
+C30067,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:54:38Z
+C30067,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:56:12Z
+C30067,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:57:49Z
+C30067,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:59:01Z
+C30067,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:59:56Z
+C30067,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T14:00:32Z
+C30067,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T14:01:13Z
+C30067,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T14:02:00Z
+C30067,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T14:03:24Z
+C30067,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T14:04:02Z
+C30067,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T14:06:51Z
+C30067,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T14:12:26Z
+C30067,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T14:13:50Z
+C30067,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T14:14:12Z
+C30067,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T14:14:54Z
+C30067,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T14:15:44Z
+C30067,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T14:16:28Z
+C30067,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T14:17:07Z
+C30067,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T14:17:38Z
+C30067,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T14:18:11Z
+C30067,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T14:18:53Z
+C30067,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T14:21:56Z
+C30067,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T14:22:56Z
+C30067,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T14:23:44Z
+C30067,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T14:27:33Z
+C30069,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:00:39Z
+C30069,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:03:25Z
+C30069,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:04:10Z
+C30069,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:04:45Z
+C30069,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:08:46Z
+C30069,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:11:00Z
+C30069,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:12:02Z
+C30069,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:12:53Z
+C30069,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:14:04Z
+C30069,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:14:38Z
+C30069,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:15:37Z
+C30069,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:16:04Z
+C30069,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:16:50Z
+C30069,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:17:16Z
+C30069,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:18:25Z
+C30069,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:20:32Z
+C30069,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:22:15Z
+C30069,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:22:47Z
+C30069,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:24:30Z
+C30069,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:26:11Z
+C30069,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:27:29Z
+C30069,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:28:36Z
+C30069,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:30:31Z
+C30069,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:30:47Z
+C30069,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:33:30Z
+C30069,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:34:53Z
+C30069,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:38:51Z
+C30069,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:40:21Z
+C30069,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:42:24Z
+C30069,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:43:19Z
+C30069,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:44:31Z
+C30069,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:46:57Z
+C30069,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:50:06Z
+C30069,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:51:50Z
+C30069,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:52:48Z
+C30069,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:55:02Z
+C30069,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:55:57Z
+C30069,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:58:23Z
+C30069,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:59:50Z
+C30069,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T14:01:11Z
+C30069,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:02:03Z
+C30069,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:06:23Z
+C30069,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T14:08:05Z
+C30069,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T14:08:39Z
+C30069,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T14:09:50Z
+C30070,557,6jfq,1,Rio das Pedras,28,5qmc,"Joá, 2050",2026-11-21T12:58:47Z
+C30070,557,6jfq,1,Rio das Pedras,30,4128O00204C0,Sorimã,2026-11-21T13:02:22Z
+C30070,557,6jfq,1,Rio das Pedras,38,4127O00037C0,Marituba,2026-11-21T13:09:10Z
+C30070,557,6jfq,1,Rio das Pedras,51,4127O00110C0,Ana Marta,2026-11-21T13:19:09Z
+C30070,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:56:06Z
+C30070,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:57:50Z
+C30070,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:59:07Z
+C30070,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:59:48Z
+C30070,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T14:01:53Z
+C30070,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T14:02:59Z
+C30070,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T14:04:11Z
+C30070,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T14:05:57Z
+C30070,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T14:07:16Z
+C30070,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T14:08:18Z
+C30070,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T14:10:04Z
+C30070,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T14:10:46Z
+C30070,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:11:47Z
+C30070,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T14:13:13Z
+C30070,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T14:14:22Z
+C30070,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T14:14:57Z
+C30070,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T14:15:52Z
+C30070,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T14:17:10Z
+C30070,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T14:17:51Z
+C30070,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T14:20:35Z
+C30070,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T14:24:32Z
+C30070,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T14:26:10Z
+C30070,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T14:26:43Z
+C30070,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T14:27:03Z
+C30070,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T14:27:34Z
+C30070,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T14:28:16Z
+C30070,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T14:28:46Z
+C30070,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T14:29:17Z
+C30071,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:00:51Z
+C30071,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:02:29Z
+C30071,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:04:25Z
+C30071,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:06:03Z
+C30071,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:09:16Z
+C30071,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:11:21Z
+C30071,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:12:13Z
+C30071,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:13:00Z
+C30071,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:13:29Z
+C30071,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:14:10Z
+C30071,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:15:20Z
+C30071,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:15:57Z
+C30071,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:18:15Z
+C30071,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:20:50Z
+C30071,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:22:48Z
+C30071,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:23:12Z
+C30071,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:23:45Z
+C30071,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:24:21Z
+C30071,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:25:45Z
+C30071,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:26:14Z
+C30071,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:26:37Z
+C30071,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:27:06Z
+C30071,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:27:40Z
+C30071,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:30:17Z
+C30071,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:31:32Z
+C30071,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:32:07Z
+C30071,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:35:28Z
+C30071,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:38:16Z
+C30071,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:39:18Z
+C30071,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:40:13Z
+C30071,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:41:35Z
+C30071,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:42:11Z
+C30071,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:43:06Z
+C30071,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:43:29Z
+C30071,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:44:24Z
+C30071,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:44:57Z
+C30071,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:45:45Z
+C30071,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:46:44Z
+C30071,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:48:28Z
+C30071,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:48:58Z
+C30071,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:49:46Z
+C30071,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:51:04Z
+C30071,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:52:19Z
+C30071,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:54:49Z
+C30071,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:56:20Z
+C30071,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:56:38Z
+C30071,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:58:57Z
+C30071,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T14:00:02Z
+C30071,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T14:04:16Z
+C30071,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T14:05:15Z
+C30071,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T14:08:03Z
+C30071,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T14:09:01Z
+C30071,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T14:10:44Z
+C30071,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T14:12:10Z
+C30071,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T14:13:59Z
+C30071,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T14:14:41Z
+C30071,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T14:16:37Z
+C30071,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T14:17:25Z
+C30071,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T14:18:15Z
+C30071,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T14:20:12Z
+C30071,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T14:21:41Z
+C30071,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T14:23:13Z
+C30071,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:25:24Z
+C30071,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:27:47Z
+C30072,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:01:05Z
+C30072,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:02:48Z
+C30072,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:03:15Z
+C30072,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:03:34Z
+C30072,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:04:15Z
+C30072,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:06:02Z
+C30072,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:06:47Z
+C30072,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:07:35Z
+C30072,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:08:12Z
+C30072,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:08:48Z
+C30072,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:12:05Z
+C30072,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:13:09Z
+C30072,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:14:08Z
+C30072,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:20:55Z
+C30072,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:22:23Z
+C30072,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:23:31Z
+C30072,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:25:01Z
+C30072,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:25:37Z
+C30072,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:26:55Z
+C30072,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:27:54Z
+C30072,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:29:07Z
+C30072,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:29:37Z
+C30072,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:31:51Z
+C30072,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:32:41Z
+C30072,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:34:29Z
+C30072,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:35:17Z
+C30072,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:36:15Z
+C30072,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:37:49Z
+C30072,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:39:10Z
+C30072,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:40:15Z
+C30072,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:42:23Z
+C30072,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:42:52Z
+C30072,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:45:19Z
+C30072,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:46:58Z
+C30072,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:50:23Z
+C30072,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:51:16Z
+C30072,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:54:03Z
+C30072,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:54:49Z
+C30072,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:56:36Z
+C30072,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T14:01:15Z
+C30072,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T14:02:18Z
+C30072,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T14:04:11Z
+C30072,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T14:06:47Z
+C30072,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T14:07:25Z
+C30072,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T14:09:01Z
+C30072,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T14:11:25Z
+C30072,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T14:13:17Z
+C30072,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:14:16Z
+C30072,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:16:59Z
+C30072,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T14:18:44Z
+C30072,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T14:19:39Z
+C30072,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T14:21:45Z
+C30073,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:01:13Z
+C30073,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:02:45Z
+C30073,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:03:31Z
+C30073,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:04:46Z
+C30073,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:06:05Z
+C30073,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:07:35Z
+C30073,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:08:37Z
+C30073,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:10:11Z
+C30073,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:13:46Z
+C30073,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:14:21Z
+C30073,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:15:09Z
+C30073,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:15:41Z
+C30073,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:16:16Z
+C30073,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:17:12Z
+C30073,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:18:43Z
+C30073,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:19:24Z
+C30073,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:21:11Z
+C30073,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:22:54Z
+C30073,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:24:23Z
+C30073,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:24:50Z
+C30073,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:25:06Z
+C30073,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:25:39Z
+C30073,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:26:04Z
+C30073,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:26:33Z
+C30073,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:27:00Z
+C30073,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:27:28Z
+C30073,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:28:14Z
+C30073,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:30:53Z
+C30073,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:31:58Z
+C30073,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:32:36Z
+C30073,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:35:59Z
+C30073,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:38:05Z
+C30073,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:38:52Z
+C30073,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:39:42Z
+C30073,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:40:57Z
+C30073,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:41:25Z
+C30073,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:42:39Z
+C30073,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:43:19Z
+C30073,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:44:08Z
+C30073,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:44:52Z
+C30073,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:45:32Z
+C30073,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:46:31Z
+C30073,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:48:03Z
+C30073,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:48:30Z
+C30073,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:49:18Z
+C30073,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:50:33Z
+C30073,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:51:44Z
+C30073,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:52:38Z
+C30073,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:55:31Z
+C30073,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:55:50Z
+C30073,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:57:37Z
+C30073,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:59:17Z
+C30073,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T14:00:55Z
+C30073,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T14:02:14Z
+C30073,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T14:04:09Z
+C30073,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T14:04:59Z
+C30073,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T14:06:23Z
+C30073,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T14:08:19Z
+C30073,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T14:09:34Z
+C30073,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T14:10:18Z
+C30073,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T14:10:45Z
+C30073,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T14:13:00Z
+C30073,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T14:13:42Z
+C30073,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T14:15:20Z
+C30073,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T14:17:36Z
+C30073,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T14:19:13Z
+C30073,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:21:04Z
+C30073,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:23:31Z
+C30073,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T14:25:09Z
+C30073,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T14:26:10Z
+C30073,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T14:27:29Z
+C30074,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:34:13Z
+C30074,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:36:18Z
+C30074,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:37:27Z
+C30074,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:39:04Z
+C30074,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:41:52Z
+C30074,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:42:53Z
+C30074,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:44:22Z
+C30074,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:45:58Z
+C30074,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:47:36Z
+C30074,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:48:40Z
+C30074,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:49:56Z
+C30074,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:52:39Z
+C30074,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:53:58Z
+C30074,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:54:46Z
+C30074,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:55:31Z
+C30074,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:56:05Z
+C30074,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:57:02Z
+C30074,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:58:22Z
+C30074,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:59:07Z
+C30074,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T14:00:59Z
+C30074,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T14:04:38Z
+C30074,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T14:06:05Z
+C30074,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T14:06:33Z
+C30074,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T14:06:50Z
+C30074,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T14:07:39Z
+C30074,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T14:09:14Z
+C30074,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T14:09:51Z
+C30074,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T14:10:18Z
+C30074,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T14:10:46Z
+C30074,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T14:11:17Z
+C30074,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T14:14:22Z
+C30074,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T14:15:08Z
+C30074,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T14:15:52Z
+C30074,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T14:19:06Z
+C30074,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T14:21:29Z
+C30074,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T14:22:21Z
+C30074,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T14:23:09Z
+C30074,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T14:24:16Z
+C30074,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T14:24:45Z
+C30074,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T14:25:55Z
+C30074,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T14:26:37Z
+C30074,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T14:27:19Z
+C30074,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T14:27:47Z
+C30074,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T14:28:37Z
+C30075,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:00:19Z
+C30075,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:01:16Z
+C30075,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:01:17Z
+C30075,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:01:17Z
+C30075,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:01:18Z
+C30075,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:03:32Z
+C30075,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:05:16Z
+C30075,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:06:02Z
+C30075,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:07:38Z
+C30075,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:09:24Z
+C30075,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:10:08Z
+C30075,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:10:52Z
+C30077,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:20:01Z
+C30077,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:21:56Z
+C30077,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:22:58Z
+C30077,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:25:22Z
+C30077,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:26:58Z
+C30077,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:27:37Z
+C30077,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:28:51Z
+C30077,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T13:30:21Z
+C30077,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T13:32:10Z
+C30077,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T13:32:57Z
+C30077,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T13:34:32Z
+C30077,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T13:35:11Z
+C30077,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:37:00Z
+C30077,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:37:50Z
+C30077,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:38:36Z
+C30077,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:39:08Z
+C30077,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:39:53Z
+C30077,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:40:57Z
+C30077,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:41:36Z
+C30077,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:43:50Z
+C30077,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:48:10Z
+C30077,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:50:02Z
+C30077,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:50:39Z
+C30077,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:51:31Z
+C30077,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:52:23Z
+C30077,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:53:00Z
+C30077,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:53:43Z
+C30077,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:54:12Z
+C30077,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:54:42Z
+C30077,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:55:29Z
+C30077,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:58:12Z
+C30077,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:58:54Z
+C30077,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:59:51Z
+C30077,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T14:04:03Z
+C30077,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T14:06:36Z
+C30077,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T14:07:32Z
+C30077,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T14:08:25Z
+C30077,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T14:09:52Z
+C30077,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T14:10:34Z
+C30077,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T14:11:45Z
+C30077,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T14:12:32Z
+C30077,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T14:13:21Z
+C30077,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T14:13:49Z
+C30077,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T14:15:29Z
+C30077,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T14:17:58Z
+C30077,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T14:20:17Z
+C30077,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T14:21:03Z
+C30077,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T14:22:14Z
+C30077,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T14:23:43Z
+C30077,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T14:24:59Z
+C30077,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T14:25:55Z
+C30077,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T14:28:42Z
+C30077,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T14:29:02Z
+C30079,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:00:12Z
+C30079,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:01:54Z
+C30079,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:03:21Z
+C30079,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:04:23Z
+C30079,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:06:03Z
+C30079,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:06:21Z
+C30079,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:08:45Z
+C30079,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:11:37Z
+C30079,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:16:09Z
+C30079,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:16:57Z
+C30079,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:19:01Z
+C30079,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:20:13Z
+C30079,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:21:00Z
+C30079,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:22:59Z
+C30079,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:25:59Z
+C30079,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:27:06Z
+C30079,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:27:40Z
+C30079,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:29:39Z
+C30079,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:30:36Z
+C30079,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:32:05Z
+C30079,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:34:09Z
+C30079,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:35:13Z
+C30079,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:35:56Z
+C30079,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:38:01Z
+C30079,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:39:46Z
+C30079,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:40:13Z
+C30079,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:41:03Z
+C30079,557,6jfq,1,Rio das Pedras,12,2026O00098C0,Bartolomeu Mitre,2026-11-21T14:20:26Z
+C30079,557,6jfq,1,Rio das Pedras,13,2026O00096C0,Praça 24 de Outubro,2026-11-21T14:23:01Z
+C30079,557,6jfq,1,Rio das Pedras,14,2030O00007C0,Chácara do Céu,2026-11-21T14:24:24Z
+C30107,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T13:00:35Z
+C30107,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T13:01:40Z
+C30107,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T13:02:19Z
+C30107,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T13:03:01Z
+C30107,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T13:03:53Z
+C30107,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T13:04:53Z
+C30107,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T13:05:39Z
+C30107,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T13:07:46Z
+C30107,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T13:08:57Z
+C30107,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T13:10:29Z
+C30107,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T13:11:02Z
+C30107,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T13:11:26Z
+C30107,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T13:12:12Z
+C30107,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T13:12:53Z
+C30107,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T13:13:32Z
+C30107,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T13:14:11Z
+C30107,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T13:14:41Z
+C30107,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T13:15:20Z
+C30107,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T13:18:02Z
+C30107,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:19:33Z
+C30107,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:20:10Z
+C30107,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:23:18Z
+C30107,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:26:02Z
+C30107,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:27:03Z
+C30107,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:28:05Z
+C30107,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:29:33Z
+C30107,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:30:05Z
+C30107,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:31:01Z
+C30107,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:31:26Z
+C30107,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:32:07Z
+C30107,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:32:37Z
+C30107,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:33:41Z
+C30107,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:34:28Z
+C30107,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:36:06Z
+C30107,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:36:34Z
+C30107,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:37:24Z
+C30107,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:38:55Z
+C30107,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:40:04Z
+C30107,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:40:48Z
+C30107,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:42:56Z
+C30107,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:43:19Z
+C30107,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:45:39Z
+C30107,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:47:08Z
+C30107,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:50:26Z
+C30107,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:52:19Z
+C30107,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:54:08Z
+C30107,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:55:34Z
+C30107,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:57:14Z
+C30107,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:58:28Z
+C30107,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T14:02:36Z
+C30107,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T14:04:02Z
+C30107,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T14:05:49Z
+C30107,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T14:08:38Z
+C30107,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T14:09:35Z
+C30107,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T14:11:39Z
+C30107,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T14:13:14Z
+C30107,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T14:15:16Z
+C30107,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:16:37Z
+C30107,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:19:04Z
+C30107,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T14:20:57Z
+C30107,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T14:21:26Z
+C30107,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T14:22:25Z
+C30117,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:01:22Z
+C30117,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:02:42Z
+C30117,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:04:07Z
+C30117,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:05:26Z
+C30117,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:07:08Z
+C30117,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:07:30Z
+C30117,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:08:20Z
+C30117,557,6jfq,1,Rio das Pedras,7,2025O00012S0,"BRS 3,I: Apollo Onze",2026-11-21T13:28:33Z
+C30117,557,6jfq,1,Rio das Pedras,19,2031O00015C0,Aquarela do Brasil,2026-11-21T13:51:57Z
+C30117,557,6jfq,1,Rio das Pedras,32,4127O00075C0,Condomínio Itanhanga Hills,2026-11-21T14:13:19Z
+C30117,557,6jfq,1,Rio das Pedras,37,4127O00036C9,Praça do Aleijadinho,2026-11-21T14:17:02Z
+C30117,557,6jfq,1,Rio das Pedras,48,4127O00090C0,"Itanhangá, 2240",2026-11-21T14:28:10Z
+C30117,557,6jfq,1,Rio das Pedras,50,8oqn,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:29:05Z
+C30119,557,6jfq,1,Rio das Pedras,34,4127O00033C0,Doutor Luiz Capriglione,2026-11-21T13:01:08Z
+C30119,557,6jfq,1,Rio das Pedras,37,4127O00036C9,Praça do Aleijadinho,2026-11-21T13:02:14Z
+C30119,557,cces,0,Copacabana,1,gz5j,Jacarepaguá,2026-11-21T13:48:53Z
+C30119,557,cces,0,Copacabana,2,4115O00239C0,CIEP Professor Lauro de Oliveira,2026-11-21T13:51:24Z
+C30119,557,cces,0,Copacabana,3,d8wp,Praça da Associação,2026-11-21T13:53:26Z
+C30119,557,cces,0,Copacabana,4,atod,Rio das Pedras Shopping,2026-11-21T13:55:27Z
+C30119,557,cces,0,Copacabana,5,4115O00146C0,Escola Municipal Claudio Besserman Vianna,2026-11-21T13:56:51Z
+C30119,557,cces,0,Copacabana,6,4127O00001C0,CIEP Goverrnador Roberto da Silveira,2026-11-21T13:57:25Z
+C30119,557,cces,0,Copacabana,7,4769,EDI Escritora Clarice Lispector,2026-11-21T13:59:08Z
+C30119,557,cces,0,Copacabana,8,612h,Condomínio Costa Verde Floresta,2026-11-21T14:00:28Z
+C30119,557,cces,0,Copacabana,9,zk98,Engenheiro Souza Filho,2026-11-21T14:02:04Z
+C30119,557,cces,0,Copacabana,10,4127O00005C0,Regata,2026-11-21T14:03:16Z
+C30119,557,cces,0,Copacabana,11,ld0u,Condomínio Jardim Europa,2026-11-21T14:04:22Z
+C30119,557,cces,0,Copacabana,12,4127O00112C0,Terezinha Branco,2026-11-21T14:05:59Z
+C30119,557,cces,0,Copacabana,13,7gvr,Clínica da Família Padre Marcos Vinicius Miranda Vieira,2026-11-21T14:07:25Z
+C30119,557,cces,0,Copacabana,14,4127O00092C0,"Itanhangá, 2519",2026-11-21T14:08:17Z
+C30119,557,cces,0,Copacabana,15,4127O00091C0,"Itanhangá, 623",2026-11-21T14:09:02Z
+C30119,557,cces,0,Copacabana,16,4127O00107C0,"Itanhangá, 2119",2026-11-21T14:09:59Z
+C30119,557,cces,0,Copacabana,17,4127O00105C0,"Itanhangá, 1685",2026-11-21T14:11:13Z
+C30119,557,cces,0,Copacabana,18,4127O00086C0,Pedra do Itanhangá,2026-11-21T14:12:44Z
+C30119,557,cces,0,Copacabana,19,4127O00085C0,Itanhangá Centro Médico,2026-11-21T14:13:23Z
+C30119,557,cces,0,Copacabana,20,4127O00082C0,Estrela Dalva,2026-11-21T14:16:37Z
+C30119,557,cces,0,Copacabana,21,4127O00099C9,Machado e Silva,2026-11-21T14:19:55Z
+C30119,557,cces,0,Copacabana,22,4127O00019C0,Chácara,2026-11-21T14:21:13Z
+C30119,557,cces,0,Copacabana,23,4127O00103C0,Jaguaretama,2026-11-21T14:21:34Z
+C30119,557,cces,0,Copacabana,24,4127O00020C0,Marituba,2026-11-21T14:21:54Z
+C30119,557,cces,0,Copacabana,25,4127O00077C0,Praça do Aleijadinho,2026-11-21T14:22:53Z
+C30119,557,cces,0,Copacabana,26,4127O00078C0,Waldemar Falcão,2026-11-21T14:24:03Z
+C30119,557,cces,0,Copacabana,27,4127O00071C0,Praça Senador Melo Viera,2026-11-21T14:24:38Z
+C30119,557,cces,0,Copacabana,28,4127O00072C0,Itanhangá Golf Club,2026-11-21T14:25:03Z
+C30119,557,cces,0,Copacabana,29,4127O00073C0,Poeta Khalil Gibran,2026-11-21T14:25:34Z
+C30119,557,cces,0,Copacabana,30,4127O00074C0,Marina Barra Clube,2026-11-21T14:26:06Z
+C30119,557,cces,0,Copacabana,31,4128O00177C0,Calheiros Gomes,2026-11-21T14:28:42Z
+C30119,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T14:29:41Z
+C30120,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:02:18Z
+C30120,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:03:16Z
+C30120,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:05:00Z
+C30120,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:06:07Z
+C30120,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:08:46Z
+C30120,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:09:42Z
+C30120,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:11:48Z
+C30120,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:12:55Z
+C30120,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:13:42Z
+C30120,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:15:12Z
+C30120,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:16:44Z
+C30120,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:17:12Z
+C30120,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T13:17:59Z
+C30120,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T13:20:13Z
+C30120,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T13:20:34Z
+C30120,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T13:20:52Z
+C30120,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T13:21:36Z
+C30120,557,6jfq,1,Rio das Pedras,1,2024O00048S0,"BRS 1,3,I: Anita Garibaldi",2026-11-21T13:38:46Z
+C30120,557,6jfq,1,Rio das Pedras,14,2030O00007C0,Chácara do Céu,2026-11-21T14:02:50Z
+C30120,557,6jfq,1,Rio das Pedras,19,2031O00015C0,Aquarela do Brasil,2026-11-21T14:08:44Z
+C30120,557,6jfq,1,Rio das Pedras,30,4128O00204C0,Sorimã,2026-11-21T14:24:31Z
+C30367,557,cces,0,Copacabana,32,4128O00178C0,Desembargador Araújo Jorge,2026-11-21T13:00:16Z
+C30367,557,cces,0,Copacabana,33,4126O00078C0,Fleming,2026-11-21T13:00:59Z
+C30367,557,cces,0,Copacabana,34,4126O00001C0,Professor Júlio Lohman,2026-11-21T13:04:46Z
+C30367,557,cces,0,Copacabana,35,wzjt,"Joá, 2050",2026-11-21T13:06:32Z
+C30367,557,cces,0,Copacabana,36,4126O00003C0,Pedra da Gávea,2026-11-21T13:07:24Z
+C30367,557,cces,0,Copacabana,37,4126O00005C0,Iposeira,2026-11-21T13:08:30Z
+C30367,557,cces,0,Copacabana,38,2031O00016C0,Praça de São Conrado,2026-11-21T13:10:09Z
+C30367,557,cces,0,Copacabana,39,2031O00026C0,Praça de São Conrado,2026-11-21T13:10:48Z
+C30367,557,cces,0,Copacabana,40,2031O00001C0,Praça de São Conrado,2026-11-21T13:11:59Z
+C30367,557,cces,0,Copacabana,41,2031O00002C0,Herbert Moses,2026-11-21T13:12:45Z
+C30367,557,cces,0,Copacabana,42,2031O00007C0,Fashion Mall,2026-11-21T13:14:11Z
+C30367,557,cces,0,Copacabana,43,2031O00008C0,Almirante Álvaro Alberto,2026-11-21T13:14:48Z
+C30367,557,cces,0,Copacabana,44,2031O00009C0,Metrô São Conrado / Rocinha,2026-11-21T13:16:08Z
+C30367,557,cces,0,Copacabana,45,2031O00024C0,Bertha Lutz,2026-11-21T13:16:40Z
+C30367,557,cces,0,Copacabana,46,2031O00012C0,Almirante Álvaro Alberto,2026-11-21T13:18:16Z
+C30367,557,cces,0,Copacabana,47,rf6y,Hotel Nacional,2026-11-21T13:19:37Z
+C30367,557,cces,0,Copacabana,48,2031O00006C0,Ladeira das Yucas,2026-11-21T13:20:41Z
+C30367,557,cces,0,Copacabana,49,2030O00010C0,Vip's,2026-11-21T13:22:01Z
+C30367,557,cces,0,Copacabana,50,2030O00001C0,Dom Eugênio Sales,2026-11-21T13:23:12Z
+C30367,557,cces,0,Copacabana,51,2030O00002C0,Vidigal,2026-11-21T13:24:10Z
+C30367,557,cces,0,Copacabana,52,2030O00011C0,Sheraton,2026-11-21T13:26:52Z
+C30367,557,cces,0,Copacabana,53,2030O00004C0,Chácara do Céu,2026-11-21T13:27:14Z
+C30367,557,cces,0,Copacabana,54,2026O00001C0,General Artigas,2026-11-21T13:29:59Z
+C30367,557,cces,0,Copacabana,55,2026O00112C9,Cupertino Durão,2026-11-21T13:32:22Z
+C30367,557,cces,0,Copacabana,56,2025O00004C0,Posto 10,2026-11-21T13:36:16Z
+C30367,557,cces,0,Copacabana,57,2025O00029C0,Maria Quitéria,2026-11-21T13:38:11Z
+C30367,557,cces,0,Copacabana,58,2025O00061C0,Farme de Amoedo,2026-11-21T13:40:18Z
+C30367,557,cces,0,Copacabana,59,2025O00032C0,Posto 8,2026-11-21T13:42:13Z
+C30367,557,cces,0,Copacabana,60,2025O00030C0,Parque Garota de Ipanema,2026-11-21T13:43:08Z
+C30367,557,cces,0,Copacabana,61,2024O00006S0,BRS 3: Joaquim Nabuco,2026-11-21T13:44:41Z
+C30367,557,cces,0,Copacabana,62,2024O00007S0,"BRS 1,3,I: Sousa Lima",2026-11-21T13:47:44Z
+C30367,557,cces,0,Copacabana,63,2024O00014S0,"BRS 1,3,I: Djalma Ulrich",2026-11-21T13:48:45Z
+C30367,557,cces,0,Copacabana,64,2024O00008S0,"BRS 1,3,I: Bolívar",2026-11-21T13:50:44Z
+C30367,557,cces,0,Copacabana,65,2024O00036S0,"BRS 1,3,I: Constante Ramos",2026-11-21T13:53:06Z
+C30367,557,cces,0,Copacabana,66,2024O00015S0,"BRS 1,3,I: Santa Clara",2026-11-21T13:53:41Z
+C30367,557,cces,0,Copacabana,67,2024O00010S0,"BRS 1,3,I: Siqueira Campos",2026-11-21T13:56:36Z
+C30367,557,cces,0,Copacabana,68,6y3m,Praça Serzedelo Corrêa,2026-11-21T13:57:56Z
+C30367,557,cces,0,Copacabana,69,2024O00133C0,Siqueira Campos,2026-11-21T13:59:15Z
+C30367,557,cces,0,Copacabana,70,2024O00103C0,Nossa Senhora de Copacabana,2026-11-21T14:00:13Z
+C30367,557,cces,0,Copacabana,71,2024O00104C0,Barata Ribeiro,2026-11-21T14:05:36Z
+C30367,557,cces,0,Copacabana,72,2024O00105C0,Metrô Siqueira Campos,2026-11-21T14:07:53Z
+C30367,557,cces,0,Copacabana,73,2024O00106C0,Tenente Marones de Gusmão,2026-11-21T14:08:26Z
+C30367,557,cces,0,Copacabana,74,2024O00107C0,Figueiredo Magalhães,2026-11-21T14:09:35Z

@@ -1,0 +1,1019 @@
+id_veiculo,servico,shape_id,direction_id,destino,stop_sequence,stop_id,stop_name,chegada_observada
+D86028,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:00:36Z
+D86028,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:01:31Z
+D86028,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T13:02:13Z
+D86028,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T13:02:38Z
+D86028,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T13:03:09Z
+D86028,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T13:03:53Z
+D86028,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T13:04:35Z
+D86028,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T13:04:58Z
+D86028,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T13:05:16Z
+D86028,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T13:05:31Z
+D86028,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T13:05:45Z
+D86028,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T13:06:08Z
+D86028,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T13:06:26Z
+D86028,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T13:07:08Z
+D86028,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T13:07:47Z
+D86028,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T13:09:25Z
+D86028,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:10:25Z
+D86028,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T13:10:37Z
+D86028,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T13:10:59Z
+D86028,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T13:11:48Z
+D86028,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T13:12:33Z
+D86028,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:13:15Z
+D86028,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:13:35Z
+D86028,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:13:57Z
+D86028,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:15:27Z
+D86028,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:15:59Z
+D86028,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:16:32Z
+D86028,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:17:08Z
+D86028,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:18:03Z
+D86028,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:18:49Z
+D86028,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:19:18Z
+D86028,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:19:47Z
+D86028,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:23:30Z
+D86028,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:24:02Z
+D86028,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:25:11Z
+D86028,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:26:34Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,33,5151O00063C9,Aterrado do Rio,2026-11-21T13:04:43Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,45,5151O00179C0,Horto Florescer,2026-11-21T13:16:46Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,69,5151O00235C0,Estação Ilha de Guaratiba,2026-11-21T13:32:41Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,81,5152O00294C0,"Roberto Burle Marx, 3682",2026-11-21T13:39:33Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,89,5152O00300C0,"Roberto Burle Marx, 6844",2026-11-21T13:45:46Z
+D86029,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,96,5152O00318C1,Vendinha,2026-11-21T13:50:33Z
+D86029,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T14:00:44Z
+D86029,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T14:02:28Z
+D86029,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T14:04:12Z
+D86029,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T14:04:39Z
+D86029,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T14:05:42Z
+D86029,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T14:06:58Z
+D86029,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T14:08:10Z
+D86029,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T14:09:36Z
+D86029,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T14:11:09Z
+D86029,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T14:12:19Z
+D86029,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T14:12:55Z
+D86029,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T14:13:29Z
+D86029,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T14:14:15Z
+D86029,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T14:14:50Z
+D86029,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T14:15:24Z
+D86029,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T14:16:29Z
+D86029,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T14:18:12Z
+D86029,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T14:19:32Z
+D86029,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T14:20:17Z
+D86029,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T14:21:21Z
+D86029,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T14:21:41Z
+D86029,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:22:04Z
+D86029,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:22:53Z
+D86029,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:23:22Z
+D86029,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T14:24:03Z
+D86029,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T14:24:32Z
+D86029,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T14:25:00Z
+D86029,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T14:25:19Z
+D86029,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T14:25:47Z
+D86029,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T14:27:03Z
+D86029,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T14:27:56Z
+D86029,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T14:28:25Z
+D86029,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T14:28:51Z
+D86029,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T14:29:10Z
+D86029,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T14:29:44Z
+D86043,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:00:17Z
+D86043,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:01:12Z
+D86043,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:03:05Z
+D86043,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:05:51Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,6,uhwn,Estação Prefeito Alim Pedro,2026-11-21T13:31:52Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,12,5144O00123C9,Rodrigues de Oliveira,2026-11-21T13:38:30Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,14,5144O00127C0,Itueira,2026-11-21T13:40:05Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,22,5144O00140C9,Campo Formoso,2026-11-21T13:44:39Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:49:20Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,33,5151O00063C9,Aterrado do Rio,2026-11-21T13:54:27Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,38,5151O00136C9,Mário Mesquita,2026-11-21T13:58:36Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,44,5151O00318C0,Radar Meteorológico de Guaratiba,2026-11-21T14:05:02Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,55,5151O00190C0,Poder da Boa Vontade,2026-11-21T14:12:38Z
+D86043,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,70,5151O00299C0,Espinheiro,2026-11-21T14:25:14Z
+D86049,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:00:12Z
+D86049,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:01:18Z
+D86049,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:01:59Z
+D86049,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:02:54Z
+D86049,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:04:25Z
+D86049,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:05:47Z
+D86049,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:07:05Z
+D86049,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:07:24Z
+D86049,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:07:58Z
+D86049,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:08:31Z
+D86049,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:08:58Z
+D86049,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:09:27Z
+D86049,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:10:27Z
+D86049,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:11:01Z
+D86049,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:12:15Z
+D86049,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:13:17Z
+D86049,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:14:28Z
+D86049,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:14:53Z
+D86049,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:15:15Z
+D86049,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:15:51Z
+D86049,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:16:28Z
+D86049,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:17:02Z
+D86049,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:17:23Z
+D86049,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:18:14Z
+D86049,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:18:49Z
+D86049,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:19:16Z
+D86049,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:20:15Z
+D86049,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:20:55Z
+D86049,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:21:23Z
+D86049,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:22:00Z
+D86049,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:22:20Z
+D86049,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:22:50Z
+D86049,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:23:44Z
+D86049,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:24:37Z
+D86049,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:25:11Z
+D86049,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:25:39Z
+D86049,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:26:10Z
+D86049,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:27:11Z
+D86049,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:27:52Z
+D86049,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:28:49Z
+D86049,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:29:45Z
+D86049,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T13:30:27Z
+D86049,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T13:31:22Z
+D86049,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T13:31:45Z
+D86049,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T13:32:12Z
+D86049,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T13:32:41Z
+D86049,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T13:33:02Z
+D86049,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T13:34:08Z
+D86049,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:36:06Z
+D86049,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T13:37:38Z
+D86049,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T13:38:53Z
+D86049,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T13:39:42Z
+D86049,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T13:40:34Z
+D86049,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T13:41:30Z
+D86049,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T13:41:57Z
+D86049,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T13:42:15Z
+D86049,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T13:43:29Z
+D86049,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T13:44:04Z
+D86049,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T13:44:54Z
+D86049,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T13:45:18Z
+D86049,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T13:46:35Z
+D86049,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T13:48:06Z
+D86049,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T13:49:19Z
+D86049,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:50:24Z
+D86049,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T13:50:37Z
+D86049,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T13:51:00Z
+D86049,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T13:51:52Z
+D86049,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T13:52:42Z
+D86049,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:53:32Z
+D86049,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:54:01Z
+D86049,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:54:55Z
+D86049,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:55:27Z
+D86049,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:55:54Z
+D86049,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:56:31Z
+D86049,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:57:10Z
+D86049,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:58:26Z
+D86049,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:59:38Z
+D86049,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T14:00:14Z
+D86049,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T14:00:34Z
+D86049,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T14:03:08Z
+D86049,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T14:03:50Z
+D86049,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T14:05:22Z
+D86049,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T14:06:08Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,3,5144O00463C1,Amaral Costa,2026-11-21T13:00:36Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,4,5144O00373C0,Cesário de Melo,2026-11-21T13:01:42Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,6,uhwn,Estação Prefeito Alim Pedro,2026-11-21T13:03:24Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,12,5144O00123C9,Rodrigues de Oliveira,2026-11-21T13:11:23Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,22,5144O00140C9,Campo Formoso,2026-11-21T13:19:00Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,26,5144O00471C0,Mato Alto,2026-11-21T13:22:57Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:23:21Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,42,lkdz,"Terminal Mato Alto: Norte :: Sentido Barra, Ilha e Pedra de Guaratiba",2026-11-21T13:33:55Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,43,5151O00317C0,Horto Florestal de Guaratiba,2026-11-21T13:36:54Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,55,5151O00190C0,Poder da Boa Vontade,2026-11-21T13:45:49Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,76,5151O00290C0,Sítio Roberto Burle Marx,2026-11-21T14:02:44Z
+D86070,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,85,5152O00296C0,Fernando Chacel,2026-11-21T14:09:11Z
+D86070,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T14:28:23Z
+D86090,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:00:07Z
+D86090,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:00:31Z
+D86090,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:01:32Z
+D86090,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:01:56Z
+D86090,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:02:41Z
+D86090,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:03:39Z
+D86090,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:04:24Z
+D86090,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:05:59Z
+D86090,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:06:30Z
+D86090,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:06:48Z
+D86090,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:09:42Z
+D86090,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:10:40Z
+D86090,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:12:51Z
+D86090,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:13:42Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,1,5144O00068C9,Estação Campo Grande :: Sul,2026-11-21T13:19:21Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,7,axf5,Saquarema,2026-11-21T13:25:01Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,9,5144O00416C9,Monteiro,2026-11-21T13:27:06Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,18,5144O00417C0,ParkShopping Campo Grande,2026-11-21T13:34:45Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:40:40Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,33,5151O00063C9,Aterrado do Rio,2026-11-21T13:45:27Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,60,5151O00310C0,Descartes,2026-11-21T14:07:43Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,69,5151O00235C0,Estação Ilha de Guaratiba,2026-11-21T14:14:57Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,72,5152O00016C0,Artur Xexéo,2026-11-21T14:16:23Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,83,5152O00295C0,"Roberto Burle Marx, 4300",2026-11-21T14:24:29Z
+D86099,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,84,5152O00004C0,Portinho,2026-11-21T14:25:19Z
+D86127,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,97,5152O00015C0,Restinga da Marambaia,2026-11-21T13:11:08Z
+D86127,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:19:34Z
+D86127,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:20:29Z
+D86127,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:22:53Z
+D86127,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:23:43Z
+D86127,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:25:14Z
+D86127,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:26:15Z
+D86127,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:27:40Z
+D86127,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:29:12Z
+D86127,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:30:56Z
+D86127,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:32:13Z
+D86127,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:32:40Z
+D86127,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:33:42Z
+D86127,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:34:39Z
+D86127,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:35:19Z
+D86127,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:35:55Z
+D86127,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:37:02Z
+D86127,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:37:52Z
+D86127,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:39:26Z
+D86127,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:40:36Z
+D86127,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:41:47Z
+D86127,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:42:40Z
+D86127,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:43:09Z
+D86127,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:43:58Z
+D86127,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:44:38Z
+D86127,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:45:22Z
+D86127,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:45:41Z
+D86127,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:46:25Z
+D86127,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:46:52Z
+D86127,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:47:10Z
+D86127,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:48:46Z
+D86127,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:49:40Z
+D86127,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:50:09Z
+D86127,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:50:39Z
+D86127,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:51:00Z
+D86127,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:51:27Z
+D86127,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:52:24Z
+D86127,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:53:23Z
+D86127,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:53:50Z
+D86127,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:54:21Z
+D86127,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:54:41Z
+D86127,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:55:50Z
+D86127,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:56:31Z
+D86127,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:57:41Z
+D86127,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:58:47Z
+D86127,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T13:59:25Z
+D86127,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:00:17Z
+D86127,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:00:42Z
+D86127,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:01:09Z
+D86127,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:01:45Z
+D86127,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:02:15Z
+D86127,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:03:28Z
+D86127,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:06:06Z
+D86127,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:08:09Z
+D86127,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:08:50Z
+D86127,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:09:24Z
+D86127,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:10:15Z
+D86127,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T14:11:11Z
+D86127,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T14:11:40Z
+D86127,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T14:12:08Z
+D86127,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T14:13:06Z
+D86127,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T14:13:58Z
+D86127,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T14:14:35Z
+D86127,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T14:14:59Z
+D86127,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T14:15:49Z
+D86127,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T14:17:31Z
+D86127,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T14:19:24Z
+D86127,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:20:43Z
+D86127,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T14:21:11Z
+D86127,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T14:21:32Z
+D86127,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T14:22:59Z
+D86127,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T14:23:47Z
+D86127,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T14:24:35Z
+D86127,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T14:25:30Z
+D86127,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T14:26:06Z
+D86127,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T14:27:43Z
+D86127,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T14:28:10Z
+D86127,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T14:29:10Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,38,5151O00136C9,Mário Mesquita,2026-11-21T13:01:25Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,55,5151O00190C0,Poder da Boa Vontade,2026-11-21T13:13:52Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,67,5151O00200C0,Largo da Ilha,2026-11-21T13:22:03Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,69,5151O00235C0,Estação Ilha de Guaratiba,2026-11-21T13:23:01Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,71,5151O00337C2,Roberto Burle Marx,2026-11-21T13:24:27Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,94,5152O00301C0,Varzinha,2026-11-21T13:38:31Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,96,5152O00318C1,Vendinha,2026-11-21T13:41:52Z
+D86221,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,97,5152O00015C0,Restinga da Marambaia,2026-11-21T13:42:10Z
+D86221,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:50:48Z
+D86221,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:52:15Z
+D86221,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:53:35Z
+D86221,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:54:01Z
+D86221,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:55:04Z
+D86221,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:55:48Z
+D86221,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:56:40Z
+D86221,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:57:27Z
+D86221,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:58:55Z
+D86221,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T14:00:06Z
+D86221,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T14:00:46Z
+D86221,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T14:01:25Z
+D86221,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T14:01:58Z
+D86221,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T14:02:30Z
+D86221,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T14:03:02Z
+D86221,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T14:04:01Z
+D86221,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T14:04:27Z
+D86221,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T14:05:47Z
+D86221,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T14:06:24Z
+D86221,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T14:07:02Z
+D86221,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T14:07:25Z
+D86221,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:07:47Z
+D86221,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:08:05Z
+D86221,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:08:40Z
+D86221,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T14:09:06Z
+D86221,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T14:09:21Z
+D86221,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T14:09:45Z
+D86221,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T14:10:07Z
+D86221,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T14:10:27Z
+D86221,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T14:11:11Z
+D86221,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T14:11:48Z
+D86221,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T14:12:29Z
+D86221,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T14:13:03Z
+D86221,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T14:13:22Z
+D86221,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T14:13:44Z
+D86221,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T14:14:38Z
+D86221,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T14:15:15Z
+D86221,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T14:15:47Z
+D86221,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T14:16:14Z
+D86221,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T14:16:33Z
+D86221,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T14:17:24Z
+D86221,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T14:18:05Z
+D86221,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T14:19:16Z
+D86221,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T14:19:47Z
+D86221,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T14:20:11Z
+D86221,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:20:47Z
+D86221,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:21:09Z
+D86221,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:21:37Z
+D86221,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:22:07Z
+D86221,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:22:23Z
+D86221,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:23:30Z
+D86221,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:24:21Z
+D86221,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:25:41Z
+D86221,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:26:38Z
+D86221,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:27:05Z
+D86221,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:27:33Z
+D86221,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:28:25Z
+D86221,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T14:29:17Z
+D86239,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T13:00:28Z
+D86239,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:01:01Z
+D86239,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:01:26Z
+D86239,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:01:48Z
+D86239,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:02:16Z
+D86239,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:02:45Z
+D86239,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:04:19Z
+D86239,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:05:31Z
+D86239,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:06:16Z
+D86239,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:07:49Z
+D86239,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:08:31Z
+D86239,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:09:05Z
+D86239,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:11:30Z
+D86239,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:12:08Z
+D86239,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:13:48Z
+D86239,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:14:46Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,1,5144O00068C9,Estação Campo Grande :: Sul,2026-11-21T13:58:20Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,12,5144O00123C9,Rodrigues de Oliveira,2026-11-21T14:09:02Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,16,5144O00132C0,Geraldo,2026-11-21T14:13:31Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,17,5144O00134C0,Coriolano,2026-11-21T14:13:52Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:19:42Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,28,5151O00001C9,Escola Municipal Jonatas Serrano,2026-11-21T14:21:10Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,29,5151O00126C9,Areal,2026-11-21T14:21:52Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,33,5151O00063C9,Aterrado do Rio,2026-11-21T14:25:10Z
+D86239,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,37,5151O00133C0,Julia Mota,2026-11-21T14:29:23Z
+D86241,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:00:41Z
+D86241,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T13:00:55Z
+D86241,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T13:01:12Z
+D86241,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T13:02:00Z
+D86241,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T13:02:37Z
+D86241,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:03:19Z
+D86241,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:04:08Z
+D86241,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:04:35Z
+D86241,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:06:20Z
+D86241,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:07:08Z
+D86241,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:08:59Z
+D86241,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:10:30Z
+D86241,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:11:30Z
+D86241,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:13:34Z
+D86241,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:14:29Z
+D86241,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:15:18Z
+D86241,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:19:14Z
+D86241,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:20:17Z
+D86241,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:23:07Z
+D86241,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:24:28Z
+D86241,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,13,5144O00125C0,Vila Verde,2026-11-21T14:27:17Z
+D86247,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:00:10Z
+D86247,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:00:33Z
+D86247,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:01:54Z
+D86247,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:02:28Z
+D86247,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:04:18Z
+D86247,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:05:33Z
+D86247,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:06:34Z
+D86247,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:08:08Z
+D86247,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:08:58Z
+D86247,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:10:02Z
+D86247,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:14:31Z
+D86247,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:15:25Z
+D86247,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:17:20Z
+D86247,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:19:31Z
+D86247,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,3,5144O00463C1,Amaral Costa,2026-11-21T14:01:56Z
+D86247,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,4,5144O00373C0,Cesário de Melo,2026-11-21T14:04:05Z
+D86247,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,5,5144O00330C9,Assaí Atacadista - Campo Grande,2026-11-21T14:04:55Z
+D86247,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,12,5144O00123C9,Rodrigues de Oliveira,2026-11-21T14:18:22Z
+D86247,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,21,5144O00139C9,Mato Alto,2026-11-21T14:25:23Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,21,5144O00139C9,Mato Alto,2026-11-21T13:04:40Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,33,5151O00063C9,Aterrado do Rio,2026-11-21T13:14:20Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,38,5151O00136C9,Mário Mesquita,2026-11-21T13:17:54Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,54,5151O00306C0,Tupperware,2026-11-21T13:30:08Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,56,5151O00307C0,Manuel Ferraz de Almeida,2026-11-21T13:32:32Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,60,5151O00310C0,Descartes,2026-11-21T13:34:58Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,61,5151O00194C0,Disensa Max,2026-11-21T13:35:48Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,63,5151O00197C0,Professor Brant Hora,2026-11-21T13:37:42Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,72,5152O00016C0,Artur Xexéo,2026-11-21T13:43:11Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,83,5152O00295C0,"Roberto Burle Marx, 4300",2026-11-21T13:50:53Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,86,5152O00297C0,Fernando Chacel,2026-11-21T13:54:24Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,88,5152O00299C0,"Roberto Burle Marx, 6818",2026-11-21T13:55:27Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,89,5152O00300C0,"Roberto Burle Marx, 6844",2026-11-21T13:55:50Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,90,5151O00295C0,"Roberto Burle Marx, 7160",2026-11-21T13:56:12Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,91,5151O00296C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:57:08Z
+D86255,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,96,5152O00318C1,Vendinha,2026-11-21T14:00:25Z
+D86255,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T14:08:20Z
+D86255,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T14:09:34Z
+D86255,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T14:11:26Z
+D86255,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T14:12:09Z
+D86255,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T14:13:18Z
+D86255,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T14:14:11Z
+D86255,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T14:15:07Z
+D86255,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T14:16:42Z
+D86255,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T14:18:14Z
+D86255,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T14:19:37Z
+D86255,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T14:20:07Z
+D86255,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T14:20:42Z
+D86255,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T14:21:13Z
+D86255,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T14:21:42Z
+D86255,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T14:22:14Z
+D86255,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T14:23:14Z
+D86255,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T14:23:46Z
+D86255,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T14:25:14Z
+D86255,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T14:26:11Z
+D86255,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T14:27:29Z
+D86255,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T14:27:55Z
+D86255,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:28:16Z
+D86255,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:28:53Z
+D86255,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:29:30Z
+D86260,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:09:39Z
+D86260,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:10:40Z
+D86260,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:12:52Z
+D86260,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:13:20Z
+D86260,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:15:45Z
+D86260,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:16:58Z
+D86260,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:17:50Z
+D86260,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:19:26Z
+D86260,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:21:13Z
+D86260,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:22:23Z
+D86260,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:23:18Z
+D86260,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:24:01Z
+D86260,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:24:51Z
+D86260,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:25:20Z
+D86260,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:25:56Z
+D86260,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:27:02Z
+D86260,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:27:31Z
+D86260,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:28:59Z
+D86260,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:29:56Z
+D86260,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:31:18Z
+D86260,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:31:38Z
+D86260,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:32:06Z
+D86260,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:32:39Z
+D86260,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:33:26Z
+D86260,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:34:17Z
+D86260,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:34:53Z
+D86260,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:35:11Z
+D86260,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:35:33Z
+D86260,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:35:50Z
+D86260,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:36:58Z
+D86260,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:37:55Z
+D86260,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:38:22Z
+D86260,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:39:05Z
+D86260,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:39:26Z
+D86260,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:39:52Z
+D86260,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:40:34Z
+D86260,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:41:28Z
+D86260,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:42:17Z
+D86260,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:42:42Z
+D86260,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:43:01Z
+D86260,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:44:05Z
+D86260,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:44:42Z
+D86260,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:45:51Z
+D86260,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:46:52Z
+D86260,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T13:47:21Z
+D86260,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T13:48:21Z
+D86260,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T13:49:04Z
+D86260,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T13:49:32Z
+D86260,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T13:50:10Z
+D86260,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T13:50:34Z
+D86260,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T13:51:37Z
+D86260,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:53:44Z
+D86260,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T13:55:18Z
+D86260,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T13:56:31Z
+D86260,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T13:57:02Z
+D86260,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T13:57:51Z
+D86260,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T13:58:46Z
+D86260,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T13:59:25Z
+D86260,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T14:00:09Z
+D86260,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T14:00:44Z
+D86260,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T14:01:50Z
+D86260,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T14:02:32Z
+D86260,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T14:02:53Z
+D86260,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T14:03:52Z
+D86260,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T14:04:30Z
+D86260,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T14:06:18Z
+D86260,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:07:25Z
+D86260,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T14:07:38Z
+D86260,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T14:08:00Z
+D86260,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T14:09:13Z
+D86260,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T14:10:22Z
+D86260,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T14:10:56Z
+D86260,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T14:11:19Z
+D86260,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T14:11:44Z
+D86260,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T14:12:42Z
+D86260,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T14:13:05Z
+D86260,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T14:13:47Z
+D86260,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T14:15:15Z
+D86260,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T14:16:33Z
+D86260,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T14:17:35Z
+D86260,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T14:18:31Z
+D86260,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T14:19:16Z
+D86260,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T14:21:35Z
+D86260,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T14:24:21Z
+D86260,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T14:25:26Z
+D86261,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,80,5151O00293C0,"Roberto Burle Marx, 2825",2026-11-21T13:09:52Z
+D86261,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,85,5152O00296C0,Fernando Chacel,2026-11-21T13:13:27Z
+D86261,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:37:12Z
+D86261,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:39:03Z
+D86261,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:42:15Z
+D86261,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:42:50Z
+D86261,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:44:12Z
+D86261,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:45:21Z
+D86261,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:47:04Z
+D86261,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:48:53Z
+D86261,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:50:32Z
+D86261,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:51:48Z
+D86261,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:52:14Z
+D86261,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:52:51Z
+D86261,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:53:27Z
+D86261,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:54:07Z
+D86261,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:54:43Z
+D86261,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:55:54Z
+D86261,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:56:46Z
+D86261,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:58:21Z
+D86261,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:59:01Z
+D86261,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T14:00:10Z
+D86261,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T14:00:36Z
+D86261,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:00:54Z
+D86261,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:01:31Z
+D86261,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:02:07Z
+D86261,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T14:03:06Z
+D86261,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T14:03:37Z
+D86261,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T14:04:04Z
+D86261,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T14:04:31Z
+D86261,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T14:04:55Z
+D86261,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T14:05:54Z
+D86261,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T14:06:30Z
+D86261,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T14:07:01Z
+D86261,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T14:07:30Z
+D86261,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T14:08:02Z
+D86261,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T14:08:55Z
+D86261,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T14:10:04Z
+D86261,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T14:10:57Z
+D86261,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T14:11:21Z
+D86261,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T14:11:51Z
+D86261,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T14:12:31Z
+D86261,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T14:14:01Z
+D86261,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T14:14:44Z
+D86261,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T14:16:05Z
+D86261,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T14:16:44Z
+D86261,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T14:17:11Z
+D86261,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:17:54Z
+D86261,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:18:18Z
+D86261,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:18:45Z
+D86261,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:19:19Z
+D86261,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:19:36Z
+D86261,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:20:43Z
+D86261,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:21:35Z
+D86261,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:23:17Z
+D86261,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:24:25Z
+D86261,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:25:01Z
+D86261,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:26:08Z
+D86261,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:27:19Z
+D86261,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T14:28:10Z
+D86261,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T14:28:34Z
+D86261,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T14:28:54Z
+D86261,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T14:29:18Z
+D86280,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,63,5151O00197C0,Professor Brant Hora,2026-11-21T13:12:59Z
+D86280,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,70,5151O00299C0,Espinheiro,2026-11-21T13:16:55Z
+D86280,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,83,5152O00295C0,"Roberto Burle Marx, 4300",2026-11-21T13:26:00Z
+D86280,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,91,5151O00296C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:33:24Z
+D86280,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:48:14Z
+D86280,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:49:11Z
+D86280,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:51:16Z
+D86280,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:51:45Z
+D86280,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:52:59Z
+D86280,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:54:06Z
+D86280,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:54:58Z
+D86280,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:55:59Z
+D86280,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:57:31Z
+D86280,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:58:43Z
+D86280,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:59:08Z
+D86280,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:59:43Z
+D86280,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T14:00:23Z
+D86280,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T14:00:54Z
+D86280,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T14:01:28Z
+D86280,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T14:02:30Z
+D86280,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T14:03:03Z
+D86280,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T14:04:24Z
+D86280,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T14:05:05Z
+D86280,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T14:05:52Z
+D86280,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T14:06:35Z
+D86280,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:07:06Z
+D86280,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:07:37Z
+D86280,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:08:15Z
+D86280,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T14:08:50Z
+D86280,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T14:09:11Z
+D86280,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T14:09:40Z
+D86280,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T14:10:06Z
+D86280,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T14:10:24Z
+D86280,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T14:11:08Z
+D86280,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T14:11:43Z
+D86280,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T14:12:13Z
+D86280,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T14:12:37Z
+D86280,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T14:12:59Z
+D86280,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T14:13:26Z
+D86280,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T14:14:18Z
+D86280,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T14:15:02Z
+D86280,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T14:15:29Z
+D86280,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T14:16:04Z
+D86280,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T14:16:23Z
+D86280,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T14:17:08Z
+D86280,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T14:17:44Z
+D86280,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T14:18:41Z
+D86280,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T14:19:18Z
+D86280,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T14:19:53Z
+D86280,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:20:42Z
+D86280,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:21:06Z
+D86280,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:21:34Z
+D86280,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:22:04Z
+D86280,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:22:20Z
+D86280,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:23:27Z
+D86280,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:25:47Z
+D86280,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:27:02Z
+D86280,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:27:34Z
+D86280,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:28:08Z
+D86280,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:28:57Z
+D86281,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:06:01Z
+D86281,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:07:09Z
+D86281,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:08:24Z
+D86281,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:09:01Z
+D86281,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:20:37Z
+D86281,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:21:59Z
+D86281,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:22:49Z
+D86281,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:23:37Z
+D86281,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:24:57Z
+D86281,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:26:03Z
+D86281,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:26:25Z
+D86281,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:26:55Z
+D86281,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:27:39Z
+D86281,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:28:12Z
+D86281,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:28:41Z
+D86281,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:29:39Z
+D86281,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:30:11Z
+D86281,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:31:28Z
+D86281,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:32:08Z
+D86281,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:32:44Z
+D86281,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:33:04Z
+D86281,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:33:21Z
+D86281,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:33:37Z
+D86281,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:33:53Z
+D86281,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:34:30Z
+D86281,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:34:57Z
+D86281,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:35:15Z
+D86281,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:35:38Z
+D86281,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:36:03Z
+D86281,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:36:57Z
+D86281,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:37:29Z
+D86281,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:37:56Z
+D86281,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:38:20Z
+D86281,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:38:39Z
+D86281,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:39:08Z
+D86281,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:39:58Z
+D86281,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:40:34Z
+D86281,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:41:04Z
+D86281,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:41:32Z
+D86281,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:41:51Z
+D86281,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:42:45Z
+D86281,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:43:20Z
+D86281,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:44:09Z
+D86281,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:44:45Z
+D86281,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T13:45:11Z
+D86281,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T13:45:49Z
+D86281,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T13:46:13Z
+D86281,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T13:47:00Z
+D86281,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T13:47:29Z
+D86281,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T13:47:45Z
+D86281,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T13:48:58Z
+D86281,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:51:08Z
+D86281,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T13:54:22Z
+D86281,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T13:54:59Z
+D86281,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T13:55:50Z
+D86281,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T13:56:49Z
+D86281,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T13:57:43Z
+D86281,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T13:58:05Z
+D86281,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T13:58:22Z
+D86281,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T13:58:47Z
+D86281,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T13:59:33Z
+D86281,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T14:00:46Z
+D86281,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T14:01:05Z
+D86281,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T14:02:24Z
+D86281,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T14:03:19Z
+D86281,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T14:04:26Z
+D86281,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:05:26Z
+D86281,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T14:05:37Z
+D86281,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T14:05:53Z
+D86281,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T14:06:45Z
+D86281,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T14:07:44Z
+D86281,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T14:08:23Z
+D86281,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T14:09:01Z
+D86281,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T14:09:51Z
+D86281,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T14:11:23Z
+D86281,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T14:11:48Z
+D86281,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T14:13:00Z
+D86281,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T14:13:36Z
+D86281,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T14:15:12Z
+D86281,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T14:17:09Z
+D86281,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T14:17:51Z
+D86281,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T14:19:12Z
+D86281,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T14:21:39Z
+D86281,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T14:22:14Z
+D86281,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T14:24:22Z
+D86281,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T14:25:27Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,3,5144O00463C1,Amaral Costa,2026-11-21T13:08:33Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,11,5144O00122C9,Padre Belizário,2026-11-21T13:19:37Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,21,5144O00139C9,Mato Alto,2026-11-21T13:29:29Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,34,5151O00129C9,Morro Cavado,2026-11-21T13:43:02Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,38,5151O00136C9,Mário Mesquita,2026-11-21T13:48:02Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,52,5151O00321C0,Covanca,2026-11-21T14:00:36Z
+D86284,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,56,5151O00307C0,Manuel Ferraz de Almeida,2026-11-21T14:04:59Z
+D86287,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:00:06Z
+D86287,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:02:21Z
+D86287,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:03:12Z
+D86287,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:05:18Z
+D86287,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:06:18Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,3,5144O00463C1,Amaral Costa,2026-11-21T13:39:25Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,4,5144O00373C0,Cesário de Melo,2026-11-21T13:40:32Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,21,5144O00139C9,Mato Alto,2026-11-21T13:58:09Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:02:31Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,28,5151O00001C9,Escola Municipal Jonatas Serrano,2026-11-21T14:03:50Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,31,5151O00128C9,Granja Avícola Pastoril,2026-11-21T14:07:44Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,42,lkdz,"Terminal Mato Alto: Norte :: Sentido Barra, Ilha e Pedra de Guaratiba",2026-11-21T14:16:16Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,50,5151O00185C0,Paróquia Salvador do Mundo,2026-11-21T14:21:52Z
+D86287,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,55,5151O00190C0,Poder da Boa Vontade,2026-11-21T14:25:45Z
+D86303,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,80,5151O00293C0,"Roberto Burle Marx, 2825",2026-11-21T13:09:15Z
+D86303,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,82,5151O00294C0,"Roberto Burle Marx, 3904",2026-11-21T13:10:17Z
+D86303,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,96,5152O00318C1,Vendinha,2026-11-21T13:23:15Z
+D86303,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:38:48Z
+D86303,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:39:27Z
+D86303,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:42:41Z
+D86303,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:43:19Z
+D86303,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:44:34Z
+D86303,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:45:42Z
+D86303,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:47:09Z
+D86303,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:48:38Z
+D86303,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:50:07Z
+D86303,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:51:16Z
+D86303,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:51:40Z
+D86303,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:52:15Z
+D86303,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:53:06Z
+D86303,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:53:48Z
+D86303,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:54:22Z
+D86303,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:55:14Z
+D86303,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:55:47Z
+D86303,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:57:13Z
+D86303,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:58:06Z
+D86303,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:59:32Z
+D86303,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:59:55Z
+D86303,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T14:00:13Z
+D86303,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T14:01:14Z
+D86303,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T14:01:40Z
+D86303,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T14:02:42Z
+D86303,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T14:03:05Z
+D86303,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T14:03:32Z
+D86303,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T14:03:54Z
+D86303,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T14:04:21Z
+D86303,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T14:05:26Z
+D86303,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T14:06:03Z
+D86303,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T14:06:33Z
+D86303,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T14:07:13Z
+D86303,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T14:07:53Z
+D86303,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T14:08:48Z
+D86303,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T14:09:53Z
+D86303,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T14:10:48Z
+D86303,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T14:11:12Z
+D86303,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T14:11:44Z
+D86303,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T14:12:18Z
+D86303,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T14:13:54Z
+D86303,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T14:14:34Z
+D86303,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T14:15:45Z
+D86303,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T14:16:28Z
+D86303,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T14:16:57Z
+D86303,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:17:38Z
+D86303,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:18:01Z
+D86303,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:18:28Z
+D86303,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:19:02Z
+D86303,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:19:26Z
+D86303,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:20:34Z
+D86303,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:23:03Z
+D86303,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:24:07Z
+D86303,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:24:33Z
+D86303,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:25:03Z
+D86303,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:26:00Z
+D86303,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T14:27:06Z
+D86303,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T14:28:02Z
+D86303,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T14:28:37Z
+D86303,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T14:29:36Z
+D86311,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:00:53Z
+D86311,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:02:42Z
+D86311,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:04:17Z
+D86311,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:05:07Z
+D86311,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:05:47Z
+D86311,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:06:22Z
+D86311,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:07:09Z
+D86311,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:07:40Z
+D86311,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:08:51Z
+D86311,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:09:32Z
+D86311,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:11:19Z
+D86311,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:12:31Z
+D86311,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:13:58Z
+D86311,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:14:48Z
+D86311,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:15:25Z
+D86311,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:16:24Z
+D86311,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:16:53Z
+D86311,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:17:43Z
+D86311,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:18:19Z
+D86311,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:18:43Z
+D86311,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:19:08Z
+D86311,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:19:34Z
+D86311,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:20:37Z
+D86311,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:21:09Z
+D86311,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:21:39Z
+D86311,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:22:04Z
+D86311,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:22:24Z
+D86311,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:22:58Z
+D86311,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:24:09Z
+D86311,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:24:53Z
+D86311,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:25:19Z
+D86311,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:25:47Z
+D86311,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:26:16Z
+D86311,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:27:02Z
+D86311,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:27:35Z
+D86311,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:28:37Z
+D86311,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:29:38Z
+D86311,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T13:30:06Z
+D86311,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T13:31:19Z
+D86311,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T13:31:57Z
+D86311,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T13:32:24Z
+D86311,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T13:32:52Z
+D86311,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T13:33:08Z
+D86311,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T13:34:13Z
+D86311,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T13:36:46Z
+D86311,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T13:37:51Z
+D86311,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T13:38:41Z
+D86311,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T13:39:14Z
+D86311,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T13:40:08Z
+D86311,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T13:41:24Z
+D86311,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T13:42:38Z
+D86311,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T13:43:03Z
+D86311,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T13:43:55Z
+D86311,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T13:45:16Z
+D86311,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T13:46:03Z
+D86311,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T13:46:27Z
+D86311,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T13:47:26Z
+D86311,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T13:49:00Z
+D86311,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T13:50:50Z
+D86311,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T13:51:50Z
+D86311,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T13:52:02Z
+D86311,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T13:52:17Z
+D86311,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T13:52:51Z
+D86311,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T13:53:15Z
+D86311,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T13:53:56Z
+D86311,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T13:54:27Z
+D86311,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T13:55:30Z
+D86311,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T13:56:19Z
+D86311,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T13:56:46Z
+D86311,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:58:22Z
+D86311,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:59:22Z
+D86311,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T14:00:50Z
+D86311,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T14:02:01Z
+D86311,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T14:02:37Z
+D86311,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T14:03:21Z
+D86311,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T14:07:57Z
+D86311,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T14:09:09Z
+D86311,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T14:11:43Z
+D86311,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T14:13:13Z
+D86350,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,84,5152O00004C0,Portinho,2026-11-21T13:00:34Z
+D86350,867,ioxb,0,Terminal Campo Grande,1,5152O00013C0,Restinga da Marambaia,2026-11-21T13:26:58Z
+D86350,867,ioxb,0,Terminal Campo Grande,2,5152O00302C0,Vendinha,2026-11-21T13:27:47Z
+D86350,867,ioxb,0,Terminal Campo Grande,3,5152O00303C0,Varzinha,2026-11-21T13:29:21Z
+D86350,867,ioxb,0,Terminal Campo Grande,4,5152O00304C0,"Roberto Burle Marx, 8015",2026-11-21T13:30:01Z
+D86350,867,ioxb,0,Terminal Campo Grande,5,5152O00305C0,Escola Municipal Floripes Angladas Lucas,2026-11-21T13:31:23Z
+D86350,867,ioxb,0,Terminal Campo Grande,6,5152O00002C0,"Roberto Burle Marx, 7160",2026-11-21T13:32:16Z
+D86350,867,ioxb,0,Terminal Campo Grande,7,5152O00306C0,"Roberto Burle Marx, 6818",2026-11-21T13:33:09Z
+D86350,867,ioxb,0,Terminal Campo Grande,8,5152O00307C0,Fernando Chacel,2026-11-21T13:34:27Z
+D86350,867,ioxb,0,Terminal Campo Grande,9,24jl,Fernando Chacel,2026-11-21T13:36:16Z
+D86350,867,ioxb,0,Terminal Campo Grande,10,5152O00308C0,Portinho,2026-11-21T13:37:43Z
+D86350,867,ioxb,0,Terminal Campo Grande,11,5152O00309C0,Ribeiros,2026-11-21T13:38:11Z
+D86350,867,ioxb,0,Terminal Campo Grande,12,e403,"Roberto Burle Marx, 4013",2026-11-21T13:38:48Z
+D86350,867,ioxb,0,Terminal Campo Grande,13,ve1r,"Roberto Burle Marx, 3682",2026-11-21T13:39:23Z
+D86350,867,ioxb,0,Terminal Campo Grande,14,5152O00311C0,"Roberto Burle Marx, 2825",2026-11-21T13:39:53Z
+D86350,867,ioxb,0,Terminal Campo Grande,15,5152O00313C0,Leônidas Cardoso,2026-11-21T13:40:29Z
+D86350,867,ioxb,0,Terminal Campo Grande,16,5152O00314C0,Por do Sol,2026-11-21T13:41:41Z
+D86350,867,ioxb,0,Terminal Campo Grande,17,5152O00315C0,Sítio Roberto Burle Marx,2026-11-21T13:42:15Z
+D86350,867,ioxb,0,Terminal Campo Grande,18,1yni,Santo Antônio da Bica,2026-11-21T13:43:59Z
+D86350,867,ioxb,0,Terminal Campo Grande,19,5152O00316C0,Samauma,2026-11-21T13:44:57Z
+D86350,867,ioxb,0,Terminal Campo Grande,21,p6of,Garagem Expresso Recreio,2026-11-21T13:45:46Z
+D86350,867,ioxb,0,Terminal Campo Grande,22,5151O00021C9,Estrela da Tarde,2026-11-21T13:46:12Z
+D86350,867,ioxb,0,Terminal Campo Grande,23,5151O00298C0,José Hilário,2026-11-21T13:46:32Z
+D86350,867,ioxb,0,Terminal Campo Grande,24,5151O00300C0,Estação Ilha de Guaratiba,2026-11-21T13:47:06Z
+D86350,867,ioxb,0,Terminal Campo Grande,25,5151O00022C0,Teodureto de Camargo,2026-11-21T13:47:39Z
+D86350,867,ioxb,0,Terminal Campo Grande,26,5151O00023C0,Largo da Ilha,2026-11-21T13:48:26Z
+D86350,867,ioxb,0,Terminal Campo Grande,27,5151O00024C0,Grota Funda,2026-11-21T13:48:54Z
+D86350,867,ioxb,0,Terminal Campo Grande,28,5151O00025C0,Potreiro,2026-11-21T13:49:27Z
+D86350,867,ioxb,0,Terminal Campo Grande,29,5151O00026C0,Condomínio Ilha de Guaratiba,2026-11-21T13:49:53Z
+D86350,867,ioxb,0,Terminal Campo Grande,30,5151O00028C0,Guimarães,2026-11-21T13:50:15Z
+D86350,867,ioxb,0,Terminal Campo Grande,31,5151O00029C0,Morgadinho,2026-11-21T13:51:22Z
+D86350,867,ioxb,0,Terminal Campo Grande,32,5151O00031C0,"Ilha, 3387",2026-11-21T13:52:00Z
+D86350,867,ioxb,0,Terminal Campo Grande,33,5151O00033C0,Morgado,2026-11-21T13:52:31Z
+D86350,867,ioxb,0,Terminal Campo Grande,34,5151O00034C0,Disensa Max,2026-11-21T13:52:59Z
+D86350,867,ioxb,0,Terminal Campo Grande,35,5151O00035C0,Descartes,2026-11-21T13:53:22Z
+D86350,867,ioxb,0,Terminal Campo Grande,36,5151O00037C0,CIEP 362 Roberto Burle Marx,2026-11-21T13:53:51Z
+D86350,867,ioxb,0,Terminal Campo Grande,37,5151O00038C0,Gaspar de Lemos,2026-11-21T13:54:38Z
+D86350,867,ioxb,0,Terminal Campo Grande,38,5151O00192C0,Augusta,2026-11-21T13:55:15Z
+D86350,867,ioxb,0,Terminal Campo Grande,39,5151O00302C0,Manuel Ferraz de Almeida,2026-11-21T13:55:47Z
+D86350,867,ioxb,0,Terminal Campo Grande,40,5151O00039C0,Taxas,2026-11-21T13:56:14Z
+D86350,867,ioxb,0,Terminal Campo Grande,41,5151O00303C0,Bento Sampaio,2026-11-21T13:56:36Z
+D86350,867,ioxb,0,Terminal Campo Grande,42,5151O00304C0,Cachimbau,2026-11-21T13:57:22Z
+D86350,867,ioxb,0,Terminal Campo Grande,43,5151O00305C0,Tupperware,2026-11-21T13:57:56Z
+D86350,867,ioxb,0,Terminal Campo Grande,44,5151O00041C0,Morro Cavado,2026-11-21T13:58:55Z
+D86350,867,ioxb,0,Terminal Campo Grande,45,5151O00042C0,Covanca,2026-11-21T13:59:47Z
+D86350,867,ioxb,0,Terminal Campo Grande,46,5151O00043C0,Cabral,2026-11-21T14:00:15Z
+D86350,867,ioxb,0,Terminal Campo Grande,47,5151O00046C0,Paróquia Salvador do Mundo,2026-11-21T14:00:57Z
+D86350,867,ioxb,0,Terminal Campo Grande,48,5151O00184C0,Sítio Universal,2026-11-21T14:01:23Z
+D86350,867,ioxb,0,Terminal Campo Grande,49,5151O00047C0,Projetada,2026-11-21T14:01:50Z
+D86350,867,ioxb,0,Terminal Campo Grande,50,5151O00182C0,"Matriz, 5775",2026-11-21T14:02:29Z
+D86350,867,ioxb,0,Terminal Campo Grande,51,5151O00048C0,"Matriz, 5563",2026-11-21T14:02:47Z
+D86350,867,ioxb,0,Terminal Campo Grande,52,5151O00178C0,Radar Meteorológico de Guaratiba,2026-11-21T14:04:00Z
+D86350,867,ioxb,0,Terminal Campo Grande,53,5y57,Terminal Mato Alto: Norte :: Sentido Campo Grande,2026-11-21T14:06:45Z
+D86350,867,ioxb,0,Terminal Campo Grande,54,5151O00052C0,CMS Maia Bittencourt,2026-11-21T14:08:00Z
+D86350,867,ioxb,0,Terminal Campo Grande,55,5151O00053C9,Lafaiete de Freitas,2026-11-21T14:08:29Z
+D86350,867,ioxb,0,Terminal Campo Grande,56,5151O00055C9,Emanuel Bouzon,2026-11-21T14:09:08Z
+D86350,867,ioxb,0,Terminal Campo Grande,57,5151O00056C0,Gois e Vasconcelos,2026-11-21T14:10:02Z
+D86350,867,ioxb,0,Terminal Campo Grande,58,5151O00057C0,Julia Mota,2026-11-21T14:10:54Z
+D86350,867,ioxb,0,Terminal Campo Grande,59,5151O00058C0,Agostinho de Castro,2026-11-21T14:11:39Z
+D86350,867,ioxb,0,Terminal Campo Grande,60,5151O00059C0,Mangueira,2026-11-21T14:12:22Z
+D86350,867,ioxb,0,Terminal Campo Grande,61,5151O00060C0,Anastácio,2026-11-21T14:13:23Z
+D86350,867,ioxb,0,Terminal Campo Grande,62,5151O00130C9,Morro Cavado,2026-11-21T14:14:04Z
+D86350,867,ioxb,0,Terminal Campo Grande,63,5151O00064C0,Aterrado do Rio,2026-11-21T14:14:41Z
+D86350,867,ioxb,0,Terminal Campo Grande,64,5151O00066C9,Treze de Julho,2026-11-21T14:15:03Z
+D86350,867,ioxb,0,Terminal Campo Grande,65,5151O00067C0,Granja Avícola Pastoril,2026-11-21T14:15:53Z
+D86350,867,ioxb,0,Terminal Campo Grande,66,5151O00068C0,Alcelino Vendas Rodrigues,2026-11-21T14:16:40Z
+D86350,867,ioxb,0,Terminal Campo Grande,68,5151O00125C0,Escola Municipal Jonatas Serrano,2026-11-21T14:18:02Z
+D86350,867,ioxb,0,Terminal Campo Grande,69,la83,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:19:19Z
+D86350,867,ioxb,0,Terminal Campo Grande,70,5144O00003C0,Campo Formoso,2026-11-21T14:19:55Z
+D86350,867,ioxb,0,Terminal Campo Grande,71,5144O00004C0,Irlando Regis,2026-11-21T14:20:16Z
+D86350,867,ioxb,0,Terminal Campo Grande,72,5144O00006C0,Major Bandeira de Mello,2026-11-21T14:21:33Z
+D86350,867,ioxb,0,Terminal Campo Grande,73,5144O00412C0,Chico Moreira,2026-11-21T14:22:39Z
+D86350,867,ioxb,0,Terminal Campo Grande,74,5144O00156C0,Magarça,2026-11-21T14:23:37Z
+D86350,867,ioxb,0,Terminal Campo Grande,75,5144O00007C9,Aguinaldo dos Santos,2026-11-21T14:24:06Z
+D86350,867,ioxb,0,Terminal Campo Grande,76,5144O00008C9,ParkShopping Campo Grande,2026-11-21T14:24:52Z
+D86350,867,ioxb,0,Terminal Campo Grande,77,5144O00009C9,Esculápio,2026-11-21T14:25:37Z
+D86350,867,ioxb,0,Terminal Campo Grande,78,5144O00010C9,Rosa,2026-11-21T14:26:51Z
+D86350,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T14:28:09Z
+D86350,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T14:29:20Z
+D86370,867,ioxb,0,Terminal Campo Grande,79,5144O00468C9,Alhambra,2026-11-21T13:00:33Z
+D86370,867,ioxb,0,Terminal Campo Grande,80,5144O00015C9,Itueira,2026-11-21T13:01:25Z
+D86370,867,ioxb,0,Terminal Campo Grande,81,5144O00016C0,Aroaquí,2026-11-21T13:02:15Z
+D86370,867,ioxb,0,Terminal Campo Grande,82,5144O00094C0,Rodrigues de Oliveira,2026-11-21T13:03:03Z
+D86370,867,ioxb,0,Terminal Campo Grande,83,5144O00413C0,Padre Belizário,2026-11-21T13:04:03Z
+D86370,867,ioxb,0,Terminal Campo Grande,84,5144O00414C0,Professor Gonçalves,2026-11-21T13:04:25Z
+D86370,867,ioxb,0,Terminal Campo Grande,85,5144O00456C9,Estação Cândido Magalhães,2026-11-21T13:07:30Z
+D86370,867,ioxb,0,Terminal Campo Grande,86,5144O00440C0,Hospital Municipal Rocha Faria,2026-11-21T13:08:04Z
+D86370,867,ioxb,0,Terminal Campo Grande,87,5144O00461C0,Coronel Agostinho,2026-11-21T13:09:32Z
+D86370,867,ioxb,0,Terminal Campo Grande,88,5144O00020C0,Professor José Oiticica,2026-11-21T13:10:22Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,4,5144O00373C0,Cesário de Melo,2026-11-21T13:50:35Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,10,5144O00121C9,Ângelo Gils,2026-11-21T13:57:49Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,12,5144O00123C9,Rodrigues de Oliveira,2026-11-21T13:58:40Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,22,5144O00140C9,Campo Formoso,2026-11-21T14:05:25Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,26,5144O00471C0,Mato Alto,2026-11-21T14:08:52Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,27,5144O00472C0,Clínica da Família Agenor de Miranda Araújo Neto,2026-11-21T14:09:11Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,28,5151O00001C9,Escola Municipal Jonatas Serrano,2026-11-21T14:10:12Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,29,5151O00126C9,Areal,2026-11-21T14:10:49Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,34,5151O00129C9,Morro Cavado,2026-11-21T14:13:49Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,38,5151O00136C9,Mário Mesquita,2026-11-21T14:16:18Z
+D86370,867,e9ed4c81-0e5d-4cea-850b-58621b3e49c0,1,Barra de Guaratiba,42,lkdz,"Terminal Mato Alto: Norte :: Sentido Barra, Ilha e Pedra de Guaratiba",2026-11-21T14:18:47Z
