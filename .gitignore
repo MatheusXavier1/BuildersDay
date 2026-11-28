@@ -46,7 +46,7 @@ next-env.d.ts
 *.zip
 *.parquet
 *.csv.gz
-data/
+/data/
 mobilidade/historico/
 mobilidade/caso-principal/
 pipeline/out/
