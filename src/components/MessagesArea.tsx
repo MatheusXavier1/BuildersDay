@@ -73,34 +73,34 @@ export default function MessagesArea({
                 )}
 
                 {expandedEvidence === proactiveAlert.id && proactiveAlert.evidence && (
-                  <div className="mt-2 bg-gray-50 p-2.5 rounded text-xs space-y-1 border border-gray-200">
-                    <p>
-                      <strong>Nível 2 (Determinístico):</strong>{" "}
+                  <div className="mt-2 bg-blue-50 p-3 rounded text-xs space-y-1.5 border border-blue-300">
+                    <div>
+                      <strong className="text-blue-900">Nível 2 (Determinístico):</strong>{" "}
                       <span className="text-gray-700">{proactiveAlert.detectorModel}</span>
-                    </p>
-                    <p>
-                      <strong>Nível 3 (Triagem):</strong>{" "}
+                    </div>
+                    <div>
+                      <strong className="text-blue-900">Nível 3 (Triagem):</strong>{" "}
                       <span className="text-gray-700">
                         {proactiveAlert.triageModel === "nenhum" ? "automático" : proactiveAlert.triageModel}
                       </span>
-                    </p>
-                    <p>
-                      <strong>Confiança:</strong>{" "}
+                    </div>
+                    <div>
+                      <strong className="text-blue-900">Confiança:</strong>{" "}
                       <span className="text-gray-700">
                         {(proactiveAlert.confidence * 100).toFixed(0)}%
                       </span>
-                    </p>
+                    </div>
                     {proactiveAlert.evidence.events.length > 0 && (
-                      <p>
-                        <strong>Eventos:</strong>{" "}
+                      <div>
+                        <strong className="text-blue-900">Eventos:</strong>{" "}
                         <span className="text-gray-700">{proactiveAlert.evidence.events.length} detectados</span>
-                      </p>
+                      </div>
                     )}
                     {proactiveAlert.evidence.etas.length > 0 && (
-                      <p>
-                        <strong>ETAs:</strong>{" "}
+                      <div>
+                        <strong className="text-blue-900">ETAs:</strong>{" "}
                         <span className="text-gray-700">{proactiveAlert.evidence.etas.length} ônibus</span>
-                      </p>
+                      </div>
                     )}
                   </div>
                 )}

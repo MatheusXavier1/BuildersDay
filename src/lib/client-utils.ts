@@ -1,8 +1,9 @@
 export function formatTimeRio(isoUtc: string): string {
   const date = new Date(isoUtc);
-  const hours = String(date.getUTCHours()).padStart(2, "0");
+  const utcHours = date.getUTCHours();
+  const rioHours = (utcHours - 3 + 24) % 24; // Rio is UTC-3
   const minutes = String(date.getUTCMinutes()).padStart(2, "0");
-  return `${hours}:${minutes}`;
+  return `${String(rioHours).padStart(2, "0")}:${minutes}`;
 }
 
 export function formatFullDateTime(isoUtc: string): string {
