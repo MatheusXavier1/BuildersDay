@@ -193,12 +193,12 @@ export type ChatRequest = z.infer<typeof ChatRequest>;
 /** Ferramentas expostas ao LLM no /api/chat. */
 export const ChatToolName = z.enum([
   "buscarPonto", // nome/linha -> StopInfo[]
-  "listarPontosLinha", // itinerário planejado (GTFS) de qualquer linha
+  "listarPontosLinha", // itinerário planejado (GTFS) de qualquer uma das 494 linhas
   "consultarOnibusLinha", // posição e previsão (Nível 1) da linha no simulatedTime
   "recomendarRota", // qual linha/sentido leva ao destino, com base nos pontos do replay
   "consultarEventosLinha", // DetectedEvent[] (Nível 2) já detectados até simulatedTime
   "cadastrarRotinaFixa", // cria/atualiza item fixed_chat
-  "cadastrarEventoAvulso", // cria/atualiza item adhoc_chat
+  "criarEventoGoogleAgenda", // compromisso de uma data: Google Agenda se conectado, senão adhoc_chat
   "removerRotina", // por id
 ]);
 export const ToolTrace = z.object({
@@ -235,6 +235,10 @@ export const ProactiveEvidence = z.object({
   etas: z.array(StopETA).max(5), // próximos ônibus das linhas preferidas no ponto
   events: z.array(DetectedEvent), // eventos ativos nessas linhas/ponto
   detector: z.string(), // modelo_detector dos eventos (ou "nenhum")
+  // presente quando a linha está sem previsão por GPS: aviso calculado só com o planejado (etas = [])
+  programado: z
+    .object({ linha: z.string(), sentido: z.string(), headway_min: z.number() })
+    .optional(),
 });
 export type ProactiveEvidence = z.infer<typeof ProactiveEvidence>;
 
@@ -280,6 +284,39 @@ export const CalendarParseResponse = z.object({
 export type CalendarParseResponse = z.infer<typeof CalendarParseResponse>;
 
 // ---------------------------------------------------------------------------
+// Google Agenda (OAuth sem banco: token só em cookie httpOnly de sessão)
+// ---------------------------------------------------------------------------
+/** GET /api/auth/google/status */
+export const CalendarStatus = z.object({ connected: z.boolean(), configured: z.boolean() });
+export type CalendarStatus = z.infer<typeof CalendarStatus>;
+
+/** GET /api/calendar/events */
+export const CalendarEventsResponse = z.object({
+  connected: z.boolean(),
+  items: Routine, // id "gcal-<id do evento>", source "google_calendar"
+  ignored: z.number().int(), // dia inteiro, cancelados ou recusados
+});
+export type CalendarEventsResponse = z.infer<typeof CalendarEventsResponse>;
+
+/** POST /api/calendar/events — horários na hora do Rio (America/Sao_Paulo). */
+export const CalendarCreateRequest = z.object({
+  title: z.string().trim().min(1).max(120),
+  date: YMD,
+  startTime: HHMM,
+  endTime: HHMM.optional(), // ausente = 1 h depois
+  location: z.string().trim().max(200).optional(),
+  description: z.string().trim().max(2000).optional(),
+});
+export type CalendarCreateRequest = z.infer<typeof CalendarCreateRequest>;
+
+export const CalendarCreateResponse = z.object({
+  id: z.string(),
+  htmlLink: z.string(),
+  routineItem: ConsolidatedRoutineItem,
+});
+export type CalendarCreateResponse = z.infer<typeof CalendarCreateResponse>;
+
+// ---------------------------------------------------------------------------
 // Bot Telegram — estado por chat (Map<chatId, SessionState>, só em memória)
 // ---------------------------------------------------------------------------
 export const SessionState = z.object({
@@ -297,3 +334,75 @@ export function simulatedNow(s: Pick<SessionState, "simStart" | "realStart" | "s
   const ms = Date.parse(s.simStart) + (now - s.realStart) * s.speed;
   return new Date(ms).toISOString().replace(/\.\d{3}Z$/, "Z");
 }
+
+// ---------------------------------------------------------------------------
+// Nível 3 — Triagem com operador humano (/operador, /api/triage, /api/decisions)
+// ---------------------------------------------------------------------------
+/** POST /api/triage — body */
+export const TriageRequest = z.object({ id_evento: Id });
+export type TriageRequest = z.infer<typeof TriageRequest>;
+
+/** Só o que o LLM gera. */
+export const TriageLLMOutput = z.object({
+  shouldAlert: z.boolean(),
+  confidence: z.number().min(0).max(1),
+  suggestedMessage: z.string().nullable(), // null quando shouldAlert = false
+  rationale: z.string(),
+});
+export type TriageLLMOutput = z.infer<typeof TriageLLMOutput>;
+
+/** Resposta de POST /api/triage. */
+export const TriageResponse = TriageLLMOutput.extend({
+  id_evento: Id,
+  evaluatedAt: IsoUtc, // instante real da avaliação
+  detectorModel: z.string(), // regra determinística do evento, ex.: "regra-buraco-v1"
+  triageModel: z.string(), // ex.: "google/gemini-flash-lite-latest"
+});
+export type TriageResponse = z.infer<typeof TriageResponse>;
+
+/** GET /api/triage?t= — candidatos já detectados no relógio simulado. */
+export const TriageEventsResponse = z.object({ events: z.array(DetectedEvent) });
+export type TriageEventsResponse = z.infer<typeof TriageEventsResponse>;
+
+/** decisoes.csv == referencias/modelo-decisoes.csv */
+export const DECISAO_COLUMNS = [
+  "id_evento", "avaliado_em", "modelo_triagem", "confianca_triagem", "recomendacao",
+  "texto_sugerido", "justificativa", "decisao_humana", "operador", "decidido_em", "texto_final",
+] as const;
+export const DecisaoHumana = z.enum(["aceitou", "rejeitou", "ajustou"]);
+export type DecisaoHumana = z.infer<typeof DecisaoHumana>;
+
+export const DecisionRow = z.object({
+  id_evento: Id,
+  avaliado_em: IsoUtc,
+  modelo_triagem: z.string(),
+  confianca_triagem: z.number().min(0).max(1),
+  recomendacao: z.enum(["avisar", "nao_avisar"]),
+  texto_sugerido: z.string().nullable(),
+  justificativa: z.string(),
+  decisao_humana: DecisaoHumana,
+  operador: z.string(),
+  decidido_em: IsoUtc,
+  texto_final: z.string().nullable(),
+});
+export type DecisionRow = z.infer<typeof DecisionRow>;
+
+/** POST /api/decisions — body. `decision` aceita o verbo ("aceitar") ou o valor do CSV ("aceitou"). */
+export const OperatorDecisionInput = z
+  .object({
+    decision: z.preprocess(
+      (v) => (v === "aceitar" ? "aceitou" : v === "rejeitar" ? "rejeitou" : v === "ajustar" ? "ajustou" : v),
+      DecisaoHumana,
+    ),
+    operator: z.string().trim().min(1).max(80),
+    finalMessage: z.string().trim().max(500).nullable().default(null), // obrigatório em "ajustar"
+    triage: TriageResponse, // a triagem que o operador viu
+  })
+  .refine((d) => d.decision !== "ajustou" || !!d.finalMessage, {
+    message: "finalMessage é obrigatório para ajustar",
+    path: ["finalMessage"],
+  });
+export type OperatorDecisionInput = z.infer<typeof OperatorDecisionInput>;
+
+export const DecisionsResponse = z.object({ decisions: z.array(DecisionRow) });
+export type DecisionsResponse = z.infer<typeof DecisionsResponse>;

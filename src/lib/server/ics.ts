@@ -1,6 +1,7 @@
 /** Parser mínimo de .ics (VEVENT, DTSTART, RRULE semanal/diária). Sem dependências. */
 import { ConsolidatedRoutineItem, type CalendarParseResponse } from "@/types/mobility";
 
+import { linhasCitadas } from "./catalog";
 import { noRio, toIso } from "./time";
 
 const MAX_ITENS = 50;
@@ -106,7 +107,7 @@ export function parseIcs(ics: string): CalendarParseResponse {
       originStopId: null,
       originLabel: null,
       destinationLabel: desescapar(ev.LOCATION?.valor ?? "") || null,
-      preferredLines: [],
+      preferredLines: linhasCitadas(`${ev.SUMMARY?.valor ?? ""}\n${desescapar(ev.DESCRIPTION?.valor ?? "")}`),
     });
     if (item.success) {
       ids.add(id);

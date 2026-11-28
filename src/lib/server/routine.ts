@@ -1,8 +1,10 @@
 import type { ConsolidatedRoutineItem, ProactiveEvidence, Routine } from "@/types/mobility";
 
 import { getBundle } from "./bundle";
-import { chegadasNoPonto } from "./eta";
+import { linhaDoCatalogo, normalizarLinhas, ponto } from "./catalog";
+import { chegadasNoPonto, frameEm, temPrevisaoPorGps } from "./eta";
 import { eventosAtivos } from "./events";
+import { rede } from "./network";
 import { doRio, minutosEntre, noRio, toIso } from "./time";
 
 /** O ônibus precisa passar no ponto pelo menos este tempo antes do compromisso. */
@@ -10,10 +12,21 @@ export const ANTECEDENCIA_MIN = 20;
 /** Só avisa quando falta de 0 a JANELA_AVISO_MIN minutos para sair de casa. */
 export const JANELA_AVISO_MIN = 15;
 
-/** O item vale na data (do Rio) do relógio simulado? */
-export function valeNaData(item: ConsolidatedRoutineItem, simulatedTime: string): boolean {
+/**
+ * O item vale na data (do Rio) do relógio simulado?
+ * Eventos de agenda têm datas reais, e o replay tem datas da gravação. Por isso um evento de
+ * agenda marcado para HOJE (data real) também vale no replay, pelo horário do dia.
+ */
+export function valeNaData(
+  item: ConsolidatedRoutineItem,
+  simulatedTime: string,
+  agoraReal: number = Date.now(),
+): boolean {
   const { ymd, diaSemana } = noRio(simulatedTime);
-  return item.date !== null ? item.date === ymd : item.daysOfWeek.includes(diaSemana);
+  if (item.date === null) return item.daysOfWeek.includes(diaSemana);
+  if (item.date === ymd) return true;
+  const noReplay = getBundle().scenarios.some((s) => noRio(s.inicio).ymd === ymd);
+  return noReplay && item.source === "google_calendar" && item.date === noRio(toIso(agoraReal)).ymd;
 }
 
 export function chaveDoEvento(item: ConsolidatedRoutineItem, simulatedTime: string): string {
@@ -33,13 +46,19 @@ export function calcularEvidencia(
   const compromisso = doRio(noRio(simulatedTime).ymd, item.targetTime);
   const limite = toIso(compromisso - ANTECEDENCIA_MIN * 60000);
 
-  const chegadas = chegadasNoPonto(simulatedTime, item.originStopId, item.preferredLines);
+  const preferidas = normalizarLinhas(item.preferredLines);
+  const chegadas = chegadasNoPonto(simulatedTime, item.originStopId, preferidas);
   const escolhido = chegadas.findLastIndex((eta) => eta.chegada_prevista <= limite);
-  if (escolhido < 0) return null;
+  const programado =
+    escolhido < 0 ? semGps(preferidas, item.originStopId, simulatedTime) : undefined;
+  if (escolhido < 0 && !programado) return null;
 
-  const leaveBy = toIso(Date.parse(chegadas[escolhido].chegada_prevista) - item.bufferMinutes * 60000);
-  const ponto = getBundle().stops[item.originStopId];
-  const linhas = item.preferredLines.length ? item.preferredLines : (ponto?.servicos ?? []);
+  // com GPS: chegada do ônibus escolhido; sem GPS: pior espera possível (um intervalo inteiro)
+  const chegarAoPonto = programado
+    ? Date.parse(limite) - programado.headway_min * 60000
+    : Date.parse(chegadas[escolhido].chegada_prevista);
+  const leaveBy = toIso(chegarAoPonto - item.bufferMinutes * 60000);
+  const linhas = preferidas.length ? preferidas : (ponto(item.originStopId)?.servicos ?? []);
   const events = eventosAtivos(simulatedTime, { linhas, stopId: item.originStopId }).slice(0, 5);
 
   // o ônibus escolhido é sempre o primeiro de `etas`; depois vêm os seguintes
@@ -48,10 +67,27 @@ export function calcularEvidencia(
     stop_id: item.originStopId,
     leaveBy,
     minutesUntilLeave: minutosEntre(simulatedTime, leaveBy),
-    etas: chegadas.slice(escolhido, escolhido + 5),
+    etas: programado ? [] : chegadas.slice(escolhido, escolhido + 5),
     events,
     detector: [...new Set(events.map((e) => e.modelo_detector))].join(",") || "nenhum",
+    ...(programado && { programado }),
   };
+}
+
+/**
+ * Linhas pedidas sem nenhuma previsão por GPS agora: usa o intervalo planejado do sentido que
+ * passa no ponto. Só dentro da janela do replay, que é o horário para o qual o intervalo foi lido.
+ */
+function semGps(linhas: string[], stopId: string, simulatedTime: string) {
+  if (!linhas.length || !frameEm(rede(), simulatedTime)) return undefined;
+  if (linhas.some((l) => temPrevisaoPorGps(simulatedTime, l))) return undefined;
+  const opcoes = linhas.flatMap((nome) => {
+    const linha = linhaDoCatalogo(nome);
+    return (linha?.directions ?? [])
+      .filter((d) => d.headway_min !== null && d.stops.includes(stopId))
+      .map((d) => ({ linha: linha!.short_name, sentido: d.destino, headway_min: d.headway_min! }));
+  });
+  return opcoes.sort((a, b) => a.headway_min - b.headway_min)[0];
 }
 
 export interface Candidato {

@@ -1,6 +1,7 @@
 import { generateObject } from "ai";
 
 import { getBundle } from "@/lib/server/bundle";
+import { nomeDoPonto } from "@/lib/server/catalog";
 import { candidatoDeAviso, type Candidato } from "@/lib/server/routine";
 import { minutosEntre, noRio } from "@/lib/server/time";
 import {
@@ -42,7 +43,7 @@ function fatos({ item, evidence }: Candidato, simulatedTime: string): string {
   return JSON.stringify({
     agora: noRio(simulatedTime).hhmm,
     compromisso: { titulo: item.title, hora: item.targetTime },
-    ponto: getBundle().stops[evidence.stop_id]?.stop_name ?? item.originLabel,
+    ponto: nomeDoPonto(evidence.stop_id) ?? item.originLabel,
     sair_de_casa_as: noRio(evidence.leaveBy).hhmm,
     minutos_ate_sair: evidence.minutesUntilLeave,
     folga_casa_ao_ponto_min: item.bufferMinutes,
@@ -65,6 +66,16 @@ function alertaSemModelo({ item, evidence }: Candidato): string {
   );
 }
 
+/** Sem GPS não há o que triar: texto fixo, dizendo claramente que é o planejado. */
+function alertaProgramado({ item, evidence }: Candidato): string {
+  const p = evidence.programado!;
+  const sair = Math.floor(evidence.minutesUntilLeave);
+  return cortar(
+    `Programado (sem GPS da linha ${p.linha} agora): ${sair <= 0 ? "saia agora" : `saia em ${sair} min, até ${noRio(evidence.leaveBy).hhmm},`} ` +
+      `para ${item.title}. Intervalo planejado: ${p.headway_min} min. Não é previsão em tempo real.`,
+  );
+}
+
 /**
  * Modo proativo (Nível 3): 1) fatos determinísticos, 2) filtro sem LLM, 3) triagem pelo Gemini.
  */
@@ -84,6 +95,12 @@ async function decidir(request: ProactiveRequest): Promise<Decisao> {
     };
   }
   const { evidence, eventKey } = candidato;
+  if (evidence.programado) {
+    return {
+      shouldNotify: true, alertMessage: alertaProgramado(candidato), confidence: 0.4,
+      modelUsed: "nenhum", evidence, eventKey,
+    };
+  }
   try {
     const { object, modelUsed } = await comReserva("proactive", async ({ model, id }) => {
       // quem tria não é quem detectou

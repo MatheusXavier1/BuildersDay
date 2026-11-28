@@ -6,7 +6,7 @@ import { google } from "@ai-sdk/google";
  */
 const nomes = [
   process.env.GEMINI_MODEL || "gemini-flash-lite-latest",
-  process.env.GEMINI_FALLBACK_MODEL || "gemini-3.5-flash",
+  process.env.GEMINI_FALLBACK_MODEL || "gemini-3.1-flash-lite",
 ];
 
 /** Em ordem de preferência: o segundo só é usado se o primeiro falhar (ex.: 503). */

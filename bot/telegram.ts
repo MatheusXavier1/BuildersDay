@@ -110,7 +110,8 @@ const bot = new Bot(TOKEN, { client: { apiRoot: TELEGRAM_API } });
 bot.command("start", async (ctx) => {
   sessoes.set(ctx.chat.id, novaSessao());
   await ctx.reply(
-    "Fala! Sou seu assistente de ônibus. Uso GPS real da SMTR em replay (linhas 371 e 629, das 10h00 às 11h10) " +
+    "Fala! Sou seu assistente de ônibus. Conheço as 494 linhas do planejamento da SMTR e uso GPS real gravado " +
+      "(replay das 10h00 às 11h10). Sem sinal de GPS, respondo com o horário programado e aviso. " +
       `e aviso a hora de sair de casa.\n\nRelógio simulado: ${horaNoRio(INICIO_SIMULADO)}.\n\n` +
       "/agenda conecta a agenda de exemplo\n/avancar anda 5 min e checa se é hora de sair\n" +
       "/rotina mostra sua rotina\n/reset começa de novo\n\n" +
