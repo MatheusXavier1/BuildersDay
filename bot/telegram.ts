@@ -65,6 +65,19 @@ async function api(rota: string, corpo: object): Promise<unknown> {
   return r.json();
 }
 
+/** O Telegram aceita até 4096 caracteres por mensagem: quebra em linhas inteiras. */
+function dividir(texto: string, limite = 4000): string[] {
+  const partes: string[] = [];
+  let resto = texto;
+  while (resto.length > limite) {
+    const corte = resto.lastIndexOf("\n", limite);
+    const fim = corte > 0 ? corte : limite;
+    partes.push(resto.slice(0, fim));
+    resto = resto.slice(fim).replace(/^\n/, "");
+  }
+  return [...partes, resto];
+}
+
 function descreverRotina(rotina: Routine): string {
   if (!rotina.length) return "Sua rotina está vazia. Use /agenda, envie um .ics ou me conte um compromisso.";
   const origem = { google_calendar: "Google Agenda", fixed_chat: "Rotina fixa", adhoc_chat: "Avulso" };
@@ -181,7 +194,7 @@ bot.on("message:text", async (ctx) => {
   const resposta = ChatResponse.parse(await api("/api/chat", pedido));
   s.routine = resposta.updatedRoutine;
   lembrar(s, pergunta, { role: "assistant", content: resposta.reply });
-  await ctx.reply(resposta.reply.slice(0, 4000));
+  for (const parte of dividir(resposta.reply)) await ctx.reply(parte);
 });
 
 bot.catch(async ({ ctx, error }) => {

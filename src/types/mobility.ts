@@ -193,6 +193,7 @@ export type ChatRequest = z.infer<typeof ChatRequest>;
 /** Ferramentas expostas ao LLM no /api/chat. */
 export const ChatToolName = z.enum([
   "buscarPonto", // nome/linha -> StopInfo[]
+  "listarPontosLinha", // itinerário planejado (GTFS) de qualquer linha
   "consultarOnibusLinha", // posição e previsão (Nível 1) da linha no simulatedTime
   "recomendarRota", // qual linha/sentido leva ao destino, com base nos pontos do replay
   "consultarEventosLinha", // DetectedEvent[] (Nível 2) já detectados até simulatedTime

@@ -4,6 +4,7 @@ import { z } from "zod";
 import { getBundle } from "@/lib/server/bundle";
 import { chegadasNoPonto, veiculosDaLinha } from "@/lib/server/eta";
 import { eventosAtivos } from "@/lib/server/events";
+import { itinerarioPlanejado } from "@/lib/server/linhas";
 import { sentidos } from "@/lib/server/rotas";
 import { minutosEntre, noRio } from "@/lib/server/time";
 import {
@@ -58,6 +59,7 @@ function criarFerramentas(
   rotina: Routine,
   traces: ToolTrace[],
   previsoes: string[], // chegadas consultadas, para completar a resposta se o modelo omitir o horário
+  listas: Set<string>, // itinerários que o servidor anexa à resposta, sem o modelo reescrever
 ) {
   const agora = request.simulatedTime;
   const emMinutos = (t: string) => Math.round(minutosEntre(agora, t));
@@ -140,6 +142,45 @@ function criarFerramentas(
             aviso: pontos.length === 10 ? "há mais pontos; peça um nome mais específico" : null,
           },
           resumo: `${pontos.length} ponto(s): ${pontos.slice(0, 3).map((p) => p.stop_name).join(", ") || "nenhum"}`,
+        };
+      }),
+    }),
+
+    listarPontosLinha: tool({
+      description:
+        "Lista os pontos (itinerário planejado, GTFS) de QUALQUER linha. Sem 'sentido', mostra os sentidos disponíveis.",
+      inputSchema: z.object({
+        linha: z.string(),
+        sentido: z.string().optional().describe("destino/letreiro do sentido; 'todos' para os dois"),
+      }),
+      execute: rastrear("listarPontosLinha", ({ linha, sentido }: { linha: string; sentido?: string }) => {
+        const opcoes = itinerarioPlanejado(linha.trim().toUpperCase());
+        if (!opcoes) {
+          return { output: { erro: `a linha ${linha} não está no GTFS planejado` }, resumo: `linha ${linha} inexistente` };
+        }
+        const filtradas = !sentido || sentido === "todos" ? opcoes : opcoes.filter((o) => contem(o.destino, sentido));
+        if (!filtradas.length || (!sentido && opcoes.length > 1)) {
+          return {
+            output: {
+              sentidos: opcoes.map((o) => ({
+                destino: o.destino, total_de_pontos: o.pontos.length,
+                primeiro: o.pontos[0], ultimo: o.pontos.at(-1),
+              })),
+              aviso: "pergunte qual sentido a pessoa quer (ou os dois)",
+            },
+            resumo: `${linha}: ${opcoes.length} sentido(s)`,
+          };
+        }
+        for (const o of filtradas) {
+          listas.add(`${linha} sentido ${o.destino} (${o.pontos.length} pontos, itinerário planejado):\n` +
+            o.pontos.map((nome, i) => `${i + 1}. ${nome}`).join("\n"));
+        }
+        return {
+          output: {
+            ok: true,
+            aviso: "a lista completa será anexada automaticamente à sua resposta; responda só uma frase de introdução e NÃO escreva os pontos",
+          },
+          resumo: filtradas.map((o) => `${o.pontos.length} pontos sentido ${o.destino}`).join("; "),
         };
       }),
     }),
@@ -288,7 +329,8 @@ function instrucoes(request: ChatRequest): string {
   return [
     "Você é um assistente de ônibus do Rio de Janeiro que conversa como no WhatsApp: curto, útil e natural, em português do Brasil, sem formalidade e sem exagerar na gíria.",
     `Relógio simulado (replay de GPS real da SMTR): ${agora.hhmm} de ${DIAS[agora.diaSemana]}. Hoje: ${agora.ymd}. Amanhã: ${DIAS[amanha.diaSemana]}, ${amanha.ymd}.`,
-    `Só há dados das linhas ${linhasDisponiveis().join(" e ")}, entre 10h00 e 11h10.`,
+    `Posição, previsão e eventos: só das linhas ${linhasDisponiveis().join(" e ")}, entre 10h00 e 11h10 (replay gravado, não é ao vivo).`,
+    "Lista de pontos ou itinerário: use listarPontosLinha, que vale para qualquer linha (dado planejado).",
     "Regras:",
     "1. Nunca invente horário, ponto, linha, rota ou evento. Todo dado de ônibus vem das ferramentas. Sem dado, diga que não sabe.",
     "2. Eventos são candidatos detectados automaticamente: fale como possibilidade, não como fato, e não atribua causas.",
@@ -316,28 +358,35 @@ const AFIRMA_QUE_SALVOU = /(anot|aot|salv|cadastr|registr|agendad|guardad)/i;
 const houveCadastro = (traces: ToolTrace[]) =>
   traces.some((t) => (FERRAMENTAS_DE_CADASTRO as readonly string[]).includes(t.tool));
 
+/** Pediu os pontos de uma linha citada pelo número (ex.: "quais os pontos da linha 006?"). */
+function pediuItinerario(texto: string): boolean {
+  return /\b(pontos|paradas|itiner[aá]rio)\b/i.test(texto) && /\b[a-z]{0,3}\d{2,4}\b/i.test(texto);
+}
+
 /** Modo reativo: responde usando ferramentas. Nunca lança erro; falha do modelo vira resposta segura. */
 export async function conversar(request: ChatRequest): Promise<ChatResponse> {
   let rotina: Routine = structuredClone(request.routine);
   let traces: ToolTrace[] = [];
   let previsoes: string[] = [];
+  let listas = new Set<string>();
   const pedido = request.messages.at(-1)?.content ?? "";
 
-  const gerar = (obrigarCadastro: boolean) =>
+  const gerar = (obrigatorias?: readonly z.infer<typeof ChatToolName>[]) =>
     comReserva("chat", ({ model }) => {
       // cada tentativa começa da rotina original, para não duplicar itens
       rotina = structuredClone(request.routine);
       traces = [];
       previsoes = [];
+      listas = new Set();
       return generateText({
         model,
         instructions: instrucoes(request),
         messages: request.messages,
-        tools: criarFerramentas(request, rotina, traces, previsoes),
-        // no primeiro passo da segunda tentativa o modelo é obrigado a cadastrar
+        tools: criarFerramentas(request, rotina, traces, previsoes, listas),
+        // quando exigido, o primeiro passo tem de chamar uma destas ferramentas
         prepareStep: ({ stepNumber }) =>
-          obrigarCadastro && stepNumber === 0
-            ? { toolChoice: "required" as const, activeTools: [...FERRAMENTAS_DE_CADASTRO] }
+          obrigatorias && stepNumber === 0
+            ? { toolChoice: "required" as const, activeTools: [...obrigatorias] }
             : {},
         stopWhen: stepCountIs(5),
         maxRetries: 1,
@@ -346,10 +395,10 @@ export async function conversar(request: ChatRequest): Promise<ChatResponse> {
     });
 
   try {
-    let { text } = await gerar(false);
+    let { text } = await gerar(pediuItinerario(pedido) ? ["listarPontosLinha"] : undefined);
     if (contouCompromisso(pedido) && AFIRMA_QUE_SALVOU.test(text) && !houveCadastro(traces)) {
       console.warn("[chat] resposta dizia ter salvo sem cadastrar; refazendo com cadastro obrigatório");
-      ({ text } = await gerar(true));
+      ({ text } = await gerar(FERRAMENTAS_DE_CADASTRO));
     }
     if (contouCompromisso(pedido) && AFIRMA_QUE_SALVOU.test(text) && !houveCadastro(traces)) {
       text = "Ainda não consegui salvar esse compromisso. Pode mandar de novo com o nome e o horário?";
@@ -360,6 +409,12 @@ export async function conversar(request: ChatRequest): Promise<ChatResponse> {
         !citaPrevisao(reply, noRio(request.simulatedTime).hhmm)) {
       reply += `
 Previsão agora: ${[...new Set(previsoes)].slice(0, 3).join("; ")}.`;
+    }
+    // com itinerário, o texto é todo do servidor: o modelo já contradisse a própria lista na abertura
+    if (listas.size) reply = ["Aqui estão os pontos, pelo planejamento oficial (GTFS da SMTR):", ...listas].join("\n\n");
+    const inexistente = traces.find((t) => t.tool === "listarPontosLinha" && t.output_resumo.endsWith("inexistente"));
+    if (!listas.size && inexistente) {
+      reply = `A linha ${String(inexistente.input.linha)} não está no GTFS planejado da SMTR. Confere o número?`;
     }
     return {
       reply: reply || "Não consegui concluir a resposta. Pode reformular a pergunta?",
