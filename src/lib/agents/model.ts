@@ -5,8 +5,8 @@ import { google } from "@ai-sdk/google";
  * A chave é lida de GOOGLE_GENERATIVE_AI_API_KEY (.env.local).
  */
 const nomes = [
-  process.env.GEMINI_MODEL || "gemini-flash-lite-latest",
-  process.env.GEMINI_FALLBACK_MODEL || "gemini-3.1-flash-lite",
+  process.env.GEMINI_MODEL || "gemini-3.1-flash-lite",
+  process.env.GEMINI_FALLBACK_MODEL || "gemini-flash-lite-latest",
 ];
 
 /** Em ordem de preferência: o segundo só é usado se o primeiro falhar (ex.: 503). */

@@ -1,23 +1,9 @@
 "use client";
 
 import { formatTimeRio } from "@/lib/client-utils";
-import { VELOCIDADES, type Marco, type useSimulation, type Velocidade } from "@/lib/use-simulation";
-import type { ConsolidatedRoutineItem, EventType, Routine } from "@/types/mobility";
+import { DIA, GPS_GRAVADO, VELOCIDADES, type useSimulation, type Velocidade } from "@/lib/use-simulation";
+import type { ConsolidatedRoutineItem, Routine } from "@/types/mobility";
 
-const CORES_EVENTO: Record<EventType, string> = {
-  atraso: "bg-amber-500",
-  comboio: "bg-sky-500",
-  buraco: "bg-rose-500",
-  desvio: "bg-violet-500",
-  viagem_nao_saiu: "bg-slate-500",
-};
-const NOMES_EVENTO: Record<EventType, string> = {
-  atraso: "atraso",
-  comboio: "comboio",
-  buraco: "buraco de intervalo",
-  desvio: "desvio",
-  viagem_nao_saiu: "viagem não saiu",
-};
 const CORES_ROTINA: Record<ConsolidatedRoutineItem["source"], string> = {
   google_calendar: "bg-blue-600",
   fixed_chat: "bg-purple-600",
@@ -28,11 +14,13 @@ const LARGURA_BOLINHA_PX = 16; // a mesma do controle, para os marcos alinharem 
 const posicao = (fracao: number) =>
   `calc(${fracao * 100}% + ${(0.5 - fracao) * LARGURA_BOLINHA_PX}px)`;
 
-/** O compromisso vale no sábado do replay? (a mesma regra do servidor) */
+/** O compromisso vale no sábado do relógio? (a mesma regra do servidor) */
 function valeHoje(item: ConsolidatedRoutineItem, data: string) {
-  if (item.date === null) return item.daysOfWeek.includes(new Date(`${data}T12:00:00Z`).getUTCDay());
+  const diaDe = (ymd: string) => new Date(`${ymd}T12:00:00Z`).getUTCDay();
+  if (item.date === data || (item.date === null && item.daysOfWeek.includes(diaDe(data)))) return true;
+  if (item.source !== "google_calendar") return false;
   const hojeReal = new Date(Date.now() - 3 * 3600 * 1000).toISOString().slice(0, 10);
-  return item.date === data || (item.source === "google_calendar" && item.date === hojeReal);
+  return item.date === null ? item.daysOfWeek.includes(diaDe(hojeReal)) : item.date === hojeReal;
 }
 
 interface TimeControlProps {
@@ -41,24 +29,23 @@ interface TimeControlProps {
 }
 
 export default function TimeControl({ sim, routine }: TimeControlProps) {
-  const inicio = Date.parse(sim.janela.inicio);
-  const fim = Date.parse(sim.janela.fim);
+  const inicio = Date.parse(DIA.inicio);
+  const fim = Date.parse(DIA.fim);
   const agora = Date.parse(sim.time);
   const totalMin = (fim - inicio) / 60_000;
   const minuto = Math.round((agora - inicio) / 60_000);
-  const data = sim.janela.inicio.slice(0, 10);
+  const data = DIA.inicio.slice(0, 10);
   const fracao = (ms: number) => Math.min(1, Math.max(0, (ms - inicio) / (fim - inicio)));
+  const gps = { de: fracao(Date.parse(GPS_GRAVADO.inicio)), ate: fracao(Date.parse(GPS_GRAVADO.fim)) };
 
-  // eventos do mesmo minuto viram um único ponto
-  const porMinuto = new Map<string, Marco[]>();
-  for (const m of sim.marcos) porMinuto.set(m.t, [...(porMinuto.get(m.t) ?? []), m]);
-
-  const compromissos = routine
-    .filter((item) => valeHoje(item, data))
-    .map((item) => {
-      const ms = Date.parse(`${data}T${item.targetTime}:00Z`) + 3 * 3600 * 1000;
-      return { item, ms, fora: ms < inicio ? "antes" : ms > fim ? "depois" : null };
-    });
+  // um ponto para cada item que existe na rotina, no horário dele
+  const compromissos = routine.map((item) => ({
+    item,
+    ms: Date.parse(`${data}T${item.targetTime}:00Z`) + 3 * 3600 * 1000,
+    vale: valeHoje(item, data),
+  }));
+  // itens no mesmo horário ficam empilhados para continuarem clicáveis
+  const noHorario = new Map<string, number>();
 
   const botao =
     "rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm font-semibold tabular-nums text-slate-700 transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40";
@@ -97,18 +84,11 @@ export default function TimeControl({ sim, routine }: TimeControlProps) {
 
       <div>
         <div className="relative h-9">
-          {/* compromissos da rotina (losangos, acima da barra) */}
-          {compromissos.map(({ item, ms, fora }) => (
-            <button key={item.id} type="button"
-              onClick={() => { sim.scrub(ms - 15 * 60_000); sim.commit(); }}
-              title={`${item.targetTime} ${item.title}${fora ? ` (${fora} da janela do replay)` : ""} · clique para ir a 15 min antes`}
-              aria-label={`Compromisso ${item.targetTime} ${item.title}${fora ? `, ${fora} da janela` : ""}`}
-              style={{ left: posicao(fracao(ms)) }}
-              className={`absolute top-0.5 z-10 h-2.5 w-2.5 -translate-x-1/2 rotate-45 ${
-                fora ? "border-2 border-slate-500 bg-white" : CORES_ROTINA[item.source]
-              }`}
-            />
-          ))}
+          {/* trecho do dia em que há GPS gravado */}
+          <span aria-hidden title="GPS gravado: 10:00 a 11:10"
+            className="absolute top-0 h-1.5 rounded-full bg-emerald-300"
+            style={{ left: posicao(gps.de), width: `calc(${(gps.ate - gps.de) * 100}% - ${(gps.ate - gps.de) * LARGURA_BOLINHA_PX}px)` }}
+          />
           <input
             type="range" min={0} max={totalMin} step={1} value={minuto}
             aria-label="Linha do tempo simulada" aria-valuetext={formatTimeRio(sim.time)}
@@ -116,25 +96,31 @@ export default function TimeControl({ sim, routine }: TimeControlProps) {
             onPointerUp={sim.commit}
             onPointerCancel={sim.commit}
             onKeyUp={sim.commit}
-            className="linha-do-tempo absolute inset-x-0 top-2.5 w-full"
+            className="linha-do-tempo absolute inset-x-0 top-1.5 w-full"
             style={{ ["--progresso" as string]: posicao(fracao(agora)) }}
           />
-          {/* eventos do Nível 2 (pontos, abaixo da barra) */}
-          {[...porMinuto].map(([t, lista]) => (
-            <span key={t}
-              title={`${formatTimeRio(t)} · ${lista
-                .slice(0, 4)
-                .map((m) => `${NOMES_EVENTO[m.tipo]} (linha ${m.servico})`)
-                .join(", ")}${lista.length > 4 ? ` e mais ${lista.length - 4}` : ""}`}
-              style={{ left: posicao(fracao(Date.parse(t))) }}
-              className={`absolute bottom-0.5 h-1.5 w-1.5 -translate-x-1/2 rounded-full ${CORES_EVENTO[lista[0].tipo]}`}
-            />
-          ))}
+          {/* pontos abaixo da barra: somente itens reais da rotina */}
+          {compromissos.map(({ item, ms, vale }) => {
+            const nivel = noHorario.get(item.targetTime) ?? 0;
+            noHorario.set(item.targetTime, nivel + 1);
+            const rotulo = `${item.timeType === "sair" ? "sair " : ""}${item.targetTime} ${item.title}`;
+            return (
+              <button key={item.id} type="button"
+                onClick={() => { sim.scrub(ms - 15 * 60_000); sim.commit(); }}
+                title={`${rotulo}${vale ? "" : " (não vale neste sábado)"} · clique para ir a 15 min antes`}
+                aria-label={`Compromisso ${rotulo}${vale ? "" : ", não vale neste sábado"}`}
+                style={{ left: posicao(fracao(ms)), bottom: `${nivel * 4}px` }}
+                className={`absolute z-10 h-2.5 w-2.5 -translate-x-1/2 rounded-full ${
+                  vale ? CORES_ROTINA[item.source] : "border-2 border-slate-400 bg-white"
+                }`}
+              />
+            );
+          })}
         </div>
         <div className="flex items-center justify-between text-[11px] tabular-nums text-slate-500">
-          <span>{formatTimeRio(sim.janela.inicio)}</span>
-          <span>◆ rotina · ● eventos candidatos</span>
-          <span>{formatTimeRio(sim.janela.fim)}</span>
+          <span>00:00</span>
+          <span>{routine.length ? "● sua rotina" : "sem rotina ainda"} · faixa verde: GPS 10:00–11:10</span>
+          <span>23:59</span>
         </div>
       </div>
 

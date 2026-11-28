@@ -67,6 +67,8 @@ interface EventoGoogle {
   description?: string;
   htmlLink?: string;
   start?: { dateTime?: string; date?: string };
+  recurrence?: string[]; // só no evento principal de uma série
+  recurringEventId?: string; // só nas ocorrências de uma série
   attendees?: { self?: boolean; responseStatus?: string }[];
 }
 
@@ -90,6 +92,33 @@ function pontoDeEmbarque(descricao: string, linhas: string[]) {
   return unicos.length === 1 ? unicos[0] : null;
 }
 
+const DIAS_RRULE = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"];
+
+/** Dias da semana (0 = domingo) de uma regra diária ou semanal; [] para as demais. */
+function diasDaRegra(recurrence: string[] | undefined, diaDoInicio: number): number[] {
+  const regra = recurrence?.find((r) => r.startsWith("RRULE:"))?.slice(6);
+  if (!regra) return [];
+  const partes = Object.fromEntries(regra.split(";").map((p) => p.split("=") as [string, string]));
+  if (partes.FREQ === "DAILY") return [0, 1, 2, 3, 4, 5, 6];
+  if (partes.FREQ !== "WEEKLY") return [];
+  const dias = (partes.BYDAY ?? "").split(",").map((d) => DIAS_RRULE.indexOf(d)).filter((d) => d >= 0);
+  return dias.length ? dias.sort((a, b) => a - b) : [diaDoInicio];
+}
+
+/** RRULE semanal. `until` vale até o fim daquele dia no Rio (em UTC, como o iCalendar exige). */
+export function regraSemanal(dias: number[], until?: string): string {
+  const byday = [...new Set(dias)].sort((a, b) => a - b).map((d) => DIAS_RRULE[d]).join(",");
+  const fim = until ? `;UNTIL=${toIso(doRio(until, "23:59")).replace(/[-:]/g, "")}` : "";
+  return `RRULE:FREQ=WEEKLY;BYDAY=${byday}${fim}`;
+}
+
+/** Primeira data, a partir de `data`, que cai em um dos dias (senão o Google cria uma ocorrência a mais). */
+export function primeiraOcorrencia(data: string, dias: number[]): string {
+  const d = new Date(`${data}T12:00:00Z`);
+  for (let i = 0; i < 7 && !dias.includes(d.getUTCDay()); i++) d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
+
 /** Evento do Google -> item de rotina. null para dia inteiro, cancelado ou recusado. */
 export function paraRotina(evento: EventoGoogle): ConsolidatedRoutineItem | null {
   if (!evento.start?.dateTime || evento.status === "cancelled") return null;
@@ -107,8 +136,9 @@ export function paraRotina(evento: EventoGoogle): ConsolidatedRoutineItem | null
     source: "google_calendar",
     title: titulo,
     targetTime: rio.hhmm,
-    date: rio.ymd,
-    daysOfWeek: [],
+    // uma série vira um item que se repete nos mesmos dias
+    date: diasDaRegra(evento.recurrence, rio.diaSemana).length ? null : rio.ymd,
+    daysOfWeek: diasDaRegra(evento.recurrence, rio.diaSemana),
     originStopId: ponto?.stop_id ?? null,
     originLabel: ponto?.stop_name ?? null,
     destinationLabel: local || null,
@@ -129,9 +159,23 @@ export async function listarEventos(token: string): Promise<{ items: Routine; ig
     maxResults: "50",
   });
   const { items = [] } = await chamar<{ items?: EventoGoogle[] }>(token, `${URL_EVENTOS}?${parametros}`);
-  const convertidos = items.map(paraRotina);
+  // com singleEvents as séries chegam como ocorrências: a regra está no evento principal
+  const series = new Map<string, string[] | undefined>();
+  await Promise.all(
+    [...new Set(items.flatMap((e) => e.recurringEventId ?? []))].slice(0, 20).map(async (id) => {
+      try {
+        series.set(id, (await chamar<EventoGoogle>(token, `${URL_EVENTOS}/${encodeURIComponent(id)}`)).recurrence);
+      } catch (erro) {
+        if (erro instanceof SessaoExpirada) throw erro;
+      }
+    }),
+  );
+  const convertidos = items.map((e) => {
+    const regra = e.recurringEventId ? series.get(e.recurringEventId) : undefined;
+    return paraRotina(regra ? { ...e, id: e.recurringEventId!, recurrence: regra } : e);
+  });
   return {
-    items: convertidos.filter((i) => i !== null),
+    items: [...new Map(convertidos.filter((i) => i !== null).map((i) => [i.id, i])).values()],
     ignored: convertidos.filter((i) => i === null).length,
   };
 }
@@ -149,14 +193,16 @@ export async function criarEvento(
   token: string,
   pedido: CalendarCreateRequest,
 ): Promise<{ id: string; htmlLink: string; routineItem: ConsolidatedRoutineItem }> {
+  const data = pedido.repeatDays ? primeiraOcorrencia(pedido.date, pedido.repeatDays) : pedido.date;
   const criado = await chamar<EventoGoogle>(token, URL_EVENTOS, {
     method: "POST",
     body: JSON.stringify({
       summary: pedido.title,
       location: pedido.location || undefined,
       description: pedido.description || undefined,
-      start: { dateTime: `${pedido.date}T${pedido.startTime}:00`, timeZone: FUSO },
-      end: { dateTime: fimDoEvento(pedido.date, pedido.startTime, pedido.endTime), timeZone: FUSO },
+      start: { dateTime: `${data}T${pedido.startTime}:00`, timeZone: FUSO },
+      end: { dateTime: fimDoEvento(data, pedido.startTime, pedido.endTime), timeZone: FUSO },
+      recurrence: pedido.repeatDays ? [regraSemanal(pedido.repeatDays, pedido.until)] : undefined,
     }),
   });
   const item = paraRotina(criado);

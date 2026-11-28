@@ -297,14 +297,6 @@ export const CalendarParseResponse = z.object({
 });
 export type CalendarParseResponse = z.infer<typeof CalendarParseResponse>;
 
-/** GET /api/timeline?linhas= — janela do replay e marcos de Nível 2 para a linha do tempo. */
-export const TimelineResponse = z.object({
-  inicio: IsoUtc,
-  fim: IsoUtc,
-  eventos: z.array(z.object({ t: IsoUtc, tipo: EventType, servico: z.string(), descricao: z.string() })),
-});
-export type TimelineResponse = z.infer<typeof TimelineResponse>;
-
 /** POST /api/proactive/next — body ProactiveRequest. Sem LLM. */
 export const NextAlertResponse = z.object({
   simulatedTime: IsoUtc.nullable(), // para onde pular; null = nada à frente
@@ -336,6 +328,9 @@ export const CalendarCreateRequest = z.object({
   endTime: HHMM.optional(), // ausente = 1 h depois
   location: z.string().trim().max(200).optional(),
   description: z.string().trim().max(2000).optional(),
+  // repetição semanal (0 = domingo); ausente = evento único. `until` = última data, opcional
+  repeatDays: z.array(z.number().int().min(0).max(6)).min(1).max(7).optional(),
+  until: YMD.optional(),
 });
 export type CalendarCreateRequest = z.infer<typeof CalendarCreateRequest>;
 

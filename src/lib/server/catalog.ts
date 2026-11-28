@@ -7,7 +7,16 @@ import { z } from "zod";
 import type { StopInfo } from "@/types/mobility";
 
 const Ponto = z.tuple([z.string(), z.number(), z.number()]); // [nome, lat, lon]
-const Sentido = z.object({ destino: z.string(), headway_min: z.number().nullable(), stops: z.array(z.string()) });
+const Sentido = z.object({
+  destino: z.string(),
+  headway_min: z.number().nullable(),
+  headway_h: z.array(z.number().nullable()).length(24), // por hora do dia (sábado)
+  stops: z.array(z.string()),
+});
+export type SentidoCatalogo = z.infer<typeof Sentido>;
+
+/** Intervalo planejado (min) na hora "HH:MM" do Rio; null se o GTFS não prevê frequência nessa hora. */
+export const intervaloNaHora = (sentido: SentidoCatalogo, hhmm: string) => sentido.headway_h[Number(hhmm.slice(0, 2))];
 const Linha = z.object({
   route_id: z.string(),
   short_name: z.string(),
@@ -125,7 +134,7 @@ export interface OpcaoDeRota {
 }
 
 /** Cruza o destino com letreiros, nomes de linha e pontos das 494 linhas. Uma opção por linha. */
-export function opcoesParaDestino(destino: string, origemStopId?: string): OpcaoDeRota[] {
+export function opcoesParaDestino(destino: string, origemStopId?: string, hhmm = "10:00"): OpcaoDeRota[] {
   const { stops, lines } = catalogo();
   const centro = semAcento(destino).trim() === "centro";
   const termos = centro ? MARCOS_DO_CENTRO : [destino];
@@ -151,7 +160,7 @@ export function opcoesParaDestino(destino: string, origemStopId?: string): Opcao
         sentido: d.destino,
         descer_em: stops[d.stops[alvo]][0],
         pontos_no_trajeto: origem >= 0 ? alvo - origem : null,
-        intervalo_planejado_min: d.headway_min,
+        intervalo_planejado_min: intervaloNaHora(d, hhmm),
         relevancia: ehDestino ? 2 : 1,
       };
       if (!melhor || opcao.relevancia > melhor.relevancia) melhor = opcao;

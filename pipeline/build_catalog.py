@@ -10,6 +10,7 @@ Formato normalizado (cada ponto aparece uma vez em `stops`):
 
 headway_min = intervalo planejado (frequencies.txt) nas viagens de SÁBADO que operam
 entre 10h00 e 11h10, a janela do replay. null = sem intervalo planejado nesse horário.
+headway_h (por sentido) = o mesmo, para cada uma das 24 horas do dia de sábado.
 Todos os identificadores são texto ("006" continua "006").
 """
 from __future__ import annotations
@@ -42,7 +43,14 @@ def main():
         viagens = {r["trip_id"]: r for r in ler("trips.txt")}
 
         intervalos: dict = {}  # trip_id -> menor headway (s) na janela
+        por_hora: dict = collections.defaultdict(dict)  # trip_id -> {hora: menor headway (s)}
         for f in ler("frequencies.txt"):
+            h_s = int(f["headway_secs"])
+            ini, fim = segundos(f["start_time"]), segundos(f["end_time"])
+            # o GTFS usa horas acima de 24 para o que passa da meia-noite
+            for hora in range(ini // 3600, (max(fim, ini + 1) - 1) // 3600 + 1):
+                atual = por_hora[f["trip_id"]].get(hora % 24, h_s)
+                por_hora[f["trip_id"]][hora % 24] = min(h_s, atual)
             if segundos(f["start_time"]) < JANELA[1] and segundos(f["end_time"]) > JANELA[0]:
                 h = int(f["headway_secs"])
                 intervalos[f["trip_id"]] = min(h, intervalos.get(f["trip_id"], h))
@@ -55,7 +63,8 @@ def main():
                 continue
             um_por_shape.setdefault(r["shape_id"], trip)
             chave = (r["trip_short_name"], r["direction_id"], r["trip_headsign"])
-            c = candidatos[chave].setdefault(r["shape_id"], {"sab": 0, "total": 0, "trip": trip, "headway": []})
+            c = candidatos[chave].setdefault(
+                r["shape_id"], {"sab": 0, "total": 0, "trip": trip, "headway": [], "horas": {}})
             c["total"] += 1
             if r["service_id"] in sabado:
                 if not c["sab"]:
@@ -63,6 +72,8 @@ def main():
                 c["sab"] += 1
                 if trip in intervalos:
                     c["headway"].append(intervalos[trip])
+                for hora, h_s in por_hora.get(trip, {}).items():
+                    c["horas"][hora] = min(h_s, c["horas"].get(hora, h_s))
 
         escolhidas = {k: max(v.values(), key=lambda c: (c["sab"], c["total"])) for k, v in candidatos.items()}
         precisa = {c["trip"] for c in escolhidas.values()}
@@ -82,8 +93,15 @@ def main():
             continue
         # o intervalo do traçado principal; se ele não tiver, o das outras variantes do mesmo sentido
         hs = c["headway"] or [h for v in candidatos[(linha, _, letreiro)].values() for h in v["headway"]]
-        linhas[linha]["directions"].append(
-            {"destino": letreiro, "headway_min": round(min(hs) / 60) if hs else None, "stops": ids})
+        por_variante = list(candidatos[(linha, _, letreiro)].values())
+
+        def na_hora(hora):
+            v = c["horas"].get(hora) or min((o["horas"][hora] for o in por_variante if hora in o["horas"]), default=None)
+            return max(1, round(v / 60)) if v else None
+
+        linhas[linha]["directions"].append({
+            "destino": letreiro, "headway_min": round(min(hs) / 60) if hs else None,
+            "headway_h": [na_hora(h) for h in range(24)], "stops": ids})
         usados.update(ids)
     for linha in linhas.values():
         hs = [d["headway_min"] for d in linha["directions"] if d["headway_min"]]

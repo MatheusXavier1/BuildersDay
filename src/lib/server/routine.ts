@@ -1,10 +1,9 @@
 import type { ConsolidatedRoutineItem, ProactiveEvidence, Routine } from "@/types/mobility";
 
 import { getBundle } from "./bundle";
-import { linhaDoCatalogo, normalizarLinhas, ponto } from "./catalog";
-import { chegadasNoPonto, frameEm, temPrevisaoPorGps } from "./eta";
+import { intervaloNaHora, linhaDoCatalogo, normalizarLinhas, ponto } from "./catalog";
+import { chegadasNoPonto, temPrevisaoPorGps } from "./eta";
 import { eventosAtivos } from "./events";
-import { rede } from "./network";
 import { doRio, minutosEntre, noRio, toIso } from "./time";
 
 /** O ônibus precisa passar no ponto pelo menos este tempo antes do compromisso. */
@@ -25,10 +24,12 @@ export function valeNaData(
   agoraReal: number = Date.now(),
 ): boolean {
   const { ymd, diaSemana } = noRio(simulatedTime);
-  if (item.date === null) return item.daysOfWeek.includes(diaSemana);
+  if (item.date === null && item.daysOfWeek.includes(diaSemana)) return true;
   if (item.date === ymd) return true;
   const noReplay = getBundle().scenarios.some((s) => noRio(s.inicio).ymd === ymd);
-  return noReplay && item.source === "google_calendar" && item.date === noRio(toIso(agoraReal)).ymd;
+  if (!noReplay || item.source !== "google_calendar") return false;
+  const hoje = noRio(toIso(agoraReal));
+  return item.date === null ? item.daysOfWeek.includes(hoje.diaSemana) : item.date === hoje.ymd;
 }
 
 export function chaveDoEvento(item: ConsolidatedRoutineItem, simulatedTime: string): string {
@@ -59,7 +60,7 @@ export function calcularEvidencia(
     ? chegadas.findIndex((eta) => eta.chegada_prevista >= limite)
     : chegadas.findLastIndex((eta) => eta.chegada_prevista <= limite);
   const programado =
-    escolhido < 0 ? semGps(preferidas, item.originStopId, simulatedTime) : undefined;
+    escolhido < 0 ? semGps(preferidas, item.originStopId, simulatedTime, item.targetTime) : undefined;
   if (escolhido < 0 && !programado) return null;
 
   // com GPS: chegada do ônibus escolhido; sem GPS: pior espera possível (um intervalo inteiro)
@@ -85,17 +86,20 @@ export function calcularEvidencia(
 }
 
 /**
- * Linhas pedidas sem nenhuma previsão por GPS agora: usa o intervalo planejado do sentido que
- * passa no ponto. Só dentro da janela do replay, que é o horário para o qual o intervalo foi lido.
+ * Linhas pedidas sem nenhuma previsão por GPS no relógio (inclui todo horário fora do replay):
+ * usa o intervalo planejado, na hora do compromisso, do sentido que passa no ponto.
  */
-function semGps(linhas: string[], stopId: string, simulatedTime: string) {
-  if (!linhas.length || !frameEm(rede(), simulatedTime)) return undefined;
+function semGps(linhas: string[], stopId: string, simulatedTime: string, hhmm: string) {
+  if (!linhas.length) return undefined;
   if (linhas.some((l) => temPrevisaoPorGps(simulatedTime, l))) return undefined;
   const opcoes = linhas.flatMap((nome) => {
     const linha = linhaDoCatalogo(nome);
     return (linha?.directions ?? [])
-      .filter((d) => d.headway_min !== null && d.stops.includes(stopId))
-      .map((d) => ({ linha: linha!.short_name, sentido: d.destino, headway_min: d.headway_min! }));
+      .filter((d) => d.stops.includes(stopId))
+      .flatMap((d) => {
+        const headway_min = intervaloNaHora(d, hhmm);
+        return headway_min === null ? [] : [{ linha: linha!.short_name, sentido: d.destino, headway_min }];
+      });
   });
   return opcoes.sort((a, b) => a.headway_min - b.headway_min)[0];
 }

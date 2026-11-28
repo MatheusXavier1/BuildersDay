@@ -9,11 +9,13 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import type { UiAlert } from "@/components/MessagesArea";
-import type { EventType, NextAlertResponse, ProactiveResponse, Routine, TimelineResponse } from "@/types/mobility";
+import type { NextAlertResponse, ProactiveResponse, Routine } from "@/types/mobility";
 
 export const HORA_INICIAL = "2026-01-03T13:15:00Z"; // 10:15 no Rio
-/** Janela usada até /api/timeline responder: 00:00–23:59 no Rio (24h completas). */
-const JANELA_PADRAO = { inicio: "2026-01-03T03:00:00Z", fim: "2026-01-04T03:00:00Z" };
+/** O relógio cobre o dia inteiro do replay: 00:00 a 23:59 no Rio (UTC−3). */
+export const DIA = { inicio: "2026-01-03T03:00:00Z", fim: "2026-01-04T02:59:00Z" };
+/** Só neste trecho há GPS gravado (10:00 a 11:10); fora dele vale o horário programado. */
+export const GPS_GRAVADO = { inicio: "2026-01-03T13:00:00Z", fim: "2026-01-03T14:10:00Z" };
 
 /** Intervalo real, em ms, para cada minuto simulado. */
 export const VELOCIDADES = { 1: 4000, 2: 2000, 5: 800 } as const;
@@ -23,8 +25,6 @@ const ESPERA_CLIQUES_MS = 350;
 /** Depois de um "não avisar" do modelo ou de um 👎, o mesmo aviso só volta a ser avaliado após isto. */
 const PAUSA_DO_AVISO_MIN = 5;
 
-export type Marco = { t: string; tipo: EventType; servico: string; descricao: string };
-
 const iso = (ms: number) => new Date(ms).toISOString().replace(/\.\d{3}Z$/, "Z");
 
 export function useSimulation(routine: Routine, proximaOrdem: () => number) {
@@ -33,15 +33,12 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
   const [speed, setSpeed] = useState<Velocidade>(1);
   const [checking, setChecking] = useState(false);
   const [alert, setAlert] = useState<UiAlert | null>(null);
-  const [janela, setJanela] = useState(JANELA_PADRAO);
-  const [marcos, setMarcos] = useState<Marco[]>([]);
   const [jumping, setJumping] = useState(false);
   const [jumpNote, setJumpNote] = useState<string | null>(null);
 
   // refs: o que as chamadas assíncronas precisam ler sempre atualizado
   const timeRef = useRef(time);
   const routineRef = useRef(routine);
-  const janelaRef = useRef(janela);
   const alertRef = useRef(alert);
   const avisados = useRef(new Map<string, string>()); // eventKey -> hora simulada do aviso
   const emPausa = useRef(new Map<string, number>()); // eventKey -> só reavaliar a partir deste instante
@@ -52,22 +49,8 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
     routineRef.current = routine;
   }, [routine]);
   useEffect(() => {
-    janelaRef.current = janela;
     alertRef.current = alert;
-  }, [janela, alert]);
-
-  const linhas = [...new Set(routine.flatMap((r) => r.preferredLines))].sort().join(",");
-  useEffect(() => {
-    const controle = new AbortController();
-    fetch(`/api/timeline?linhas=${encodeURIComponent(linhas)}`, { signal: controle.signal })
-      .then((r) => (r.ok ? (r.json() as Promise<TimelineResponse>) : Promise.reject()))
-      .then((dados) => {
-        setJanela({ inicio: dados.inicio, fim: dados.fim });
-        setMarcos(dados.eventos);
-      })
-      .catch(() => {}); // sem marcos a linha do tempo continua funcionando
-    return () => controle.abort();
-  }, [linhas]);
+  }, [alert]);
 
   /** Chaves que não devem gerar aviso em `t`. */
   const chavesBloqueadas = (t: string) => [
@@ -118,7 +101,7 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
 
   /** Muda o relógio (sem verificar). Voltar no tempo desfaz os avisos "do futuro". */
   const irPara = useCallback((ms: number) => {
-    const { inicio, fim } = janelaRef.current;
+    const { inicio, fim } = DIA;
     const novo = iso(Math.min(Date.parse(fim), Math.max(Date.parse(inicio), ms)));
     if (novo < timeRef.current) {
       for (const [chave, quando] of avisados.current) if (quando > novo) avisados.current.delete(chave);
@@ -155,19 +138,19 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
     agendarVerificacao();
   }, [cancelar, irPara, agendarVerificacao]);
 
-  /** Volta ao início da janela e permite repetir a demonstração (os avisos voltam a disparar). */
+  /** Volta ao começo do trecho com GPS (10:00) e permite repetir a demonstração (os avisos voltam a disparar). */
   const reset = useCallback(() => {
     setIsPlaying(false);
     cancelar();
-    irPara(Date.parse(janelaRef.current.inicio));
+    irPara(Date.parse(GPS_GRAVADO.inicio));
     avisados.current.clear();
     emPausa.current.clear();
     setAlert(null);
   }, [cancelar, irPara]);
 
   const togglePlay = useCallback(() => {
-    // no fim da janela, o Play recomeça do início
-    if (!isPlaying && timeRef.current >= janelaRef.current.fim) reset();
+    // no fim do dia, o Play recomeça das 10:00
+    if (!isPlaying && timeRef.current >= DIA.fim) reset();
     setIsPlaying(!isPlaying);
   }, [isPlaying, reset]);
 
@@ -176,7 +159,7 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
     const intervalo = setInterval(() => {
       const novo = irPara(Date.parse(timeRef.current) + 60_000);
       if (!emAndamento.current) void verificar(novo);
-      if (novo >= janelaRef.current.fim) setIsPlaying(false);
+      if (novo >= DIA.fim) setIsPlaying(false);
     }, VELOCIDADES[speed]);
     return () => clearInterval(intervalo);
   }, [isPlaying, speed, irPara, verificar]);
@@ -201,14 +184,14 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
       if (!proximo.simulatedTime) {
         setJumpNote(
           routineRef.current.length
-            ? "Nenhum aviso ou compromisso à frente nesta janela. Use ↺ para voltar ao início."
+            ? "Nenhum aviso ou compromisso à frente neste dia. Use ↺ para voltar às 10:00."
             : "A rotina está vazia: adicione um compromisso (por exemplo, com a Agenda Demo).",
         );
         return;
       }
       const novo = irPara(Date.parse(proximo.simulatedTime));
       if (proximo.motivo === "compromisso") {
-        setJumpNote(`15 min antes de "${proximo.title}". Não há aviso calculado para ele nesta janela.`);
+        setJumpNote(`15 min antes de "${proximo.title}". Não há aviso calculado para ele.`);
       }
       await verificar(novo);
     } catch {
@@ -233,7 +216,7 @@ export function useSimulation(routine: Routine, proximaOrdem: () => number) {
   useEffect(() => cancelar, [cancelar]);
 
   return {
-    time, isPlaying, speed, setSpeed, checking, alert, janela, marcos, jumping, jumpNote,
+    time, isPlaying, speed, setSpeed, checking, alert, jumping, jumpNote,
     scrub, commit, step, reset, togglePlay, jumpToNextAlert, acceptAlert, rejectAlert,
   };
 }

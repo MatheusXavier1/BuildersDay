@@ -6,6 +6,7 @@ import {
   catalogo,
   contem,
   embarquesProximos,
+  intervaloNaHora,
   linhaDoCatalogo,
   normalizarLinha,
   normalizarLinhas,
@@ -16,7 +17,7 @@ import {
 } from "@/lib/server/catalog";
 import { chegadasNoPonto, linhasComSinal, veiculosDaLinha } from "@/lib/server/eta";
 import { eventosAtivos } from "@/lib/server/events";
-import { SessaoExpirada, FalhaGoogle, criarEvento } from "@/lib/server/google-calendar";
+import { SessaoExpirada, FalhaGoogle, criarEvento, primeiraOcorrencia } from "@/lib/server/google-calendar";
 import { minutosEntre, noRio, toIso } from "@/lib/server/time";
 import {
   type ChatToolName,
@@ -41,21 +42,41 @@ const TEMPO_LIMITE_MS = 25_000; // por modelo; são no máximo dois
 
 const AVISO_SEM_DADO = "sem previsão por GPS para este ponto agora";
 
-const intervalo = (min: number | null) =>
-  min === null ? "sem intervalo planejado no GTFS para sábado nesse horário" : `um ônibus a cada ${min} min (planejado para sábado)`;
+const NOMES_DOS_DIAS = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+const DIAS_UTEIS = [1, 2, 3, 4, 5];
+
+function descreverDias(dias: number[]): string {
+  const ordenados = [...new Set(dias)].sort((a, b) => a - b);
+  if (ordenados.length === 7) return "todos os dias";
+  if (ordenados.join() === DIAS_UTEIS.join()) return "de segunda a sexta";
+  return `toda semana: ${ordenados.map((d) => NOMES_DOS_DIAS[d]).join(", ")}`;
+}
+
+/** Dias que a própria mensagem determina, caso o modelo os omita. */
+function diasPedidos(texto: string): number[] | undefined {
+  if (/dias?\s+[uú]t(il|eis)|segunda\s+(a|à|até)\s+sexta|seg\s+a\s+sex/i.test(texto)) return DIAS_UTEIS;
+  if (/todos?\s+os\s+dias|todo\s+dia|diariamente/i.test(texto)) return [0, 1, 2, 3, 4, 5, 6];
+  if (/fins?\s+de\s+semana/i.test(texto)) return [0, 6];
+  return undefined;
+}
+
+/** Pedido explícito de criar algo na agenda (não é só contar a rotina). */
+function pediuNaAgenda(texto: string): boolean {
+  return !texto.includes("?") && /\b\d{1,2}\s*(:\d{2}|h(\d{2})?\b)/i.test(texto) &&
+    /(\b(cria|crie|criar|marca|marque|marcar|agenda|agende|agendar|adiciona|adicione|coloca|coloque|p[oõ]e)\b)/i.test(texto) &&
+    /\b(agenda|evento|calend[aá]rio|compromisso|reuni[aã]o|lembrete)\b/i.test(texto);
+}
+
+const intervalo = (min: number | null) => (min === null ? "sem intervalo previsto nesta hora" : `a cada ${min} min`);
 
 /** Resposta quando não há GPS: só o planejado, escrita pelo servidor e identificada como tal. */
-function textoProgramado(linha: LinhaCatalogo, motivo: string, stopId?: string): string {
+function textoProgramado(linha: LinhaCatalogo, motivo: string, hhmm: string, stopId?: string): string {
   const sentidos = linha.directions
     .filter((d) => !stopId || d.stops.includes(stopId))
-    .map((d) => {
-      const nomes = d.stops.map((id) => catalogo().stops[id][0]);
-      return `• Sentido ${d.destino}: ${intervalo(d.headway_min)}; ${nomes.length} pontos, de ${nomes[0]} a ${nomes.at(-1)}.`;
-    });
+    .map((d) => `• ${d.destino}: ${intervalo(intervaloNaHora(d, hhmm))}`);
   return [
-    `Linha ${linha.short_name} (${linha.long_name}): ${motivo}.`,
-    "Esta é a informação PROGRAMADA (GTFS da SMTR), não a posição real dos ônibus:",
-    ...(sentidos.length ? sentidos : ["• Esse ponto não está no itinerário planejado principal da linha."]),
+    `Linha ${linha.short_name}: ${motivo}. Horário PROGRAMADO (sábado, ${hhmm.slice(0, 2)}h), não é a posição real:`,
+    ...(sentidos.length ? sentidos : ["• esse ponto não está no itinerário principal da linha"]),
   ].join("\n");
 }
 
@@ -82,16 +103,10 @@ function resolverData(dia: string, hojeDoReplay: string, hojeDoDestino: string):
   return YMD.safeParse(d).success ? d : null;
 }
 
-/** Avisa o que o servidor vai (ou não) conseguir monitorar. */
+/** Diz, em uma frase, o que falta ou o que limita o aviso. */
 function notaDeMonitoramento(item: ConsolidatedRoutineItem, ehHoje: boolean): string {
-  if (!ehHoje) return "O aviso de saída só é calculado para compromissos de hoje.";
-  // o ônibus precisa chegar ao ponto 20 min antes, e o replay termina às 11:10
-  if (item.targetTime < "10:30" || item.targetTime > "11:40") {
-    return "Esse horário fica fora do que o replay cobre (ônibus das 10h00 às 11h10), então não vou conseguir calcular a hora de sair.";
-  }
-  return item.originStopId
-    ? "Vou acompanhar a hora de sair."
-    : "Para calcular a hora de sair, me diz em que ponto você embarca e qual linha.";
+  if (!item.originStopId) return "De que ponto e linha você sai?";
+  return ehHoje ? "Vou te avisar a hora de sair." : "";
 }
 
 const quandoChega = (minutos: number, hora: string) =>
@@ -120,11 +135,9 @@ function pontosPeloNome(endereco: string) {
 function limitesDoReplay(item: ConsolidatedRoutineItem): string[] {
   const limites: string[] = [];
   if (item.date === null && !item.daysOfWeek.includes(6)) {
-    limites.push("o replay é de um sábado, então um item só de outros dias não gera aviso nesta demonstração");
-  }
-  const [de, ate] = item.timeType === "sair" ? ["09:55", "11:00"] : ["10:30", "11:40"];
-  if (item.targetTime < de || item.targetTime > ate) {
-    limites.push("este horário está fora do que o replay (10h00 às 11h10) cobre, então não há aviso de saída para ele aqui");
+    limites.push("a demonstração é num sábado, então não dispara aviso aqui");
+  } else if (item.targetTime < "10:30" || item.targetTime > "11:40") {
+    limites.push("fora do trecho com GPS, o aviso usa só o horário programado");
   }
   return limites;
 }
@@ -230,18 +243,28 @@ function criarFerramentas(
       return salvar(tipo, { ...campos, date: existente.date, daysOfWeek: existente.daysOfWeek });
     }
 
+    const pedidos = (input.repeatDays as number[] | undefined)?.length
+      ? (input.repeatDays as number[])
+      : diasPedidos(request.messages.at(-1)?.content ?? "");
+    const repetir = pedidos ? [...new Set(pedidos)].sort((a, b) => a - b) : undefined;
+
     let motivoSemGoogle = request.channel === "web"
-      ? "Para sincronizar de verdade, conecte o Google Agenda no botão Agenda, no topo."
-      : "O Google Agenda só pode ser conectado pelo site.";
+      ? "Conecte o Google Agenda no painel para sincronizar."
+      : "O Google Agenda só conecta pelo site.";
 
     if (google.token && !google.expirado) {
       const hojeReal = noRio(toIso(Date.now())).ymd;
-      const data = resolverData(input.dia as string, hojeDoReplay, hojeReal);
+      const pedida = resolverData(input.dia as string, hojeDoReplay, hojeReal);
+      // numa série, uma data de início passada ou ausente significa "a partir de hoje"
+      const data = repetir
+        ? primeiraOcorrencia(pedida && pedida >= hojeReal ? pedida : hojeReal, repetir)
+        : pedida;
       if (!data || data < hojeReal) {
         return { output: { ok: false, erro: "data inválida ou no passado" }, resumo: "não criado: data inválida" };
       }
       const mesmo = (r: ConsolidatedRoutineItem) =>
-        r.source === "google_calendar" && r.date === data && r.targetTime === hora &&
+        r.source === "google_calendar" && r.targetTime === hora &&
+        (repetir ? r.date === null && r.daysOfWeek.join() === repetir.join() : r.date === data) &&
         semAcento(r.title) === semAcento(titulo);
       const repetido = rotina.find(mesmo) ?? google.criados.find(mesmo);
       if (repetido) {
@@ -264,6 +287,7 @@ function criarFerramentas(
         const criado = await criarEvento(google.token, CalendarCreateRequest.parse({
           title: titulo, date: data, startTime: hora, endTime: input.endTime,
           location: local ?? undefined, description: descricao,
+          repeatDays: repetir, until: repetir ? input.until : undefined,
         }));
         const item = ConsolidatedRoutineItem.parse({
           ...criado.routineItem,
@@ -274,10 +298,14 @@ function criarFerramentas(
         });
         google.criados.push(item);
         rotina.push(item);
-        const quando = data === hojeReal ? "hoje" : data.split("-").reverse().join("/");
+        const emData = (d: string) => (d === hojeReal ? "hoje" : d.split("-").reverse().join("/"));
+        const quando = repetir
+          ? `${descreverDias(repetir)}, a partir de ${emData(data)}` +
+            `${input.until ? ` até ${emData(input.until as string)}` : ""},`
+          : emData(data);
         google.confirmacoes.push(
-          `Pronto! Criei "${item.title}" na sua Google Agenda, ${quando} às ${item.targetTime}.` +
-            `${criado.htmlLink ? `\n${criado.htmlLink}` : ""}\n${notaDeMonitoramento(item, data === hojeReal)}`);
+          [`Criei "${item.title}" na Google Agenda: ${quando} às ${item.targetTime}.`,
+            criado.htmlLink, notaDeMonitoramento(item, data === hojeReal)].filter(Boolean).join("\n"));
         return { output: { ok: true, criado_no_google: true, item }, resumo: `criado no Google Agenda: ${item.title} ${data} ${hora}` };
       } catch (erro) {
         if (erro instanceof SessaoExpirada) {
@@ -295,13 +323,16 @@ function criarFerramentas(
     }
 
     const data = resolverData(input.dia as string, hojeDoReplay, hojeDoReplay);
-    if (!data) return { output: { ok: false, erro: "data inválida" }, resumo: "não salvo: data inválida" };
-    const salvo = salvar("adhoc_chat", { ...campos, date: data });
+    if (!data && !repetir) return { output: { ok: false, erro: "data inválida" }, resumo: "não salvo: data inválida" };
+    const salvo = repetir
+      ? salvar("fixed_chat", { ...campos, daysOfWeek: repetir })
+      : salvar("adhoc_chat", { ...campos, date: data });
     const item = (salvo.output as { item?: ConsolidatedRoutineItem }).item;
     if (item) {
+      const quando = repetir ? `${descreverDias(repetir)} às ${item.targetTime}` : `às ${item.targetTime}`;
       mensagens.push(
-        `Anotei "${item.title}" às ${item.targetTime} só nesta conversa. ${motivoSemGoogle}\n` +
-          notaDeMonitoramento(item, data === hojeDoReplay));
+        [`Anotei "${item.title}" ${quando}, só nesta conversa. ${motivoSemGoogle}`,
+          notaDeMonitoramento(item, repetir !== undefined || data === hojeDoReplay)].filter(Boolean).join("\n"));
     }
     return salvo;
   }
@@ -418,10 +449,8 @@ function criarFerramentas(
           tipo: e.tipo, detectado_as: noRio(e.detectado_em).hhmm, descricao: e.descricao, confianca: e.confianca,
         }));
         if (!comPrevisao.length) {
-          const motivo = veiculos.length
-            ? "há sinal de GPS agora, mas sem posição confiável no trajeto para prever chegadas"
-            : `sem sinal de GPS às ${noRio(agora).hhmm} do replay`;
-          programados.set(nome, textoProgramado(dados, motivo, stop_id));
+          const motivo = veiculos.length ? "sem posição confiável para prever" : `sem GPS às ${noRio(agora).hhmm}`;
+          programados.set(nome, textoProgramado(dados, motivo, noRio(agora).hhmm, stop_id));
           return {
             output: { fonte: "programado", aviso: "o texto do planejado será anexado pelo servidor; não invente horários" },
             resumo: `${nome}: sem previsão por GPS, usando o programado`,
@@ -437,7 +466,7 @@ function criarFerramentas(
               ...(!chegadas.length && {
                 aviso: AVISO_SEM_DADO,
                 intervalo_planejado: dados.directions.filter((d) => d.stops.includes(stop_id))
-                  .map((d) => ({ sentido: d.destino, intervalo: intervalo(d.headway_min) })),
+                  .map((d) => ({ sentido: d.destino, intervalo: intervalo(intervaloNaHora(d, noRio(agora).hhmm)) })),
               }),
             },
             resumo: chegadas.length
@@ -472,7 +501,7 @@ function criarFerramentas(
       execute: rastrear("recomendarRota", ({ destino, origem_stop_id }: { destino: string; origem_stop_id?: string }) => {
         const comSinal = new Set(linhasComSinal(agora));
         const origem = origem_stop_id ? pontoDaRede(origem_stop_id) : undefined;
-        const todas = opcoesParaDestino(destino, origem_stop_id)
+        const todas = opcoesParaDestino(destino, origem_stop_id, noRio(agora).hhmm)
           .map((o) => ({
             ...o,
             com_gps_agora: comSinal.has(o.linha),
@@ -559,12 +588,15 @@ function criarFerramentas(
 
     criarEventoGoogleAgenda: tool({
       description:
-        "Marca um compromisso de uma data só (reunião, médico). Cria no Google Agenda se estiver conectado; senão guarda na sessão. Chame mesmo sem saber o ponto. Com 'id', só completa um item que já está na rotina.",
+        "Marca um compromisso, único (reunião, médico) ou que se repete (com repeatDays). Use sempre que pedirem para criar, marcar ou pôr na agenda. Cria no Google Agenda se estiver conectado; senão guarda na sessão. Chame mesmo sem saber o ponto. Com 'id', só completa um item que já está na rotina.",
       inputSchema: z.object({
         ...camposDoCompromisso,
         dia: z.string().describe("'hoje', 'amanha' ou AAAA-MM-DD"),
         endTime: HHMM.optional().describe("fim, só se a pessoa disser"),
         location: z.string().nullable().describe("local do compromisso dito pela pessoa; null se não disse"),
+        repeatDays: z.array(z.number().int().min(0).max(6)).optional()
+          .describe("se o evento se repete: dias da semana, 0 = domingo. dias úteis = [1,2,3,4,5]. OMITA se for uma vez só"),
+        until: YMD.optional().describe("última data da repetição, só se a pessoa disser"),
       }),
       execute: rastrear("criarEventoGoogleAgenda", marcarCompromisso),
     }),
@@ -590,7 +622,7 @@ function instrucoes(request: ChatRequest, conectado: boolean): string {
   return [
     "Você é o Bora Lá, um assistente de ônibus do Rio de Janeiro que conversa como no WhatsApp: curto, útil e natural, em português do Brasil, sem formalidade e sem exagerar na gíria.",
     `Relógio simulado (replay de GPS real da SMTR): ${agora.hhmm} de ${DIAS[agora.diaSemana]}. Hoje: ${agora.ymd}. Amanhã: ${DIAS[amanha.diaSemana]}, ${amanha.ymd}.`,
-    "Você conhece as 494 linhas de ônibus do planejamento da SMTR. Posição, previsão e eventos vêm de GPS gravado (replay das 10h00 às 11h10, não é ao vivo); consultarOnibusLinha diz se a fonte é gps ou programado. Para qualquer pergunta sobre uma linha, consulte a ferramenta antes de responder: nunca diga que não tem a linha sem consultar.",
+    "Você conhece as 494 linhas de ônibus do planejamento da SMTR. Posição, previsão e eventos vêm de GPS gravado (só das 10h00 às 11h10; nas outras horas vale o programado; não é ao vivo); consultarOnibusLinha diz se a fonte é gps ou programado. Para qualquer pergunta sobre uma linha, consulte a ferramenta antes de responder: nunca diga que não tem a linha sem consultar.",
     "Lista de pontos ou itinerário: use listarPontosLinha, que vale para qualquer linha (dado planejado).",
     "Regras:",
     "1. Nunca invente horário, ponto, linha, rota ou evento. Todo dado de ônibus vem das ferramentas. Sem dado, diga que não sabe.",
@@ -598,8 +630,8 @@ function instrucoes(request: ChatRequest, conectado: boolean): string {
     "3. Rotina que se repete: cadastrarRotinaFixa. Compromisso de um dia, inclusive pedidos de marcar ou agendar: criarEventoGoogleAgenda, com dia 'hoje', 'amanha' ou a data. Para completar um item já salvo, chame a mesma ferramenta com o id dele. Salve JÁ NA PRIMEIRA mensagem, na mesma resposta, mesmo sem ponto, linha ou destino: nunca pergunte antes de salvar. Se faltar o ponto de embarque, salve com originStopId null e pergunte o ponto; depois atualize o mesmo item pelo id. Nunca diga que anotou ou salvou sem ter chamado a ferramenta. Não copie linha ou ponto de outro compromisso.",
     "4. Não preencha destino nem tempo até o ponto que a pessoa não informou ao contar aquele compromisso; não copie o destino de outra pergunta (o padrão do tempo é 10 minutos).",
     "5. Para 'qual ônibus pego para X', chame recomendarRota ANTES de responder, mesmo sem o ponto de origem: diga a linha e o sentido e só depois pergunte o ponto de embarque. Se houver vários pontos possíveis, pergunte qual.",
-    "6. Até 3 frases curtas, texto simples, sem Markdown, listas com asteriscos ou ids internos.",
-    "7. Ao falar de ônibus chegando, sempre diga em quantos minutos e o horário previsto que vieram da ferramenta, por exemplo: em 4 min (10:19).",
+    "6. SEJA ENXUTO: no máximo 2 frases curtas, cerca de 200 caracteres, em texto simples, sem Markdown nem ids. Vá direto à resposta: sem saudação, sem repetir o que a pessoa disse, sem explicar o que você fez e sem oferecer outras ajudas. No máximo uma pergunta, e só se for necessária.",
+    "7. Ao falar de ônibus chegando, diga em quantos minutos e o horário previsto da ferramenta, no máximo 2 ônibus, por exemplo: 483 em 4 min (10:19). Só cite um evento candidato se a pessoa perguntar por problemas ou se ele afetar o embarque dela.",
     "8. Primeiro contato: se a conversa começou com as boas-vindas, vá conhecendo a pessoa, uma pergunta por vez: onde mora (rua e bairro, sem precisar do número), aonde costuma ir de transporte público e os horários de ida e de volta, com os dias. Guarde casa e lugares com salvarPerfil. Cada ida ou volta com horário vira um item em cadastrarRotinaFixa (volta usa timeType 'sair'; 'saio de casa às X' também). Se faltarem os dias ou o horário, pergunte antes de cadastrar, sem presumir. Não repita pergunta já respondida. Tudo é opcional: se a pessoa não quiser contar ou perguntar outra coisa, atenda primeiro e não insista.",
     "9. Não comente os limites da demonstração ao salvar rotina fixa: o servidor acrescenta isso à resposta.",
     `Canal: ${request.channel}.`,
@@ -687,7 +719,8 @@ export async function conversar(
 
   try {
     let { text } = await gerar(
-      pediuItinerario(pedido) ? ["listarPontosLinha"]
+      pediuNaAgenda(pedido) ? ["criarEventoGoogleAgenda"]
+      : pediuItinerario(pedido) ? ["listarPontosLinha"]
       : perguntouPorLinha(pedido) ? ["consultarOnibusLinha", "buscarPonto"]
       : undefined,
     );
@@ -703,7 +736,7 @@ export async function conversar(
     if (reply && previsoes.length && /onde|quando|chega|pr[oó]xim|demora/i.test(pedido) &&
         !citaPrevisao(reply, noRio(request.simulatedTime).hhmm)) {
       reply += `
-Previsão agora: ${[...new Set(previsoes)].slice(0, 3).join("; ")}.`;
+Previsão: ${[...new Set(previsoes)].slice(0, 2).join("; ")}.`;
     }
     // com itinerário, o texto é todo do servidor: o modelo já contradisse a própria lista na abertura
     if (listas.size) reply = ["Aqui estão os pontos, pelo planejamento oficial (GTFS da SMTR):", ...listas].join("\n\n");
@@ -724,7 +757,7 @@ Previsão agora: ${[...new Set(previsoes)].slice(0, 3).join("; ")}.`;
       .filter((item) => item.source === "fixed_chat" &&
         JSON.stringify(item) !== JSON.stringify(request.routine.find((r) => r.id === item.id)))
       .flatMap((item) => limitesDoReplay(item).map((limite) => `${item.title} (${item.targetTime}): ${limite}.`));
-    if (reply && limites.length) reply += `\n\nSobre esta demonstração:\n${limites.join("\n")}`;
+    if (reply && limites.length) reply += `\n(${[...new Set(limites)].join(" ")})`;
     // quem confirma o que foi salvo é o servidor, com o link real do evento
     const confirmacoes = [...google.confirmacoes, ...mensagens];
     if (confirmacoes.length) reply = confirmacoes.join("\n\n");
