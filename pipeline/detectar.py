@@ -81,7 +81,9 @@ def intervalos_planejados(servicos: set[str], dia_semana: str = "saturday") -> d
 
 class Detector:
     def __init__(self, g: Gtfs, dia: Dia, cenario: dict):
-        self.g, self.dia, self.servicos = g, dia, {cenario["servico"]}
+        # um cenário de uma linha ("servico") ou da rede ("servicos")
+        self.g, self.dia = g, dia
+        self.servicos = set(cenario.get("servicos") or [cenario["servico"]])
         self.fonte = cenario["fonte"].removeprefix("mobilidade/")
         dias = [d for d in DIAS if d not in cenario["fora_do_historico"]]
         self.n_dias = len(dias)
@@ -89,6 +91,7 @@ class Detector:
         self.historico = intervalos_historicos(dias)
         self.planejado = intervalos_planejados(self.servicos)
         self.eventos: list[dict] = []
+        self._recentes: dict = {}
         self.emitidos: dict = {}  # chave -> instante do último alerta (evita repetição)
 
     # ------------------------------------------------------------------ apoio
@@ -123,10 +126,15 @@ class Detector:
 
     def com_posicao_recente(self, t: float, idade: float = 300):
         """(veículo, último registro disponível em t)."""
-        for vid in self.dia.veiculos:
-            ant = self.dia.disponiveis(vid, t, 12)
-            if ant and t - ant[-1].t <= idade:
-                yield vid, ant[-1]
+        chave = (t, idade)
+        if chave not in self._recentes:
+            lista = []
+            for vid in self.dia.veiculos:
+                ant = self.dia.disponiveis(vid, t, 12)
+                if ant and t - ant[-1].t <= idade:
+                    lista.append((vid, ant[-1]))
+            self._recentes = {k: v for k, v in self._recentes.items() if k[0] == t} | {chave: lista}
+        return self._recentes[chave]
 
     # ------------------------------------------------------------------ regras
     def buraco_e_comboio(self, t, visao, medicao):
